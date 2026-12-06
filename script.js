@@ -1425,17 +1425,24 @@ onReady(() => {
       document.body.dataset.theme === "dark" ? FILLS.glassDark : FILLS.glass;
 
     const TRANSITION = Object.freeze({
-      openExpand: 0.5,
-      openCover: 0.5,
-      coveredHold: 0.12,
-      fadeOut: 1.1,
-      closeCollapse: 0.5,
-      closeReset: 0.5,
+      openExpand: 0.95,
+      openCover: 0.95,
+      coveredHold: 0.22,
+      fadeOut: 1.65,
+      closeCollapse: 0.9,
+      closeReset: 0.95,
     });
 
     const validViews = new Set(["home", "about", ...Object.keys(PROJECT_META)]);
     let currentView = validViews.has(document.body.dataset.view) ? document.body.dataset.view : "home";
     let isAnimating = false;
+    const blurState = { blur: 0, sat: 1 };
+
+    const applyOverlayBlur = () => {
+      const value = `blur(${blurState.blur.toFixed(2)}px) saturate(${blurState.sat.toFixed(3)})`;
+      pageTransition.style.backdropFilter = value;
+      pageTransition.style.webkitBackdropFilter = value;
+    };
 
     const getProjectTransitionFill = (view) => {
       const tint = FILLS.tints[view];
@@ -1461,6 +1468,10 @@ onReady(() => {
     };
 
     const resetOverlay = () => {
+      window.gsap.killTweensOf(blurState);
+      blurState.blur = 0;
+      blurState.sat = 1;
+      applyOverlayBlur();
       setOverlayVisibility(false);
       setOverlayShape(SHAPES.collapsed);
       setOverlayFill("glass");
@@ -1645,8 +1656,13 @@ onReady(() => {
       isAnimating = true;
       window.gsap.killTweensOf(pageTransition);
       window.gsap.killTweensOf(pageTransitionPath);
-      setOverlayVisibility(true);
-      window.gsap.set(pageTransition, { autoAlpha: 1 });
+      window.gsap.killTweensOf(blurState);
+      blurState.blur = 0;
+      blurState.sat = 1;
+      applyOverlayBlur();
+
+      pageTransition.classList.add("is-active");
+      window.gsap.set(pageTransition, { autoAlpha: 0 });
       window.gsap.set(pageTransitionPath, {
         attr: { d: SHAPES.collapsed },
         fill: transitionFill,
@@ -1662,28 +1678,71 @@ onReady(() => {
             isAnimating = false;
           },
         })
-        .to(pageTransitionPath, {
-          duration: TRANSITION.openExpand,
-          morphSVG: SHAPES.crest,
-          ease: "power2.in",
-        })
-        .to(pageTransitionPath, {
-          duration: TRANSITION.openCover,
-          morphSVG: SHAPES.covered,
-          ease: "power2.out",
-        })
+        .to(
+          pageTransition,
+          {
+            autoAlpha: 1,
+            duration: 0.65,
+            ease: "sine.inOut",
+          },
+          0
+        )
+        .to(
+          blurState,
+          {
+            blur: 20,
+            sat: 1.45,
+            duration: TRANSITION.openExpand + TRANSITION.openCover,
+            ease: "sine.inOut",
+            onUpdate: applyOverlayBlur,
+          },
+          0
+        )
+        .to(
+          pageTransitionPath,
+          {
+            duration: TRANSITION.openExpand,
+            morphSVG: SHAPES.crest,
+            ease: "sine.in",
+          },
+          0
+        )
+        .to(
+          pageTransitionPath,
+          {
+            duration: TRANSITION.openCover,
+            morphSVG: SHAPES.covered,
+            ease: "sine.out",
+          },
+          TRANSITION.openExpand
+        )
         .add(() => {
           applyView(targetView);
         })
         .add(() => {
           schedulePanelAutoplay(projectPanelsByView.get(targetView));
         })
-        .to(pageTransition, {
-          autoAlpha: 0,
-          delay: TRANSITION.coveredHold,
-          duration: TRANSITION.fadeOut,
-          ease: "power1.out",
-        });
+        .to(
+          blurState,
+          {
+            blur: 0,
+            sat: 1,
+            delay: TRANSITION.coveredHold,
+            duration: TRANSITION.fadeOut * 0.9,
+            ease: "power1.out",
+            onUpdate: applyOverlayBlur,
+          }
+        )
+        .to(
+          pageTransition,
+          {
+            autoAlpha: 0,
+            delay: TRANSITION.coveredHold,
+            duration: TRANSITION.fadeOut,
+            ease: "power1.out",
+          },
+          "<"
+        );
     };
 
     const animateClose = () => {
@@ -1695,6 +1754,13 @@ onReady(() => {
       const transitionFill = getProjectTransitionFill(closingView);
 
       isAnimating = true;
+      window.gsap.killTweensOf(pageTransition);
+      window.gsap.killTweensOf(pageTransitionPath);
+      window.gsap.killTweensOf(blurState);
+      blurState.blur = 18;
+      blurState.sat = 1.4;
+      applyOverlayBlur();
+
       applyView("home");
       setOverlayVisibility(true);
       setOverlayShape(SHAPES.covered);
@@ -1708,16 +1774,44 @@ onReady(() => {
             isAnimating = false;
           },
         })
-        .to(pageTransitionPath, {
-          duration: TRANSITION.closeCollapse,
-          morphSVG: SHAPES.crest,
-          ease: "power2.in",
-        })
-        .to(pageTransitionPath, {
-          duration: TRANSITION.closeReset,
-          morphSVG: SHAPES.collapsed,
-          ease: "power2.out",
-        });
+        .to(
+          blurState,
+          {
+            blur: 0,
+            sat: 1,
+            duration: TRANSITION.closeCollapse + TRANSITION.closeReset,
+            ease: "sine.inOut",
+            onUpdate: applyOverlayBlur,
+          },
+          0
+        )
+        .to(
+          pageTransitionPath,
+          {
+            duration: TRANSITION.closeCollapse,
+            morphSVG: SHAPES.crest,
+            ease: "sine.in",
+          },
+          0
+        )
+        .to(
+          pageTransitionPath,
+          {
+            duration: TRANSITION.closeReset,
+            morphSVG: SHAPES.collapsed,
+            ease: "sine.out",
+          },
+          TRANSITION.closeCollapse
+        )
+        .to(
+          pageTransition,
+          {
+            autoAlpha: 0,
+            duration: 0.65,
+            ease: "sine.out",
+          },
+          `-=${0.55}`
+        );
     };
 
     const transitionToView = (nextView) => {
@@ -2402,6 +2496,8 @@ onReady(() => {
     setSiteAudioExpanded(false);
     setSiteAudioPlaying(false);
     updateSiteAudioProgress();
+    getSfx("./assets/audio/switch-on.mp3");
+    getSfx("./assets/audio/switch-off.mp3");
 
     themeToggle.addEventListener("click", () => {
       haptic.trigger("light");

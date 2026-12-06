@@ -50,17 +50,14 @@ body {
 
 body {
   margin: 0;
-  background:
-    radial-gradient(circle at 50% 8%, var(--page-top-glow), rgba(255, 255, 255, 0) 34%),
-    radial-gradient(circle at 20% 18%, rgba(255, 255, 255, 0.34), rgba(255, 255, 255, 0) 28%),
-    linear-gradient(180deg, #f4f4f3 0%, #efefee 36%, var(--page-bg) 100%);
+  background-color: var(--page-bg);
   color: var(--page-fg);
   font-family: "DM Sans", "Helvetica Neue", "Arial Nova", sans-serif;
   text-rendering: geometricPrecision;
   -webkit-font-smoothing: antialiased;
   transition:
-    background 420ms cubic-bezier(0.22, 1, 0.36, 1),
-    color 320ms ease;
+    background-color 520ms cubic-bezier(0.22, 1, 0.36, 1),
+    color 420ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .cursor-dot {
@@ -75,7 +72,9 @@ body {
   opacity: 0;
   transform: translate(-50%, -50%);
   z-index: 100;
-  transition: opacity 160ms ease;
+  transition:
+    opacity 160ms ease,
+    background-color 420ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 body[data-theme="dark"] .cursor-dot {
@@ -109,7 +108,7 @@ body[data-theme="dark"] {
   --glass-reflex-dark: 2;
   --glass-reflex-light: 0.3;
   --glass-saturation: 150%;
-  background: #000000;
+  background-color: #000000;
 }
 
 a {
@@ -124,6 +123,29 @@ a {
   overflow: clip;
 }
 
+.page-shell::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 50% 8%, rgba(255, 255, 255, 0.72), rgba(255, 255, 255, 0) 34%),
+    radial-gradient(circle at 20% 18%, rgba(255, 255, 255, 0.34), rgba(255, 255, 255, 0) 28%),
+    linear-gradient(180deg, #f4f4f3 0%, #efefee 36%, #ececeb 100%);
+  opacity: 1;
+  transition: opacity 520ms cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity;
+}
+
+body[data-theme="dark"] .page-shell::before {
+  opacity: 0;
+}
+
+body[data-view]:not([data-view="home"]):not([data-view="about"]) .page-shell::before {
+  opacity: 1;
+}
+
 .page-transition {
   position: fixed;
   inset: 0;
@@ -131,16 +153,15 @@ a {
   pointer-events: none;
   opacity: 0;
   visibility: hidden;
-  will-change: opacity;
+  backdrop-filter: blur(0px) saturate(1);
+  -webkit-backdrop-filter: blur(0px) saturate(1);
+  will-change: opacity, backdrop-filter;
   contain: strict;
 }
 
 .page-transition.is-active {
-  opacity: 1;
   visibility: visible;
   z-index: 4;
-  backdrop-filter: blur(22px) saturate(1.6);
-  -webkit-backdrop-filter: blur(22px) saturate(1.6);
 }
 
 .page-transition__svg {
@@ -162,13 +183,10 @@ body[data-view]:not([data-view="home"]):not([data-view="about"]) {
   --page-fg: #161616;
   --muted: rgba(22, 22, 22, 0.54);
   --page-top-glow: rgba(255, 255, 255, 0.72);
-  background:
-    radial-gradient(circle at 50% 8%, var(--page-top-glow), rgba(255, 255, 255, 0) 34%),
-    radial-gradient(circle at 20% 18%, rgba(255, 255, 255, 0.34), rgba(255, 255, 255, 0) 28%),
-    linear-gradient(180deg, #f4f4f3 0%, #efefee 36%, var(--page-bg) 100%);
+  background-color: #ececeb;
   transition:
-    background 640ms cubic-bezier(0.22, 1, 0.36, 1),
-    color 320ms ease;
+    background-color 640ms cubic-bezier(0.22, 1, 0.36, 1),
+    color 420ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 body[data-view]:not([data-view="home"]):not([data-view="about"]) .page-shell,
@@ -213,6 +231,9 @@ body[data-view]:not([data-view="home"]) .dock {
   -webkit-backdrop-filter: blur(10px);
   overflow: hidden;
   pointer-events: auto;
+  transition:
+    border-color 420ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 420ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .site-switcher.is-audio-expanded {
@@ -521,8 +542,8 @@ body[data-view="home"] .project-screen {
   gap: 48px;
   transform: translateY(-66px);
   transition:
-    opacity 280ms ease,
-    transform 420ms cubic-bezier(0.22, 1, 0.36, 1);
+    opacity 620ms ease,
+    transform 820ms cubic-bezier(0.22, 1, 0.36, 1);
   will-change: opacity, transform;
 }
 
@@ -540,8 +561,8 @@ body[data-view="home"] .project-screen {
   transform: translateY(-28px) scale(0.98);
   opacity: 0;
   transition:
-    opacity 360ms cubic-bezier(0.22, 1, 0.36, 1),
-    transform 460ms cubic-bezier(0.22, 1, 0.36, 1);
+    opacity 680ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 860ms cubic-bezier(0.22, 1, 0.36, 1);
   will-change: opacity, transform;
 }
 
@@ -1644,7 +1665,8 @@ body[data-view]:not([data-view="home"]):not([data-view="about"]) .project-screen
   border-radius: 50%;
   object-fit: cover;
   opacity: 0;
-  transition: opacity 220ms ease;
+  transition: opacity 480ms cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity;
 }
 
 body:not([data-theme]) .hero__avatar--light,
@@ -1796,6 +1818,7 @@ body[data-theme="dark"] .avatar-bubble__content {
   display: block;
   object-fit: contain;
   pointer-events: none;
+  transition: filter 420ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 body[data-theme="dark"] .hero__stack-icon {
@@ -2127,8 +2150,11 @@ body[data-view="about"] .project-screen {
   margin-inline: 0;
   border-radius: 22px;
   background-color: color-mix(in srgb, var(--glass-tint) 15%, rgba(255, 255, 255, 0.16));
-  backdrop-filter: blur(10px) url(#glass-switcher-filter) saturate(var(--glass-saturation));
-  -webkit-backdrop-filter: blur(10px) saturate(var(--glass-saturation));
+  backdrop-filter: blur(14px) saturate(150%);
+  -webkit-backdrop-filter: blur(14px) saturate(150%);
+  transition:
+    background-color 480ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 480ms cubic-bezier(0.22, 1, 0.36, 1);
   box-shadow:
     inset 0 0 0 1px color-mix(in srgb, var(--glass-light) calc(var(--glass-reflex-light) * 12%), transparent),
     inset 1.6px 2.4px 0 -1.6px color-mix(in srgb, var(--glass-light) calc(var(--glass-reflex-light) * 82%), transparent),
