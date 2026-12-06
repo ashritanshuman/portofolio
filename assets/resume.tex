@@ -1,0 +1,269 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+
+% \documentclass{article}
+\usepackage[T1]{fontenc}
+\usepackage[sfdefault]{carlito} % Drop-in Calibri replacement
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\classesList}[4]{
+    \item\small{
+        {#1 #2 #3 #4 \vspace{-2pt}}
+  }
+}
+
+% \newcommand{\resumeSubheading}[4]{
+%   \vspace{-2pt}\item
+%     \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+%       \textbf{#1} & {\sffamily\fontsize{12pt}{12pt}\selectfont\bfseries #2} \\
+%       \textit{\small#3} & \textit{\small #4} \\
+%     \end{tabular*}\vspace{-7pt}
+% }
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      {\fontsize{12pt}{14pt}\selectfont\bfseries #1} &
+      {\fontsize{12pt}{14pt}\selectfont\bfseries\sffamily #2} \\
+      {\fontsize{10pt}{12pt}\selectfont\itshape #3} &
+      {\fontsize{10pt}{12pt}\selectfont\itshape #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:sourabh@sourabhbajaj.com}{sourabh@sourabhbajaj.com}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : +1-123-456-7890 \\
+% \end{tabular*}
+
+\begin{center}
+{\fontfamily{Roboto-LF}\selectfont
+    {\Huge \scshape ashrit anshuman pradhan} \\ \vspace{1pt}
+    Gwalior, Madhya Pradesh, India \\ \vspace{1pt}
+    \small \raisebox{-0.1\height}\ +91 6370205656 ~ $|$
+    \href{mailto:ashrit39@gmail.com}{\raisebox{-0.2\height}\ {ashrit39@gmail.com}} ~ $|$
+    \href{https://linkedin.com/in/ashritanshuman/}{\raisebox{-0.2\height}\ {linkedin.com/in/ashritanshuman}} ~ $|$
+    \href{https://github.com/ashritanshuman}{\raisebox{-0.2\height}\ {github.com/ashritanshuman}} ~ $|$
+    \href{https://ashritai.vercel.app}{\raisebox{-0.2\height}\ {Portofolio}} 
+}
+\vspace{-8pt}
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {ITM University Gwalior}{August 2025 -- September 2029}
+      {Bachelor of Technology in Computer Science}{Gwalior, MP}
+  \resumeSubHeadingListEnd
+
+%-----------SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Python, Java, JavaScript, SQL} \\
+     \textbf{Developer Tools}{: Git, GitHub, VS Code, Docker, Linux} \\
+     \textbf{Technologies/Frameworks}{:React.js, Tailwind CSS, MOngoDB, Express.js, Firebase, NumPy, Pandas, Matplotlib} \\
+    }}
+ \end{itemize}
+ \vspace{-16pt}
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Freelancer}{May 2025 -- Present}
+      {Web Developer and Graphic Designer }{Gwalior, Madhya Pradesh}
+      \resumeItemListStart
+        \resumeItem{Delivered responsive and customized websites for 10+ local business clients, translating business requirements into functional and user-friendly digital experiences.}
+        % \resumeItem{Completed graphic design and promotional projects for 20+ clients, creating posters, marketing creatives, and brand-focused visual content tailored to client requirements.}
+        
+        \resumeItem{Partnered with 3 schools to design promotional campaigns and event creatives, supporting institutional events, student engagement, and outreach initiatives.}
+      \resumeItemListEnd
+
+    % \resumeSubheading
+    %   {Startup, Inc}{May 2019 -- August 2019}
+    %   {Front End Developer Intern}{City, State}
+    %   \resumeItemListStart
+    %     \resumeItem{Assisted in development of the front end of a mobile application for iOS/Android using Dart and the Flutter framework.}
+    %     \resumeItem{Worked with Google Firebase to manage user inputted data across multiple platforms including web and mobile apps.}
+    %     \resumeItem{Collaborated with team members using version control systems such as Git to organize modifications and assign tasks.}
+    %     \resumeItem{Utilized Android Studio as a development environment in order to visualize the application in both iOS and Android.}
+    % \resumeItemListEnd
+    
+  \resumeSubHeadingListEnd
+\vspace{-16pt}
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \vspace{-5pt}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{\href{https://sgfphoneix.vercel.app/}{Study Group Finder}} $|$ \emph{React.js, Tailwind CSS, Firebase}}{Septempber 2025}
+          \resumeItemListStart
+            \resumeItem{Developed a full-stack student collaboration platform that enables users to discover and connect with study groups based on shared academic interests and learning goals.}
+            \resumeItem{Implemented secure user authentication, profile management, group discovery, and group creation workflows to streamline peer-to-peer academic collaboration.}
+            \resumeItem{Designed a responsive and intuitive user interface with reusable components, ensuring a consistent experience across desktop and mobile devices.}
+            \resumeItem{Integrated real-time cloud data management and authentication to support dynamic user profiles, group information, and scalable application workflows.}
+          \resumeItemListEnd
+          \vspace{-13pt}
+      \resumeProjectHeading
+          {\textbf{\href{https://ashritanshuman.github.io/skill-roadmap-generator/}{PathGen - Skills Roadmap Generator}} $|$ \emph{HTML, Tailwind CSS, JavaScript}}{January 2026}
+          \resumeItemListStart
+            \resumeItem{Developed an AI-powered learning roadmap platform that generates structured and personalized learning paths based on users target skills and career roles. Structured learning journeys into progressive stages with curated resources and estimated learning timelines, enabling users to follow goal-oriented technical roadmaps.}
+            \resumeItem{Designed skill-based and role-based roadmap discovery for technologies and career paths including Python, React, Docker, DevOps, AI/ML Engineering, and Data Science.}
+            \resumeItem{Built a responsive, modern user interface with roadmap exploration, search functionality, dark/light theme support, and intuitive navigation across technical learning paths.}
+          \resumeItemListEnd 
+          \vspace{-13pt}
+          \resumeProjectHeading
+          {\textbf{\href{https://skilloraai.vercel.app/}{Skillora AI – AI-Powered Resume Builder}} $|$ \emph{React.js, Tailwind CSS, OpenRouter AI API Integration}}{February 2026}
+          \resumeItemListStart
+            \resumeItem{Developed an AI-powered resume-building platform that enables users to create structured and professional resumes through an intuitive, guided interface.}
+            \resumeItem{Implemented dynamic resume customization and real-time preview functionality, allowing users to efficiently edit and visualize resume content.}
+            \resumeItem{Integrated AI-assisted content generation to help users improve resume sections, refine descriptions, and create impactful, role-specific content.}
+          \resumeItemListEnd 
+    \resumeSubHeadingListEnd
+\vspace{-15pt}
+
+%
+
+%------RELEVANT COURSEWORK-------  
+% \section{Relevant Coursework}
+%     %\resumeSubHeadingListStart
+%         \begin{multicols}{4}
+%             \begin{itemize}[itemsep=-5pt, parsep=3pt]
+%                 \item\small Artificial Intelligence
+%                 % \item Software Methodology
+%                 % \item Algorithms Analysis
+%                 \item Database Management
+%                 % \item Artificial Intelligence
+%                 \item Internet Technology
+%                 \item Systems Programming
+%                 \item Computer Architecture
+%             \end{itemize}
+%         \end{multicols}
+%         \vspace*{2.0\multicolsep}
+%     %\resumeSubHeadingListEnd
+
+
+%-----------INVOLVEMENT---------------
+\section{Positions of Responsibility}
+    \resumeSubHeadingListStart
+
+        \resumeSubheading{ITM Developer Club (IDC)}{August 2026 - Present}{President}{ITM University Gwalior}
+            % \resumeItemListStart
+            %     \resumeItem{}
+                
+            % \resumeItemListEnd
+
+    
+        \resumeSubheading{Smart India Hackathon}{September 2025}{Team Lead}{ITM University Gwalior}
+
+            
+            \resumeItemListStart
+                \resumeItem{Developed and deployed a digital Alumni Data Management and Engagement Platform, enabling centralized alumni records, networking, and institutional engagement.}
+                \resumeItem{Led a 6-member development team, coordinating task allocation, technical implementation, and project delivery within hackathon timelines.}
+            \resumeItemListEnd
+            
+        
+        
+    \resumeSubHeadingListEnd
+
+
+\end{document}

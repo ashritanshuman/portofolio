@@ -47,6 +47,7 @@ onReady(() => {
   const playgroundProjectPanel = document.querySelector('[data-project-panel="playground"]');
   const aimlProjectPanel = document.querySelector('[data-project-panel="aiml"]');
   const genaiProjectPanel = document.querySelector('[data-project-panel="genai"]');
+  const resumeProjectPanel = document.querySelector('[data-project-panel="resume"]');
   const aboutProjectPanel = document.querySelector('[data-project-panel="about"]');
 
   const projectPanelsByView = new Map([
@@ -57,8 +58,66 @@ onReady(() => {
     ["playground", playgroundProjectPanel],
     ["aiml", aimlProjectPanel],
     ["genai", genaiProjectPanel],
+    ["resume", resumeProjectPanel],
     ["about", aboutProjectPanel],
   ]);
+
+  let resumeBound = false;
+  let resumeTexLoaded = false;
+  const syncResumeView = () => {
+    if (resumeBound || !(resumeProjectPanel instanceof HTMLElement)) {
+      return;
+    }
+
+    const printBtn = resumeProjectPanel.querySelector("[data-resume-print]");
+    const texToggle = resumeProjectPanel.querySelector("[data-resume-tex-toggle]");
+    const sheet = resumeProjectPanel.querySelector("[data-resume-sheet]");
+    const texBox = resumeProjectPanel.querySelector("[data-resume-tex]");
+
+    resumeBound = true;
+
+    if (printBtn instanceof HTMLButtonElement) {
+      printBtn.addEventListener("click", () => {
+        haptic.trigger("light");
+        if (sheet instanceof HTMLElement) sheet.hidden = false;
+        if (texBox instanceof HTMLElement) texBox.hidden = true;
+        if (texToggle instanceof HTMLButtonElement) {
+          texToggle.textContent = "View LaTeX";
+          texToggle.setAttribute("aria-pressed", "false");
+        }
+        window.print();
+      });
+    }
+
+    if (texToggle instanceof HTMLButtonElement && sheet instanceof HTMLElement && texBox instanceof HTMLElement) {
+      texToggle.addEventListener("click", async () => {
+        haptic.trigger("selection");
+        const showingTex = !texBox.hidden;
+        if (showingTex) {
+          texBox.hidden = true;
+          sheet.hidden = false;
+          texToggle.textContent = "View LaTeX";
+          texToggle.setAttribute("aria-pressed", "false");
+          return;
+        }
+
+        if (!resumeTexLoaded) {
+          try {
+            const res = await fetch("./assets/resume.tex");
+            if (res.ok) {
+              texBox.textContent = await res.text();
+              resumeTexLoaded = true;
+            }
+          } catch {}
+        }
+
+        sheet.hidden = true;
+        texBox.hidden = false;
+        texToggle.textContent = "View Resume";
+        texToggle.setAttribute("aria-pressed", "true");
+      });
+    }
+  };
 
   const aboutTypingHost = document.querySelector("[data-about-typing]");
   const aboutTypingTemplate = document.querySelector("#about-typing-template");
@@ -1333,6 +1392,11 @@ onReady(() => {
         title: "Gen AI & Agents",
         lede: "Agentic RAG copilots, multi-agent orchestrators, multimodal voice/vision apps, and LLM evals.",
       },
+      resume: {
+        eyebrow: "Curriculum Vitae",
+        title: "Resume",
+        lede: "Software engineering, full-stack web architecture, and applied AI/ML/GenAI experience.",
+      },
     });
 
     const SHAPES = Object.freeze({
@@ -1353,6 +1417,7 @@ onReady(() => {
         playground: { light: "#C9A86A", dark: "#655435" },
         aiml: { light: "#8FB89A", dark: "#485C4D" },
         genai: { light: "#D4AF8F", dark: "#6B5D4F" },
+        resume: { light: "#C4C9D1", dark: "#4A505A" },
       },
     });
 
@@ -1514,6 +1579,9 @@ onReady(() => {
       hydratePanelMedia(projectPanelsByView.get(view));
       syncProjectMedia(view);
       syncAboutTyping(view);
+      if (view === "resume") {
+        void syncResumeView();
+      }
       syncActiveToggle(view);
       const activePanel = projectPanelsByView.get(view);
       schedulePanelAutoplay(activePanel);

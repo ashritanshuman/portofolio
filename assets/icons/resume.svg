@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="g-resume" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6B7280"/>
+      <stop offset="100%" stop-color="#374151"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="28" fill="url(#g-resume)"/>
+  <path d="M36 26C36 23.7909 37.7909 22 40 22H67L84 39V94C84 96.2091 82.2091 98 80 98H40C37.7909 98 36 96.2091 36 94V26Z" fill="#FFFFFF"/>
+  <path d="M67 22L84 39H71C68.7909 39 67 37.2091 67 35V22Z" fill="#D1D5DB"/>
+  <rect x="46" y="48" width="20" height="5" rx="2.5" fill="#354762ff"/>
+  <rect x="46" y="60" width="28" height="4.5" rx="2.25" fill="#435774ff"/>
+  <rect x="46" y="70" width="28" height="4.5" rx="2.25" fill="#556b8cff"/>
+  <rect x="46" y="80" width="18" height="4.5" rx="2.25" fill="#6d81a0ff"/>
+</svg>
