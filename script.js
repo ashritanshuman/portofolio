@@ -1425,24 +1425,17 @@ onReady(() => {
       document.body.dataset.theme === "dark" ? FILLS.glassDark : FILLS.glass;
 
     const TRANSITION = Object.freeze({
-      openExpand: 0.95,
-      openCover: 0.95,
-      coveredHold: 0.22,
-      fadeOut: 1.65,
-      closeCollapse: 0.9,
-      closeReset: 0.95,
+      openExpand: 0.34,
+      openCover: 0.36,
+      coveredHold: 0.05,
+      fadeOut: 0.62,
+      closeCollapse: 0.34,
+      closeReset: 0.36,
     });
 
     const validViews = new Set(["home", "about", ...Object.keys(PROJECT_META)]);
     let currentView = validViews.has(document.body.dataset.view) ? document.body.dataset.view : "home";
     let isAnimating = false;
-    const blurState = { blur: 0, sat: 1 };
-
-    const applyOverlayBlur = () => {
-      const value = `blur(${blurState.blur.toFixed(2)}px) saturate(${blurState.sat.toFixed(3)})`;
-      pageTransition.style.backdropFilter = value;
-      pageTransition.style.webkitBackdropFilter = value;
-    };
 
     const getProjectTransitionFill = (view) => {
       const tint = FILLS.tints[view];
@@ -1468,10 +1461,6 @@ onReady(() => {
     };
 
     const resetOverlay = () => {
-      window.gsap.killTweensOf(blurState);
-      blurState.blur = 0;
-      blurState.sat = 1;
-      applyOverlayBlur();
       setOverlayVisibility(false);
       setOverlayShape(SHAPES.collapsed);
       setOverlayFill("glass");
@@ -1656,10 +1645,6 @@ onReady(() => {
       isAnimating = true;
       window.gsap.killTweensOf(pageTransition);
       window.gsap.killTweensOf(pageTransitionPath);
-      window.gsap.killTweensOf(blurState);
-      blurState.blur = 0;
-      blurState.sat = 1;
-      applyOverlayBlur();
 
       pageTransition.classList.add("is-active");
       window.gsap.set(pageTransition, { autoAlpha: 0 });
@@ -1682,19 +1667,8 @@ onReady(() => {
           pageTransition,
           {
             autoAlpha: 1,
-            duration: 0.65,
-            ease: "sine.inOut",
-          },
-          0
-        )
-        .to(
-          blurState,
-          {
-            blur: 20,
-            sat: 1.45,
-            duration: TRANSITION.openExpand + TRANSITION.openCover,
-            ease: "sine.inOut",
-            onUpdate: applyOverlayBlur,
+            duration: 0.22,
+            ease: "power1.out",
           },
           0
         )
@@ -1703,7 +1677,7 @@ onReady(() => {
           {
             duration: TRANSITION.openExpand,
             morphSVG: SHAPES.crest,
-            ease: "sine.in",
+            ease: "power2.in",
           },
           0
         )
@@ -1712,7 +1686,7 @@ onReady(() => {
           {
             duration: TRANSITION.openCover,
             morphSVG: SHAPES.covered,
-            ease: "sine.out",
+            ease: "power2.out",
           },
           TRANSITION.openExpand
         )
@@ -1722,27 +1696,12 @@ onReady(() => {
         .add(() => {
           schedulePanelAutoplay(projectPanelsByView.get(targetView));
         })
-        .to(
-          blurState,
-          {
-            blur: 0,
-            sat: 1,
-            delay: TRANSITION.coveredHold,
-            duration: TRANSITION.fadeOut * 0.9,
-            ease: "power1.out",
-            onUpdate: applyOverlayBlur,
-          }
-        )
-        .to(
-          pageTransition,
-          {
-            autoAlpha: 0,
-            delay: TRANSITION.coveredHold,
-            duration: TRANSITION.fadeOut,
-            ease: "power1.out",
-          },
-          "<"
-        );
+        .to(pageTransition, {
+          autoAlpha: 0,
+          delay: TRANSITION.coveredHold,
+          duration: TRANSITION.fadeOut,
+          ease: "power2.out",
+        });
     };
 
     const animateClose = () => {
@@ -1756,13 +1715,9 @@ onReady(() => {
       isAnimating = true;
       window.gsap.killTweensOf(pageTransition);
       window.gsap.killTweensOf(pageTransitionPath);
-      window.gsap.killTweensOf(blurState);
-      blurState.blur = 18;
-      blurState.sat = 1.4;
-      applyOverlayBlur();
 
-      applyView("home");
-      setOverlayVisibility(true);
+      pageTransition.classList.add("is-active");
+      window.gsap.set(pageTransition, { autoAlpha: 0 });
       setOverlayShape(SHAPES.covered);
       window.gsap.set(pageTransitionPath, { fill: transitionFill, stroke: transitionFill });
 
@@ -1775,42 +1730,43 @@ onReady(() => {
           },
         })
         .to(
-          blurState,
+          pageTransition,
           {
-            blur: 0,
-            sat: 1,
-            duration: TRANSITION.closeCollapse + TRANSITION.closeReset,
-            ease: "sine.inOut",
-            onUpdate: applyOverlayBlur,
+            autoAlpha: 1,
+            duration: 0.16,
+            ease: "power1.out",
           },
           0
         )
+        .add(() => {
+          applyView("home");
+        }, 0.16)
         .to(
           pageTransitionPath,
           {
             duration: TRANSITION.closeCollapse,
             morphSVG: SHAPES.crest,
-            ease: "sine.in",
+            ease: "power2.in",
           },
-          0
+          0.16
         )
         .to(
           pageTransitionPath,
           {
             duration: TRANSITION.closeReset,
             morphSVG: SHAPES.collapsed,
-            ease: "sine.out",
+            ease: "power2.out",
           },
-          TRANSITION.closeCollapse
+          0.16 + TRANSITION.closeCollapse
         )
         .to(
           pageTransition,
           {
             autoAlpha: 0,
-            duration: 0.65,
-            ease: "sine.out",
+            duration: 0.24,
+            ease: "power1.out",
           },
-          `-=${0.55}`
+          `-=${0.2}`
         );
     };
 
