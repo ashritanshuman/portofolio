@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" fill="none">
+  <rect width="1280" height="720" fill="#141B29"/>
+  <rect x="96" y="84" width="1088" height="552" rx="20" fill="#0D121C" stroke="#26334D" stroke-width="2"/>
+  <circle cx="138" cy="124" r="7" fill="#FF5F56"/>
+  <circle cx="162" cy="124" r="7" fill="#FFBD2E"/>
+  <circle cx="186" cy="124" r="7" fill="#27C93F"/>
+  <text x="220" y="130" fill="#7D93B8" font-family="monospace" font-size="15">zsh — open-source-ai-sdk</text>
+  <text x="148" y="210" fill="#6FE3B0" font-family="monospace" font-size="20">$ npx create-agent-mesh@latest --rag pgvector --evals</text>
+  <text x="148" y="264" fill="#CBD5E1" font-family="monospace" font-size="18">✓ Scaffolded TypeScript + FastAPI agent runtime</text>
+  <text x="148" y="304" fill="#CBD5E1" font-family="monospace" font-size="18">✓ Configured typed tool schemas &amp; Zod validation</text>
+  <text x="148" y="344" fill="#CBD5E1" font-family="monospace" font-size="18">✓ Wired OpenTelemetry trace exporter &amp; benchmark suite</text>
+  <text x="148" y="408" fill="#7AB3FF" font-family="monospace" font-size="18">→ 42/42 integration assertions passing in 1.84s</text>
+  <rect x="148" y="468" width="984" height="112" rx="14" fill="#162033" stroke="#2D4063"/>
+  <text x="180" y="514" fill="#FFFFFF" font-family="DM Sans, sans-serif" font-size="20" font-weight="700">Modular Open-Source Developer Tooling</text>
+  <text x="180" y="548" fill="#9BB3D6" font-family="DM Sans, sans-serif" font-size="15">Zero-boilerplate CLI templates, typed LLM streaming hooks, and reproducible ML evals.</text>
+</svg>

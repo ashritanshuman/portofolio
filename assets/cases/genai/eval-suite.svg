@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" fill="none">
+  <rect width="1280" height="720" fill="#ECECE9"/>
+  <rect x="96" y="84" width="1088" height="552" rx="22" fill="#FFFFFF" stroke="#DFDDD6" stroke-width="2"/>
+  <text x="148" y="148" fill="#161616" font-family="DM Sans, sans-serif" font-size="28" font-weight="700">LLM Evaluation &amp; Fine-Tuning Harness</text>
+  <text x="148" y="180" fill="#6B6B67" font-family="DM Sans, sans-serif" font-size="16">LoRA / DPO alignment pipeline · Automated LLM-as-a-Judge &amp; regression gating</text>
+  <!-- Bar chart -->
+  <rect x="148" y="220" width="984" height="360" rx="16" fill="#F8F7F4" stroke="#E6E4DC"/>
+  <text x="184" y="264" fill="#161616" font-family="DM Sans, sans-serif" font-size="17" font-weight="700">Benchmark Pass Rate (%) Across Model Iterations</text>
+  <line x1="184" y1="510" x2="1096" y2="510" stroke="#DCDAD2" stroke-width="2"/>
+  <rect x="230" y="380" width="120" height="130" rx="10" fill="#D5D8E0"/>
+  <text x="258" y="366" fill="#555" font-family="DM Sans, sans-serif" font-size="15" font-weight="700">64.2%</text>
+  <text x="248" y="542" fill="#666" font-family="DM Sans, sans-serif" font-size="14">Zero-Shot</text>
+  <rect x="420" y="340" width="120" height="170" rx="10" fill="#9BBDF9"/>
+  <text x="448" y="326" fill="#335" font-family="DM Sans, sans-serif" font-size="15" font-weight="700">78.6%</text>
+  <text x="434" y="542" fill="#666" font-family="DM Sans, sans-serif" font-size="14">Prompt + RAG</text>
+  <rect x="610" y="302" width="120" height="208" rx="10" fill="#5D96F8"/>
+  <text x="638" y="288" fill="#1D4ED8" font-family="DM Sans, sans-serif" font-size="15" font-weight="700">89.4%</text>
+  <text x="630" y="542" fill="#666" font-family="DM Sans, sans-serif" font-size="14">SFT LoRA</text>
+  <rect x="800" y="274" width="120" height="236" rx="10" fill="#161616"/>
+  <text x="828" y="260" fill="#161616" font-family="DM Sans, sans-serif" font-size="15" font-weight="700">95.8%</text>
+  <text x="812" y="542" fill="#161616" font-family="DM Sans, sans-serif" font-size="14" font-weight="700">SFT + DPO</text>
+  <rect x="960" y="294" width="136" height="120" rx="14" fill="#FFFFFF" stroke="#E2E0D8"/>
+  <text x="984" y="336" fill="#118A4B" font-family="DM Sans, sans-serif" font-size="24" font-weight="700">-62%</text>
+  <text x="984" y="362" fill="#555" font-family="DM Sans, sans-serif" font-size="13">Inference Cost</text>
+  <text x="984" y="384" fill="#555" font-family="DM Sans, sans-serif" font-size="13">vs Frontier API</text>
+</svg>

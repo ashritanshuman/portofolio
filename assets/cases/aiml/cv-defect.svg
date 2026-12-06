@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" fill="none">
+  <rect width="1280" height="720" fill="#111317"/>
+  <rect x="72" y="64" width="1136" height="592" rx="20" fill="#181B22" stroke="#2B313D" stroke-width="2"/>
+  <text x="116" y="122" fill="#FFFFFF" font-family="DM Sans, sans-serif" font-size="26" font-weight="700">Real-Time Computer Vision Detection Pipeline</text>
+  <text x="116" y="152" fill="#8C96A8" font-family="DM Sans, sans-serif" font-size="15">YOLOv8 + TensorRT FP16 Quantization · 118 FPS Edge Inference</text>
+  <rect x="116" y="186" width="680" height="420" rx="14" fill="#0D0F13" stroke="#2D3442"/>
+  <!-- Bounding boxes -->
+  <rect x="184" y="248" width="210" height="160" rx="6" stroke="#36D399" stroke-width="3" fill="#36D399" fill-opacity="0.08"/>
+  <rect x="184" y="220" width="144" height="28" rx="4" fill="#36D399"/>
+  <text x="194" y="239" fill="#0B1310" font-family="DM Sans, sans-serif" font-size="13" font-weight="700">component_ok 0.99</text>
+  <rect x="460" y="310" width="240" height="184" rx="6" stroke="#F59E0B" stroke-width="3" fill="#F59E0B" fill-opacity="0.1"/>
+  <rect x="460" y="282" width="166" height="28" rx="4" fill="#F59E0B"/>
+  <text x="470" y="301" fill="#141004" font-family="DM Sans, sans-serif" font-size="13" font-weight="700">micro_anomaly 0.94</text>
+  <!-- Metrics right -->
+  <rect x="824" y="186" width="336" height="128" rx="14" fill="#1F242E" stroke="#303746"/>
+  <text x="852" y="232" fill="#8C96A8" font-family="DM Sans, sans-serif" font-size="14">mAP@0.5:0.95</text>
+  <text x="852" y="278" fill="#FFFFFF" font-family="DM Sans, sans-serif" font-size="38" font-weight="700">94.7%</text>
+  <rect x="824" y="332" width="336" height="128" rx="14" fill="#1F242E" stroke="#303746"/>
+  <text x="852" y="378" fill="#8C96A8" font-family="DM Sans, sans-serif" font-size="14">End-to-End Frame Latency</text>
+  <text x="852" y="424" fill="#36D399" font-family="DM Sans, sans-serif" font-size="38" font-weight="700">8.4 ms</text>
+  <rect x="824" y="478" width="336" height="128" rx="14" fill="#1F242E" stroke="#303746"/>
+  <text x="852" y="524" fill="#8C96A8" font-family="DM Sans, sans-serif" font-size="14">Model Footprint (ONNX)</text>
+  <text x="852" y="570" fill="#7AB3FF" font-family="DM Sans, sans-serif" font-size="38" font-weight="700">14.2 MB</text>
+</svg>

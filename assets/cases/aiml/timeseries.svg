@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" fill="none">
+  <rect width="1280" height="720" fill="#F4F2ED"/>
+  <rect x="80" y="72" width="1120" height="576" rx="22" fill="#FFFFFF" stroke="#E4E1D9" stroke-width="2"/>
+  <text x="128" y="132" fill="#161616" font-family="DM Sans, sans-serif" font-size="26" font-weight="700">Temporal Fusion Transformer · Demand Forecasting</text>
+  <text x="128" y="164" fill="#6E6E6A" font-family="DM Sans, sans-serif" font-size="15">Multi-horizon quantile predictions (P10 / P50 / P90) trained on PyTorch Lightning</text>
+  <rect x="128" y="200" width="1024" height="396" rx="16" fill="#FAF9F6" stroke="#E8E5DD"/>
+  <!-- Confidence band -->
+  <path d="M180 490 C280 460, 360 410, 480 420 C600 430, 680 350, 780 330 C890 310, 980 250, 1080 230 L1080 350 C980 360, 890 400, 780 410 C680 420, 600 480, 480 470 C360 460, 280 510, 180 520 Z" fill="#4F8DFF" fill-opacity="0.16"/>
+  <!-- Actual -->
+  <path d="M180 505 C280 485, 360 435, 480 445 C580 452, 650 390, 720 375" stroke="#161616" stroke-width="4" stroke-linecap="round"/>
+  <!-- Forecast -->
+  <path d="M720 375 C750 368, 765 365, 780 370 C890 355, 980 305, 1080 290" stroke="#4F8DFF" stroke-width="4" stroke-dasharray="9 7" stroke-linecap="round"/>
+  <line x1="720" y1="230" x2="720" y2="550" stroke="#D1CFC7" stroke-width="2" stroke-dasharray="5 5"/>
+  <text x="734" y="256" fill="#4F8DFF" font-family="DM Sans, sans-serif" font-size="14" font-weight="700">Forecast Horizon →</text>
+</svg>

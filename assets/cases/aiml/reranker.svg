@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" fill="none">
+  <rect width="1280" height="720" fill="#0F1419"/>
+  <rect x="88" y="76" width="1104" height="568" rx="20" fill="#171E26" stroke="#2A3542" stroke-width="2"/>
+  <text x="136" y="138" fill="#FFFFFF" font-family="DM Sans, sans-serif" font-size="26" font-weight="700">Hybrid Semantic Search &amp; Cross-Encoder Reranking</text>
+  <text x="136" y="170" fill="#8FA0B5" font-family="DM Sans, sans-serif" font-size="15">Dense BGE-M3 Embeddings + Sparse SPLADE + Reciprocal Rank Fusion</text>
+  <rect x="136" y="218" width="290" height="360" rx="14" fill="#1E2732" stroke="#314052"/>
+  <text x="164" y="262" fill="#7AB3FF" font-family="DM Sans, sans-serif" font-size="15" font-weight="700">01 · Query Expansion</text>
+  <text x="164" y="298" fill="#C9D4E2" font-family="DM Sans, sans-serif" font-size="14">HyDE + Multi-Query</text>
+  <text x="164" y="324" fill="#8FA0B5" font-family="DM Sans, sans-serif" font-size="13">Vector Dimension: 1024</text>
+  <rect x="164" y="354" width="234" height="190" rx="10" fill="#131920"/>
+  <text x="182" y="390" fill="#6FE3B0" font-family="monospace" font-size="13">top_k = 100</text>
+  <text x="182" y="418" fill="#9BB0C9" font-family="monospace" font-size="13">ef_search = 128</text>
+  <text x="182" y="446" fill="#9BB0C9" font-family="monospace" font-size="13">recall@100: 0.992</text>
+  <rect x="488" y="218" width="290" height="360" rx="14" fill="#1E2732" stroke="#314052"/>
+  <text x="516" y="262" fill="#F2C94C" font-family="DM Sans, sans-serif" font-size="15" font-weight="700">02 · RRF + Reranker</text>
+  <text x="516" y="298" fill="#C9D4E2" font-family="DM Sans, sans-serif" font-size="14">Cross-Encoder Scoring</text>
+  <text x="516" y="324" fill="#8FA0B5" font-family="DM Sans, sans-serif" font-size="13">Batch FP16 · 18ms</text>
+  <rect x="516" y="354" width="234" height="190" rx="10" fill="#131920"/>
+  <text x="534" y="390" fill="#F2C94C" font-family="monospace" font-size="13">nDCG@10: 0.914</text>
+  <text x="534" y="418" fill="#9BB0C9" font-family="monospace" font-size="13">MRR@10: 0.887</text>
+  <text x="534" y="446" fill="#9BB0C9" font-family="monospace" font-size="13">+24% over BM25</text>
+  <rect x="840" y="218" width="304" height="360" rx="14" fill="#1E2732" stroke="#314052"/>
+  <text x="868" y="262" fill="#6FE3B0" font-family="DM Sans, sans-serif" font-size="15" font-weight="700">03 · Grounded Output</text>
+  <text x="868" y="298" fill="#C9D4E2" font-family="DM Sans, sans-serif" font-size="14">Top-5 Verified Spans</text>
+  <text x="868" y="324" fill="#8FA0B5" font-family="DM Sans, sans-serif" font-size="13">Zero Cold-Start Drift</text>
+  <rect x="868" y="354" width="248" height="190" rx="10" fill="#131920"/>
+  <text x="886" y="390" fill="#7AB3FF" font-family="monospace" font-size="13">p95_total: 46ms</text>
+  <text x="886" y="418" fill="#9BB0C9" font-family="monospace" font-size="13">qps_sustained: 1.4k</text>
+  <text x="886" y="446" fill="#9BB0C9" font-family="monospace" font-size="13">cache_hit: 71%</text>
+</svg>

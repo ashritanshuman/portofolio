@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="g-genai" x1="0" y1="0" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7D23B"/>
+      <stop offset="100%" stop-color="#E6B61A"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="28" fill="url(#g-genai)"/>
+  <rect x="26" y="30" width="68" height="60" rx="7" stroke="#111111" stroke-width="6.5"/>
+  <path d="M39 46L50 56L39 66" stroke="#111111" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M56 66H75" stroke="#111111" stroke-width="6.5" stroke-linecap="round"/>
+  <path d="M84 39L86.4 44.6L92 47L86.4 49.4L84 55L81.6 49.4L76 47L81.6 44.6L84 39Z" fill="#111111"/>
+</svg>

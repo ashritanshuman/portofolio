@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 96" fill="none">
+  <path d="M38 18L64 33V63L38 78L12 63V33L38 18Z" stroke="#161616" stroke-width="4.5" stroke-linejoin="round"/>
+  <path d="M12 33L38 48L64 33M38 48V78" stroke="#4F8DFF" stroke-width="4.2" stroke-linejoin="round"/>
+  <text x="82" y="60" fill="#161616" font-family="DM Sans, Helvetica Neue, sans-serif" font-size="40" font-weight="700" letter-spacing="-0.035em">3D &amp; Motion</text>
+</svg>

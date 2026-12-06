@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" fill="none">
+  <rect width="1280" height="720" fill="#F4F2ED"/>
+  <rect x="96" y="76" width="1088" height="568" rx="24" fill="#FFFFFF" stroke="#E4E1D9" stroke-width="2"/>
+  <text x="148" y="138" fill="#161616" font-family="DM Sans, sans-serif" font-size="28" font-weight="700">Type-Safe Full-Stack Web Architecture</text>
+  <text x="148" y="170" fill="#6B6B67" font-family="DM Sans, sans-serif" font-size="16">Next.js App Router · React Server Components · Edge Middleware · Prisma + PostgreSQL</text>
+  <rect x="148" y="216" width="312" height="372" rx="16" fill="#F8F7F4" stroke="#E7E4DC"/>
+  <text x="180" y="264" fill="#161616" font-family="DM Sans, sans-serif" font-size="20" font-weight="700">Frontend Layer</text>
+  <text x="180" y="304" fill="#555" font-family="DM Sans, sans-serif" font-size="15">• React 19 + TypeScript</text>
+  <text x="180" y="336" fill="#555" font-family="DM Sans, sans-serif" font-size="15">• GSAP &amp; Motion choreography</text>
+  <text x="180" y="368" fill="#555" font-family="DM Sans, sans-serif" font-size="15">• Optimistic UI mutations</text>
+  <text x="180" y="400" fill="#555" font-family="DM Sans, sans-serif" font-size="15">• 99 Lighthouse Performance</text>
+  <rect x="484" y="216" width="312" height="372" rx="16" fill="#161616"/>
+  <text x="516" y="264" fill="#FFFFFF" font-family="DM Sans, sans-serif" font-size="20" font-weight="700">API &amp; AI Gateway</text>
+  <text x="516" y="304" fill="#D1D5DB" font-family="DM Sans, sans-serif" font-size="15">• tRPC + FastAPI microservices</text>
+  <text x="516" y="336" fill="#D1D5DB" font-family="DM Sans, sans-serif" font-size="15">• SSE token streaming</text>
+  <text x="516" y="368" fill="#D1D5DB" font-family="DM Sans, sans-serif" font-size="15">• Rate-limiting via Redis</text>
+  <text x="516" y="400" fill="#D1D5DB" font-family="DM Sans, sans-serif" font-size="15">• OAuth2 + RBAC middleware</text>
+  <rect x="820" y="216" width="312" height="372" rx="16" fill="#F8F7F4" stroke="#E7E4DC"/>
+  <text x="852" y="264" fill="#161616" font-family="DM Sans, sans-serif" font-size="20" font-weight="700">Data &amp; Persistence</text>
+  <text x="852" y="304" fill="#555" font-family="DM Sans, sans-serif" font-size="15">• PostgreSQL + pgvector</text>
+  <text x="852" y="336" fill="#555" font-family="DM Sans, sans-serif" font-size="15">• Read-replica query routing</text>
+  <text x="852" y="368" fill="#555" font-family="DM Sans, sans-serif" font-size="15">• Async job queues (BullMQ)</text>
+  <text x="852" y="400" fill="#555" font-family="DM Sans, sans-serif" font-size="15">• Zero-downtime migrations</text>
+</svg>

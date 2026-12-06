@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" fill="none">
+  <rect width="1280" height="720" fill="#101216"/>
+  <radialGradient id="rg1" cx="0.25" cy="0.2" r="0.75">
+    <stop offset="0%" stop-color="#4F8DFF" stop-opacity="0.22"/>
+    <stop offset="100%" stop-color="#101216" stop-opacity="0"/>
+  </radialGradient>
+  <rect width="1280" height="720" fill="url(#rg1)"/>
+  <rect x="88" y="76" width="1104" height="568" rx="20" fill="#171A21" stroke="#2B303B" stroke-width="2"/>
+  <circle cx="128" cy="112" r="7" fill="#FF5F56"/>
+  <circle cx="152" cy="112" r="7" fill="#FFBD2E"/>
+  <circle cx="176" cy="112" r="7" fill="#27C93F"/>
+  <rect x="220" y="98" width="240" height="28" rx="8" fill="#212630"/>
+  <text x="242" y="117" fill="#9AA5B8" font-family="DM Sans, sans-serif" font-size="14">Agentic RAG Workspace · v2.4</text>
+  <!-- Left sidebar -->
+  <rect x="116" y="156" width="290" height="456" rx="14" fill="#12151B" stroke="#252A34"/>
+  <text x="140" y="194" fill="#E5E9F0" font-family="DM Sans, sans-serif" font-size="16" font-weight="700">Retrieved Context</text>
+  <rect x="140" y="216" width="242" height="84" rx="10" fill="#1B202A" stroke="#313A4A"/>
+  <text x="156" y="244" fill="#7AB3FF" font-family="DM Sans, sans-serif" font-size="13" font-weight="700">chunk_042 · vector=0.94</text>
+  <text x="156" y="268" fill="#9AA5B8" font-family="DM Sans, sans-serif" font-size="13">Hybrid BM25 + HNSW dense</text>
+  <text x="156" y="286" fill="#9AA5B8" font-family="DM Sans, sans-serif" font-size="13">reranking with cross-encoder</text>
+  <rect x="140" y="316" width="242" height="84" rx="10" fill="#1B202A" stroke="#252A34"/>
+  <text x="156" y="344" fill="#6FE3B0" font-family="DM Sans, sans-serif" font-size="13" font-weight="700">tool_call · sql_analytics</text>
+  <text x="156" y="368" fill="#9AA5B8" font-family="DM Sans, sans-serif" font-size="13">Latency p95: 142ms · verified</text>
+  <text x="156" y="386" fill="#9AA5B8" font-family="DM Sans, sans-serif" font-size="13">citations grounded inline</text>
+  <rect x="140" y="416" width="242" height="84" rx="10" fill="#1B202A" stroke="#252A34"/>
+  <text x="156" y="444" fill="#F2C94C" font-family="DM Sans, sans-serif" font-size="13" font-weight="700">guardrail · hallucination_check</text>
+  <text x="156" y="468" fill="#9AA5B8" font-family="DM Sans, sans-serif" font-size="13">Faithfulness score: 0.98</text>
+  <text x="156" y="486" fill="#9AA5B8" font-family="DM Sans, sans-serif" font-size="13">Zero ungrounded spans</text>
+  <!-- Main conversation panel -->
+  <rect x="430" y="156" width="734" height="456" rx="14" fill="#12151B" stroke="#252A34"/>
+  <rect x="462" y="188" width="460" height="58" rx="14" fill="#212836"/>
+  <text x="486" y="222" fill="#F5F7FA" font-family="DM Sans, sans-serif" font-size="16">Synthesize Q3 latency regressions across microservices &amp; propose fixes.</text>
+  <rect x="462" y="268" width="670" height="240" rx="14" fill="#181D27" stroke="#2C3444"/>
+  <text x="488" y="304" fill="#7AB3FF" font-family="DM Sans, sans-serif" font-size="14" font-weight="700">ASSISTANT · STREAMING SSE</text>
+  <text x="488" y="338" fill="#E6EAF0" font-family="DM Sans, sans-serif" font-size="16">1. Identified p99 spike (+180ms) in embedding-worker batch</text>
+  <text x="488" y="366" fill="#E6EAF0" font-family="DM Sans, sans-serif" font-size="16">   re-indexing [source: telemetry/chunk_042].</text>
+  <text x="488" y="406" fill="#E6EAF0" font-family="DM Sans, sans-serif" font-size="16">2. Switched to async pgvector HNSW partial index with</text>
+  <text x="488" y="434" fill="#E6EAF0" font-family="DM Sans, sans-serif" font-size="16">   Redis semantic cache (68% hit-rate projection).</text>
+  <rect x="488" y="458" width="176" height="32" rx="8" fill="#23324D"/>
+  <text x="506" y="479" fill="#8CC0FF" font-family="DM Sans, sans-serif" font-size="13" font-weight="700">Run Benchmark PR →</text>
+  <rect x="462" y="532" width="670" height="52" rx="12" fill="#191E28" stroke="#2D3545"/>
+  <text x="486" y="563" fill="#6F7B8F" font-family="DM Sans, sans-serif" font-size="15">Ask follow-up or invoke tool...</text>
+</svg>

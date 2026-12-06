@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" fill="none">
+  <rect width="1280" height="720" fill="#111215"/>
+  <rect x="104" y="88" width="1072" height="544" rx="22" fill="#181A20" stroke="#2B303A" stroke-width="2"/>
+  <text x="156" y="152" fill="#FFFFFF" font-family="DM Sans, sans-serif" font-size="28" font-weight="700">Core Web Vitals &amp; Edge Delivery</text>
+  <circle cx="290" cy="360" r="96" stroke="#22C55E" stroke-width="12" fill="#22C55E" fill-opacity="0.08"/>
+  <text x="242" y="374" fill="#22C55E" font-family="DM Sans, sans-serif" font-size="52" font-weight="700">100</text>
+  <text x="234" y="492" fill="#A1A1AA" font-family="DM Sans, sans-serif" font-size="18">Performance</text>
+  <circle cx="540" cy="360" r="96" stroke="#22C55E" stroke-width="12" fill="#22C55E" fill-opacity="0.08"/>
+  <text x="492" y="374" fill="#22C55E" font-family="DM Sans, sans-serif" font-size="52" font-weight="700">100</text>
+  <text x="484" y="492" fill="#A1A1AA" font-family="DM Sans, sans-serif" font-size="18">Accessibility</text>
+  <circle cx="790" cy="360" r="96" stroke="#22C55E" stroke-width="12" fill="#22C55E" fill-opacity="0.08"/>
+  <text x="742" y="374" fill="#22C55E" font-family="DM Sans, sans-serif" font-size="52" font-weight="700">100</text>
+  <text x="734" y="492" fill="#A1A1AA" font-family="DM Sans, sans-serif" font-size="18">Best Practices</text>
+  <circle cx="1040" cy="360" r="96" stroke="#22C55E" stroke-width="12" fill="#22C55E" fill-opacity="0.08"/>
+  <text x="992" y="374" fill="#22C55E" font-family="DM Sans, sans-serif" font-size="52" font-weight="700">100</text>
+  <text x="1020" y="492" fill="#A1A1AA" font-family="DM Sans, sans-serif" font-size="18">SEO</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" fill="none">
+  <rect width="1280" height="720" fill="#FFF9F3"/>
+  <rect x="88" y="76" width="1104" height="568" rx="24" fill="#FFFFFF" stroke="#EFE2D3" stroke-width="2"/>
+  <text x="140" y="138" fill="#161616" font-family="DM Sans, sans-serif" font-size="28" font-weight="700">GPU Inference Autoscaler &amp; Edge Mesh</text>
+  <text x="140" y="170" fill="#786E65" font-family="DM Sans, sans-serif" font-size="16">Docker + Kubernetes HPA on Token Queue Depth · vLLM Tensor Parallelism</text>
+  <rect x="140" y="216" width="1000" height="368" rx="18" fill="#FDFBF8" stroke="#EFE6DA"/>
+  <rect x="188" y="340" width="180" height="110" rx="14" fill="#FF7A1A"/>
+  <text x="218" y="388" fill="#FFFFFF" font-family="DM Sans, sans-serif" font-size="18" font-weight="700">Edge Ingress</text>
+  <text x="218" y="416" fill="#FFE7D4" font-family="DM Sans, sans-serif" font-size="14">SSE + WebSockets</text>
+  <path d="M368 395H448" stroke="#161616" stroke-width="3.5" stroke-dasharray="6 6"/>
+  <rect x="448" y="264" width="210" height="110" rx="14" fill="#161616"/>
+  <text x="478" y="312" fill="#FFFFFF" font-family="DM Sans, sans-serif" font-size="18" font-weight="700">Redis Stream Bus</text>
+  <text x="478" y="340" fill="#A1A1AA" font-family="DM Sans, sans-serif" font-size="14">Semantic Cache + Queue</text>
+  <rect x="448" y="416" width="210" height="110" rx="14" fill="#161616"/>
+  <text x="478" y="464" fill="#FFFFFF" font-family="DM Sans, sans-serif" font-size="18" font-weight="700">Observability</text>
+  <text x="478" y="492" fill="#A1A1AA" font-family="DM Sans, sans-serif" font-size="14">OpenTelemetry + Grafana</text>
+  <path d="M658 320H750M658 470H750" stroke="#161616" stroke-width="3.5" stroke-dasharray="6 6"/>
+  <rect x="750" y="264" width="330" height="262" rx="16" fill="#FFF3E8" stroke="#FFBE8F" stroke-width="2"/>
+  <text x="784" y="314" fill="#161616" font-family="DM Sans, sans-serif" font-size="20" font-weight="700">vLLM Worker Pool</text>
+  <rect x="784" y="340" width="262" height="52" rx="10" fill="#FFFFFF" stroke="#F0D4BC"/>
+  <text x="806" y="372" fill="#161616" font-family="DM Sans, sans-serif" font-size="15">Pod 01 · Continuous Batching</text>
+  <rect x="784" y="406" width="262" height="52" rx="10" fill="#FFFFFF" stroke="#F0D4BC"/>
+  <text x="806" y="438" fill="#161616" font-family="DM Sans, sans-serif" font-size="15">Pod 02 · PagedAttention KV</text>
+  <text x="784" y="494" fill="#B84B00" font-family="DM Sans, sans-serif" font-size="14" font-weight="700">3.8x Throughput · 99.95% Uptime</text>
+</svg>

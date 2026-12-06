@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" fill="none">
+  <rect width="1280" height="720" fill="#F4F2ED"/>
+  <rect x="84" y="72" width="1112" height="576" rx="24" fill="#FFFFFF" stroke="#E4E1D9" stroke-width="2"/>
+  <text x="132" y="134" fill="#161616" font-family="DM Sans, sans-serif" font-size="28" font-weight="700">Multimodal Vision &amp; Code Studio</text>
+  <text x="132" y="166" fill="#6E6E6A" font-family="DM Sans, sans-serif" font-size="16">Real-time WebRTC audio + vision token streaming · Sub-350ms turn latency</text>
+  <rect x="132" y="204" width="480" height="396" rx="16" fill="#14161A"/>
+  <circle cx="372" cy="364" r="92" stroke="#4F8DFF" stroke-width="3" stroke-dasharray="8 8"/>
+  <circle cx="372" cy="364" r="56" fill="#4F8DFF" fill-opacity="0.18" stroke="#7EB0FF" stroke-width="2.5"/>
+  <path d="M332 364H348L358 336L372 392L386 346L396 364H412" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="272" y="512" fill="#A0AEC0" font-family="DM Sans, sans-serif" font-size="15">WebRTC Audio + Frame Stream Active</text>
+  <rect x="644" y="204" width="504" height="184" rx="16" fill="#F8F7F4" stroke="#E7E4DC"/>
+  <text x="676" y="246" fill="#161616" font-family="DM Sans, sans-serif" font-size="18" font-weight="700">Structured Function Execution</text>
+  <rect x="676" y="270" width="440" height="88" rx="10" fill="#181A1F"/>
+  <text x="698" y="302" fill="#7AD3A8" font-family="monospace" font-size="14">tool: inspect_ui_screenshot(viewport="1440x900")</text>
+  <text x="698" y="328" fill="#A9B4C6" font-family="monospace" font-size="14">status: 200 OK · 3 layout diffs detected · patch ready</text>
+  <rect x="644" y="416" width="504" height="184" rx="16" fill="#F8F7F4" stroke="#E7E4DC"/>
+  <text x="676" y="458" fill="#161616" font-family="DM Sans, sans-serif" font-size="18" font-weight="700">Evaluation Telemetry</text>
+  <rect x="676" y="484" width="132" height="84" rx="12" fill="#FFFFFF" stroke="#E6E3DB"/>
+  <text x="694" y="522" fill="#161616" font-family="DM Sans, sans-serif" font-size="26" font-weight="700">310ms</text>
+  <text x="694" y="548" fill="#6E6E6A" font-family="DM Sans, sans-serif" font-size="13">Time to First Token</text>
+  <rect x="828" y="484" width="132" height="84" rx="12" fill="#FFFFFF" stroke="#E6E3DB"/>
+  <text x="846" y="522" fill="#161616" font-family="DM Sans, sans-serif" font-size="26" font-weight="700">98.4%</text>
+  <text x="846" y="548" fill="#6E6E6A" font-family="DM Sans, sans-serif" font-size="13">Schema Accuracy</text>
+  <rect x="980" y="484" width="136" height="84" rx="12" fill="#FFFFFF" stroke="#E6E3DB"/>
+  <text x="998" y="522" fill="#161616" font-family="DM Sans, sans-serif" font-size="26" font-weight="700">60fps</text>
+  <text x="998" y="548" fill="#6E6E6A" font-family="DM Sans, sans-serif" font-size="13">UI Diff Overlay</text>
+</svg>
