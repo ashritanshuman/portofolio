@@ -160,6 +160,8 @@ body[data-view]:not([data-view="home"]):not([data-view="about"]) .page-shell::be
 .page-transition.is-active {
   visibility: visible;
   z-index: 4;
+  backdrop-filter: blur(22px) saturate(1.6);
+  -webkit-backdrop-filter: blur(22px) saturate(1.6);
 }
 
 .page-transition__svg {
@@ -197,9 +199,7 @@ body[data-view]:not([data-view="home"]) .dock {
   opacity: 0;
   visibility: hidden;
   pointer-events: none;
-  transition:
-    opacity 240ms cubic-bezier(0.22, 1, 0.36, 1),
-    visibility 0ms linear 240ms;
+  transition: none;
 }
 
 .page-header {
@@ -211,9 +211,7 @@ body[data-view]:not([data-view="home"]) .dock {
   right: 0;
   z-index: 3;
   pointer-events: none;
-  transition:
-    opacity 320ms cubic-bezier(0.22, 1, 0.36, 1),
-    visibility 0ms linear 0ms;
+  transition: opacity 280ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .site-switcher {
@@ -521,7 +519,6 @@ body[data-view]:not([data-view="home"]) .dock {
   text-align: center;
   position: relative;
   z-index: 1;
-  transition: visibility 0ms linear 0ms;
 }
 
 .project-screen {
@@ -1387,6 +1384,7 @@ body[data-view]:not([data-view="home"]) .project-screen__back--fixed {
   .project-screen__inner {
     transition: opacity 200ms ease;
     transform: none !important;
+    animation: none !important;
   }
 
   .page-transition.is-active {
@@ -1890,12 +1888,12 @@ body[data-theme="dark"] .hero__stack-icon {
 body[data-view]:not([data-view="home"]) .hero {
   pointer-events: none;
   visibility: hidden;
-  transition: visibility 0ms linear 280ms;
 }
 
 body[data-view]:not([data-view="home"]) .hero__content {
   opacity: 0;
   transform: translateY(-4px) scale(0.995);
+  transition: none;
 }
 
 body[data-view]:not([data-view="home"]) .project-screen {
@@ -1905,6 +1903,19 @@ body[data-view]:not([data-view="home"]) .project-screen {
 body[data-view]:not([data-view="home"]) .project-screen__inner {
   opacity: 1;
   transform: translateY(-28px) scale(1);
+}
+
+@keyframes project-screen-unblur {
+  from {
+    filter: blur(12px);
+  }
+  to {
+    filter: blur(0px);
+  }
+}
+
+body[data-view]:not([data-view="home"]):not([data-view="about"]) .project-screen__inner {
+  animation: project-screen-unblur 620ms cubic-bezier(0.22, 1, 0.36, 1) 120ms backwards;
 }
 
 body[data-view]:not([data-view="home"]):not([data-view="about"]) .project-screen {
@@ -2145,9 +2156,7 @@ body[data-view="about"] .project-screen {
   bottom: 102px;
   transform: translateX(-50%);
   z-index: 2;
-  transition:
-    opacity 320ms cubic-bezier(0.22, 1, 0.36, 1),
-    visibility 0ms linear 0ms;
+  transition: opacity 280ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .dock__glass {

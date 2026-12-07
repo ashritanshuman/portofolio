@@ -1425,12 +1425,12 @@ onReady(() => {
       document.body.dataset.theme === "dark" ? FILLS.glassDark : FILLS.glass;
 
     const TRANSITION = Object.freeze({
-      openExpand: 0.34,
-      openCover: 0.36,
-      coveredHold: 0.05,
-      fadeOut: 0.62,
-      closeCollapse: 0.34,
-      closeReset: 0.36,
+      openExpand: 0.5,
+      openCover: 0.5,
+      coveredHold: 0.12,
+      fadeOut: 1.1,
+      closeCollapse: 0.5,
+      closeReset: 0.5,
     });
 
     const validViews = new Set(["home", "about", ...Object.keys(PROJECT_META)]);
@@ -1645,9 +1645,8 @@ onReady(() => {
       isAnimating = true;
       window.gsap.killTweensOf(pageTransition);
       window.gsap.killTweensOf(pageTransitionPath);
-
-      pageTransition.classList.add("is-active");
-      window.gsap.set(pageTransition, { autoAlpha: 0 });
+      setOverlayVisibility(true);
+      window.gsap.set(pageTransition, { autoAlpha: 1 });
       window.gsap.set(pageTransitionPath, {
         attr: { d: SHAPES.collapsed },
         fill: transitionFill,
@@ -1663,33 +1662,16 @@ onReady(() => {
             isAnimating = false;
           },
         })
-        .to(
-          pageTransition,
-          {
-            autoAlpha: 1,
-            duration: 0.22,
-            ease: "power1.out",
-          },
-          0
-        )
-        .to(
-          pageTransitionPath,
-          {
-            duration: TRANSITION.openExpand,
-            morphSVG: SHAPES.crest,
-            ease: "power2.in",
-          },
-          0
-        )
-        .to(
-          pageTransitionPath,
-          {
-            duration: TRANSITION.openCover,
-            morphSVG: SHAPES.covered,
-            ease: "power2.out",
-          },
-          TRANSITION.openExpand
-        )
+        .to(pageTransitionPath, {
+          duration: TRANSITION.openExpand,
+          morphSVG: SHAPES.crest,
+          ease: "power2.in",
+        })
+        .to(pageTransitionPath, {
+          duration: TRANSITION.openCover,
+          morphSVG: SHAPES.covered,
+          ease: "power2.out",
+        })
         .add(() => {
           applyView(targetView);
         })
@@ -1700,7 +1682,7 @@ onReady(() => {
           autoAlpha: 0,
           delay: TRANSITION.coveredHold,
           duration: TRANSITION.fadeOut,
-          ease: "power2.out",
+          ease: "power1.out",
         });
     };
 
@@ -1715,11 +1697,14 @@ onReady(() => {
       isAnimating = true;
       window.gsap.killTweensOf(pageTransition);
       window.gsap.killTweensOf(pageTransitionPath);
-
-      pageTransition.classList.add("is-active");
-      window.gsap.set(pageTransition, { autoAlpha: 0 });
+      applyView("home");
+      setOverlayVisibility(true);
       setOverlayShape(SHAPES.covered);
-      window.gsap.set(pageTransitionPath, { fill: transitionFill, stroke: transitionFill });
+      window.gsap.set(pageTransitionPath, {
+        fill: transitionFill,
+        stroke: transitionFill,
+        autoAlpha: 1,
+      });
 
       window.gsap
         .timeline({
@@ -1729,45 +1714,16 @@ onReady(() => {
             isAnimating = false;
           },
         })
-        .to(
-          pageTransition,
-          {
-            autoAlpha: 1,
-            duration: 0.16,
-            ease: "power1.out",
-          },
-          0
-        )
-        .add(() => {
-          applyView("home");
-        }, 0.16)
-        .to(
-          pageTransitionPath,
-          {
-            duration: TRANSITION.closeCollapse,
-            morphSVG: SHAPES.crest,
-            ease: "power2.in",
-          },
-          0.16
-        )
-        .to(
-          pageTransitionPath,
-          {
-            duration: TRANSITION.closeReset,
-            morphSVG: SHAPES.collapsed,
-            ease: "power2.out",
-          },
-          0.16 + TRANSITION.closeCollapse
-        )
-        .to(
-          pageTransition,
-          {
-            autoAlpha: 0,
-            duration: 0.24,
-            ease: "power1.out",
-          },
-          `-=${0.2}`
-        );
+        .to(pageTransitionPath, {
+          duration: TRANSITION.closeCollapse,
+          morphSVG: SHAPES.crest,
+          ease: "power2.in",
+        })
+        .to(pageTransitionPath, {
+          duration: TRANSITION.closeReset,
+          morphSVG: SHAPES.collapsed,
+          ease: "power2.out",
+        });
     };
 
     const transitionToView = (nextView) => {
