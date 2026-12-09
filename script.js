@@ -1265,12 +1265,12 @@ onReady(() => {
       document.body.dataset.theme === "dark" ? FILLS.glassDark : FILLS.glass;
 
     const TRANSITION = Object.freeze({
-      openExpand: 0.5,
-      openCover: 0.5,
-      coveredHold: 0.12,
-      fadeOut: 1.1,
-      closeCollapse: 0.5,
-      closeReset: 0.5,
+      openExpand: 0.44,
+      openCover: 0.46,
+      coveredHold: 0.16,
+      fadeOut: 0.96,
+      closeCollapse: 0.44,
+      closeReset: 0.46,
     });
 
     const validViews = new Set(["home", "about", ...PROJECT_VIEWS]);
@@ -1468,12 +1468,12 @@ onReady(() => {
         .to(pageTransitionPath, {
           duration: TRANSITION.openExpand,
           morphSVG: SHAPES.crest,
-          ease: "power2.in",
+          ease: "sine.in",
         })
         .to(pageTransitionPath, {
           duration: TRANSITION.openCover,
           morphSVG: SHAPES.covered,
-          ease: "power2.out",
+          ease: "sine.out",
         })
         .add(() => {
           applyView(targetView);
@@ -1482,7 +1482,7 @@ onReady(() => {
           autoAlpha: 0,
           delay: TRANSITION.coveredHold,
           duration: TRANSITION.fadeOut,
-          ease: "power1.out",
+          ease: "power2.out",
         });
     };
 
@@ -1517,12 +1517,12 @@ onReady(() => {
         .to(pageTransitionPath, {
           duration: TRANSITION.closeCollapse,
           morphSVG: SHAPES.crest,
-          ease: "power2.in",
+          ease: "sine.in",
         })
         .to(pageTransitionPath, {
           duration: TRANSITION.closeReset,
           morphSVG: SHAPES.collapsed,
-          ease: "power2.out",
+          ease: "sine.out",
         });
     };
 
