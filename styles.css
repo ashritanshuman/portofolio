@@ -32,6 +32,14 @@
 
 * {
   box-sizing: border-box;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+*::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
 }
 
 html,
@@ -1020,7 +1028,7 @@ body[data-view]:not([data-view="home"]) .project-screen__back--fixed {
   align-items: center;
   gap: 0;
   flex: 0 0 auto;
-  padding-right: 22px;
+  padding-right: 0;
 }
 
 .bbdo-project__awards-item {
@@ -1034,7 +1042,7 @@ body[data-view]:not([data-view="home"]) .project-screen__back--fixed {
   color: color-mix(in srgb, var(--page-fg) 62%, transparent);
 }
 
-.bbdo-project__awards-item:not(:last-child)::after {
+.bbdo-project__awards-item::after {
   content: "•";
   margin: 0 18px;
   color: color-mix(in srgb, var(--page-fg) 28%, transparent);
@@ -1090,7 +1098,7 @@ body[data-view]:not([data-view="home"]) .project-screen__back--fixed {
   align-items: center;
   gap: 0;
   flex: 0 0 auto;
-  padding-right: 22px;
+  padding-right: 0;
 }
 
 .alrosa-project__media-item {
@@ -1104,7 +1112,7 @@ body[data-view]:not([data-view="home"]) .project-screen__back--fixed {
   color: color-mix(in srgb, var(--page-fg) 62%, transparent);
 }
 
-.alrosa-project__media-item:not(:last-child)::after {
+.alrosa-project__media-item::after {
   content: "•";
   margin: 0 18px;
   color: color-mix(in srgb, var(--page-fg) 28%, transparent);
@@ -1173,7 +1181,6 @@ body[data-view]:not([data-view="home"]) .project-screen__back--fixed {
   .project-screen__inner {
     transition: opacity 200ms ease;
     transform: none !important;
-    animation: none !important;
   }
 
   .page-transition.is-active {
@@ -1691,19 +1698,6 @@ body[data-view]:not([data-view="home"]) .project-screen {
 body[data-view]:not([data-view="home"]) .project-screen__inner {
   opacity: 1;
   transform: translateY(-28px) scale(1);
-}
-
-@keyframes project-screen-unblur {
-  from {
-    filter: blur(12px);
-  }
-  to {
-    filter: blur(0px);
-  }
-}
-
-body[data-view]:not([data-view="home"]):not([data-view="about"]) .project-screen__inner {
-  animation: project-screen-unblur 620ms cubic-bezier(0.22, 1, 0.36, 1) 120ms backwards;
 }
 
 body[data-view]:not([data-view="home"]):not([data-view="about"]) .project-screen {
@@ -2539,6 +2533,7 @@ body[data-view="about"] .project-screen {
   .page-transition,
   .hero,
   .project-screen__back,
+  .bbdo-project__awards-marquee,
   .resume-project__hero,
   .resume-project__toolbar,
   .resume-project__footer {
