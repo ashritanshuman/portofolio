@@ -36,10 +36,6 @@ onReady(() => {
   const navItems = [...document.querySelectorAll(".nav-item")];
   const viewToggles = [...document.querySelectorAll("[data-view-toggle]")];
   const projectScreen = document.querySelector("#project-screen");
-  const projectTitle = document.querySelector("#project-title");
-  const projectEyebrow = document.querySelector(".project-screen__eyebrow");
-  const projectLede = document.querySelector(".project-screen__lede");
-  const genericProjectPanel = document.querySelector('[data-project-panel="generic"]');
   const fullstackProjectPanel = document.querySelector('[data-project-panel="fullstack"]');
   const cloudProjectPanel = document.querySelector('[data-project-panel="cloud"]');
   const opensourceProjectPanel = document.querySelector('[data-project-panel="opensource"]');
@@ -452,11 +448,16 @@ onReady(() => {
     ctx.restore();
   };
 
-  const syncMotionCanvasSize = (canvas) => {
-    const rect = canvas.getBoundingClientRect();
+  const syncMotionCanvasSize = (canvas, entry) => {
     const dpr = Math.min(window.devicePixelRatio || 1, 2);
-    const width = Math.max(320, Math.floor((rect.width || 960) * dpr));
-    const height = Math.max(180, Math.floor((rect.height || 540) * dpr));
+    if (!entry.sized || !entry.w || !entry.h) {
+      const rect = canvas.getBoundingClientRect();
+      entry.w = rect.width || 960;
+      entry.h = rect.height || 540;
+      entry.sized = rect.width > 0 && rect.height > 0;
+    }
+    const width = Math.max(320, Math.floor(entry.w * dpr));
+    const height = Math.max(180, Math.floor(entry.h * dpr));
     if (canvas.width !== width || canvas.height !== height) {
       canvas.width = width;
       canvas.height = height;
@@ -473,7 +474,7 @@ onReady(() => {
         return;
       }
       anyActive = true;
-      const { width, height, dpr } = syncMotionCanvasSize(canvas);
+      const { width, height, dpr } = syncMotionCanvasSize(canvas, entry);
       const ctx = canvas.getContext("2d");
       if (!ctx) return;
       ctx.save();
@@ -495,6 +496,9 @@ onReady(() => {
       const slide = canvas.closest("[data-project-gallery-slide], .case-gallery__slide");
       const slideActive = !(slide instanceof HTMLElement) || slide.hasAttribute("data-gallery-active");
       entry.active = Boolean(inActivePanel && slideActive);
+      if (entry.active) {
+        entry.sized = false;
+      }
     });
 
     if (prefersReducedMotion) {
@@ -507,12 +511,27 @@ onReady(() => {
     }
   };
 
+  const motionResizeObserver =
+    typeof window.ResizeObserver === "function"
+      ? new window.ResizeObserver((entries) => {
+          entries.forEach((observed) => {
+            const entry = motionCanvases.get(observed.target);
+            if (!entry) return;
+            entry.sized = false;
+          });
+        })
+      : null;
+
   document.querySelectorAll("canvas[data-motion-scene]").forEach((canvas) => {
     if (canvas instanceof HTMLCanvasElement) {
       motionCanvases.set(canvas, {
         scene: canvas.dataset.motionScene || "portfolio-morph",
         active: false,
+        sized: false,
+        w: 0,
+        h: 0,
       });
+      motionResizeObserver?.observe(canvas);
     }
   });
 
@@ -567,38 +586,8 @@ onReady(() => {
     return true;
   };
 
-  const hydrateDeferredVideo = (video) => {
-    if (!(video instanceof HTMLVideoElement)) {
-      return;
-    }
-
-    let didUpdateSource = false;
-    const poster = video.dataset.poster?.trim();
-
-    if (poster && video.getAttribute("poster") !== poster) {
-      video.setAttribute("poster", poster);
-    }
-
-    video.querySelectorAll("source[data-src]").forEach((source) => {
-      didUpdateSource = assignDeferredSource(source) || didUpdateSource;
-    });
-
-    if (didUpdateSource) {
-      video.load();
-    }
-  };
-
   const hydrateDeferredMedia = (element) => {
-    if (element instanceof HTMLVideoElement) {
-      hydrateDeferredVideo(element);
-      return;
-    }
-
-    if (
-      element instanceof HTMLImageElement ||
-      element instanceof HTMLIFrameElement ||
-      element instanceof HTMLSourceElement
-    ) {
+    if (element instanceof HTMLImageElement) {
       assignDeferredSource(element);
     }
   };
@@ -613,80 +602,6 @@ onReady(() => {
     });
   };
 
-  const hasLoadedVideoSource = (video) =>
-    Boolean(video.currentSrc) ||
-    Boolean(video.getAttribute("src")) ||
-    [...video.querySelectorAll("source")].some((source) => source.getAttribute("src"));
-
-  const stopVideoPlayback = (video) => {
-    if (!(video instanceof HTMLVideoElement)) {
-      return;
-    }
-
-    if (typeof video.__autoplayRetryTimer === "number") {
-      window.clearTimeout(video.__autoplayRetryTimer);
-      video.__autoplayRetryTimer = 0;
-    }
-
-    video.pause();
-    video.currentTime = 0;
-  };
-
-  const queueVideoAutoplayRetry = (video, delay = 180) => {
-    if (!(video instanceof HTMLVideoElement)) {
-      return;
-    }
-
-    if (typeof video.__autoplayRetryTimer === "number" && video.__autoplayRetryTimer) {
-      window.clearTimeout(video.__autoplayRetryTimer);
-    }
-
-    video.__autoplayRetryTimer = window.setTimeout(() => {
-      video.__autoplayRetryTimer = 0;
-      playVideoIfReady(video, { allowRetry: false });
-    }, delay);
-  };
-
-  const playVideoIfReady = (video, { allowRetry = true } = {}) => {
-    if (!(video instanceof HTMLVideoElement) || !hasLoadedVideoSource(video)) {
-      return;
-    }
-
-    if (video.readyState === 0) {
-      video.load();
-    }
-
-    video.muted = true;
-    video.playsInline = true;
-    video.autoplay = true;
-
-    const retryPlayback = () => {
-      if (!allowRetry) {
-        return;
-      }
-
-      queueVideoAutoplayRetry(video, 220);
-    };
-
-    const handleCanPlay = () => {
-      video.removeEventListener("loadeddata", handleCanPlay);
-      video.removeEventListener("canplay", handleCanPlay);
-      retryPlayback();
-    };
-
-    if (video.readyState < 2 && allowRetry) {
-      video.addEventListener("loadeddata", handleCanPlay, { once: true });
-      video.addEventListener("canplay", handleCanPlay, { once: true });
-    }
-
-    const playPromise = video.play();
-    if (playPromise !== undefined) {
-      playPromise.catch(() => {
-        retryPlayback();
-      });
-    }
-  };
-
   const syncGallerySlideState = (slides, activeIndex) => {
     if (!Array.isArray(slides) || !slides.length || !slides[activeIndex]) {
       return;
@@ -697,21 +612,10 @@ onReady(() => {
         return;
       }
 
-      const isActive = slideIndex === activeIndex;
-      slide.toggleAttribute("data-gallery-active", isActive);
-
-      if (!isActive) {
-        slide.querySelectorAll("video").forEach((video) => {
-          stopVideoPlayback(video);
-        });
-      }
+      slide.toggleAttribute("data-gallery-active", slideIndex === activeIndex);
     });
 
-    const activeSlide = slides[activeIndex];
-    hydrateGallerySlideMedia(activeSlide);
-    activeSlide.querySelectorAll("video").forEach((video) => {
-      playVideoIfReady(video);
-    });
+    hydrateGallerySlideMedia(slides[activeIndex]);
 
     const currentPanel = projectPanelsByView.get(document.body.dataset.view);
     updateActiveMotionCanvases(currentPanel);
@@ -722,12 +626,7 @@ onReady(() => {
       return;
     }
 
-    const galleries = new Set([
-      ...panel.querySelectorAll("[data-project-gallery]"),
-      ...panel.querySelectorAll(".personal-project-card__gallery"),
-    ]);
-
-    galleries.forEach((gallery) => {
+    panel.querySelectorAll("[data-project-gallery]").forEach((gallery) => {
       if (typeof gallery.__syncActiveMedia === "function") {
         gallery.__syncActiveMedia();
       }
@@ -740,8 +639,7 @@ onReady(() => {
     }
 
     panel.querySelectorAll("[data-lazy-media]").forEach((element) => {
-      const slide = element.closest("[data-project-gallery-slide], .personal-project-card__gallery-slide");
-      if (slide) {
+      if (element.closest("[data-project-gallery-slide]")) {
         return;
       }
 
@@ -749,31 +647,6 @@ onReady(() => {
     });
 
     syncPanelGalleryMedia(panel);
-  };
-
-  const schedulePanelAutoplay = (panel) => {
-    if (!(panel instanceof HTMLElement)) {
-      return;
-    }
-
-    const autoplayDelays = [0, 180, 480, 960];
-
-    autoplayDelays.forEach((delay) => {
-      window.setTimeout(() => {
-        panel.querySelectorAll("video[autoplay]").forEach((video) => {
-          const slide = video.closest("[data-project-gallery-slide], .personal-project-card__gallery-slide");
-          if (slide instanceof HTMLElement && !slide.hasAttribute("data-gallery-active")) {
-            return;
-          }
-
-          if (video.readyState === 0 && hasLoadedVideoSource(video)) {
-            video.load();
-          }
-
-          playVideoIfReady(video);
-        });
-      }, delay);
-    });
   };
 
   const registerGalleryResize = (callback) => {
@@ -1356,48 +1229,16 @@ onReady(() => {
   });
 
   const initProjectTransition = () => {
-    const PROJECT_META = Object.freeze({
-      fullstack: {
-        eyebrow: "Selected work",
-        title: "Full-Stack",
-        lede: "Production web platforms built with React, Next.js, TypeScript, and fast backend APIs.",
-      },
-      cloud: {
-        eyebrow: "Selected work",
-        title: "Cloud & Realtime",
-        lede: "GPU inference autoscaling, edge caching, and low-latency streaming services.",
-      },
-      opensource: {
-        eyebrow: "Selected work",
-        title: "Open Source",
-        lede: "Modular developer SDKs, CLI templates, and typed AI tooling.",
-      },
-      architecture: {
-        eyebrow: "Selected work",
-        title: "System Design",
-        lede: "Resilient event-driven architectures, hybrid vector indexes, and distributed task pipelines.",
-      },
-      playground: {
-        eyebrow: "Selected work",
-        title: "3D & Motion",
-        lede: "Interactive WebGL experiments, GSAP choreography, and physics-driven UI.",
-      },
-      aiml: {
-        eyebrow: "Selected work",
-        title: "AI & ML Systems",
-        lede: "Computer vision, transformer forecasting, and semantic search & reranking pipelines.",
-      },
-      genai: {
-        eyebrow: "Selected work",
-        title: "Gen AI & Agents",
-        lede: "Agentic RAG copilots, multi-agent orchestrators, multimodal voice/vision apps, and LLM evals.",
-      },
-      resume: {
-        eyebrow: "Curriculum Vitae",
-        title: "Resume",
-        lede: "Software engineering, full-stack web architecture, and applied AI/ML/GenAI experience.",
-      },
-    });
+    const PROJECT_VIEWS = new Set([
+      "fullstack",
+      "cloud",
+      "opensource",
+      "architecture",
+      "playground",
+      "aiml",
+      "genai",
+      "resume",
+    ]);
 
     const SHAPES = Object.freeze({
       collapsed: "M 0 100 V 100 Q 50 100 100 100 V 100 z",
@@ -1408,7 +1249,6 @@ onReady(() => {
     const FILLS = Object.freeze({
       glass: "rgba(255, 255, 255, 0.88)",
       glassDark: "rgba(18, 17, 16, 0.88)",
-      white: "#ffffff",
       tints: {
         fullstack: { light: "#BDBAB4", dark: "#5F5D5A" },
         cloud: { light: "#E8B86D", dark: "#745C37" },
@@ -1433,7 +1273,7 @@ onReady(() => {
       closeReset: 0.5,
     });
 
-    const validViews = new Set(["home", "about", ...Object.keys(PROJECT_META)]);
+    const validViews = new Set(["home", "about", ...PROJECT_VIEWS]);
     let currentView = validViews.has(document.body.dataset.view) ? document.body.dataset.view : "home";
     let isAnimating = false;
 
@@ -1443,9 +1283,9 @@ onReady(() => {
       return document.body.dataset.theme === "dark" ? tint.dark : tint.light;
     };
 
-    const setOverlayFill = (mode) => {
+    const setOverlayFill = () => {
       if (!pageTransitionPath) return;
-      const fill = mode === "white" ? FILLS.white : getGlassFill();
+      const fill = getGlassFill();
       window.gsap.set(pageTransitionPath, { fill, stroke: fill });
     };
 
@@ -1463,50 +1303,20 @@ onReady(() => {
     const resetOverlay = () => {
       setOverlayVisibility(false);
       setOverlayShape(SHAPES.collapsed);
-      setOverlayFill("glass");
+      setOverlayFill();
       if (pageTransitionPath) {
         window.gsap.set(pageTransitionPath, { autoAlpha: 1 });
       }
     };
 
-    const syncProjectContent = (view) => {
-      const project = PROJECT_META[view];
-      if (!project) return;
-      if (projectTitle) projectTitle.textContent = project.title;
-      if (projectEyebrow) projectEyebrow.textContent = project.eyebrow;
-      if (projectLede) projectLede.textContent = project.lede;
-    };
-
     const syncProjectMedia = (view) => {
-      projectPanelsByView.forEach((panel, panelView) => {
-        if (!(panel instanceof HTMLElement) || panelView === view) {
-          return;
-        }
-        panel.querySelectorAll("video").forEach((video) => {
-          stopVideoPlayback(video);
-        });
-      });
-
-      const activePanel = projectPanelsByView.get(view);
-      updateActiveMotionCanvases(activePanel);
-
-      if (!(activePanel instanceof HTMLElement)) {
-        return;
-      }
-
-      activePanel.querySelectorAll("video").forEach((video) => {
-        const slide = video.closest("[data-project-gallery-slide], .personal-project-card__gallery-slide");
-        if (slide instanceof HTMLElement && !slide.hasAttribute("data-gallery-active")) {
-          return;
-        }
-        playVideoIfReady(video);
-      });
+      updateActiveMotionCanvases(projectPanelsByView.get(view));
     };
 
     const syncProjectPanels = (view) => {
       const isHome = view === "home";
       const isAbout = view === "about";
-      const isCaseStudy = Object.hasOwn(PROJECT_META, view);
+      const isCaseStudy = PROJECT_VIEWS.has(view);
 
       if (projectScreen) {
         if (isHome) {
@@ -1514,10 +1324,6 @@ onReady(() => {
         } else {
           projectScreen.dataset.layout = isCaseStudy ? "case-study" : isAbout ? "about" : "generic";
         }
-      }
-
-      if (genericProjectPanel) {
-        genericProjectPanel.hidden = isHome || isCaseStudy || isAbout;
       }
 
       projectPanelsByView.forEach((panel, panelView) => {
@@ -1574,7 +1380,6 @@ onReady(() => {
         projectScreen.dataset.project = view === "home" ? "" : view;
       }
 
-      syncProjectContent(view);
       syncProjectPanels(view);
       hydratePanelMedia(projectPanelsByView.get(view));
       syncProjectMedia(view);
@@ -1583,8 +1388,6 @@ onReady(() => {
         void syncResumeView();
       }
       syncActiveToggle(view);
-      const activePanel = projectPanelsByView.get(view);
-      schedulePanelAutoplay(activePanel);
     };
 
     const resolveNextView = (targetView) => {
@@ -1636,7 +1439,7 @@ onReady(() => {
     setOverlayFill("glass");
 
     const animateOpen = (targetView) => {
-      if (isAnimating || currentView === targetView || !PROJECT_META[targetView]) {
+      if (isAnimating || currentView === targetView || !PROJECT_VIEWS.has(targetView)) {
         return;
       }
 
@@ -1674,9 +1477,6 @@ onReady(() => {
         })
         .add(() => {
           applyView(targetView);
-        })
-        .add(() => {
-          schedulePanelAutoplay(projectPanelsByView.get(targetView));
         })
         .to(pageTransition, {
           autoAlpha: 0,
@@ -1742,8 +1542,8 @@ onReady(() => {
         return;
       }
 
-      const nextIsProject = Object.hasOwn(PROJECT_META, nextView);
-      const currentIsProject = Object.hasOwn(PROJECT_META, currentView);
+      const nextIsProject = PROJECT_VIEWS.has(nextView);
+      const currentIsProject = PROJECT_VIEWS.has(currentView);
 
       if (nextView === "home") {
         if (currentIsProject) {
@@ -1790,7 +1590,7 @@ onReady(() => {
         return;
       }
 
-      if (prefersReducedMotion || !Object.hasOwn(PROJECT_META, currentView)) {
+      if (prefersReducedMotion || !PROJECT_VIEWS.has(currentView)) {
         haptic.trigger("light");
         applyView("home");
         return;

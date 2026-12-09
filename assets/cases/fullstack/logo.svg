@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 96" fill="none">
-  <path d="M36 22L64 38L36 54L8 38L36 22Z" fill="#161616"/>
-  <path d="M8 50L36 66L64 50" stroke="#161616" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M8 62L36 78L64 62" stroke="#4F8DFF" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="84" y="61" fill="#161616" font-family="DM Sans, Helvetica Neue, sans-serif" font-size="42" font-weight="700" letter-spacing="-0.04em">FullStack</text>
-</svg>

@@ -17,7 +17,7 @@
     <meta name="twitter:title" content="Ashrit Anshuman Pradhan — SWE, Web Developer &amp; AI/ML/GenAI" />
     <meta name="twitter:description" content="Selected engineering work, GenAI systems, full-stack web apps, and ML pipelines." />
     <link rel="icon" type="image/svg+xml" href="./assets/icons/icon_stack.svg" />
-    <link rel="stylesheet" href="./styles.css?v=6" />
+    <link rel="stylesheet" href="./styles.css?v=7" />
     <script defer src="https://unpkg.com/gsap@3/dist/gsap.min.js"></script>
     <script defer src="https://unpkg.com/gsap@3/dist/MorphSVGPlugin.min.js"></script>
     <script type="importmap">
@@ -29,47 +29,6 @@
     <div class="page-shell">
       <div class="page-transition" aria-hidden="true">
         <svg class="page-transition__svg" viewBox="0 0 100 100" preserveAspectRatio="xMidYMin slice">
-          <defs>
-            <linearGradient id="page-transition-gradient" x1="0" y1="0" x2="100" y2="100" gradientUnits="userSpaceOnUse">
-              <stop offset="0.2" stop-color="rgb(255, 135, 9)"></stop>
-              <stop offset="0.7" stop-color="rgb(247, 189, 248)"></stop>
-            </linearGradient>
-            <linearGradient id="page-transition-gradient-fullstack" x1="8" y1="10" x2="92" y2="90" gradientUnits="userSpaceOnUse">
-              <stop offset="0.08" stop-color="#7EB7AA"></stop>
-              <stop offset="0.5" stop-color="#A9D1C6"></stop>
-              <stop offset="0.92" stop-color="#DCEBE4"></stop>
-            </linearGradient>
-            <linearGradient id="page-transition-gradient-cloud" x1="10" y1="8" x2="92" y2="92" gradientUnits="userSpaceOnUse">
-              <stop offset="0.06" stop-color="#B98C45"></stop>
-              <stop offset="0.5" stop-color="#D7B06A"></stop>
-              <stop offset="0.94" stop-color="#EFE2BF"></stop>
-            </linearGradient>
-            <linearGradient id="page-transition-gradient-opensource" x1="10" y1="10" x2="92" y2="92" gradientUnits="userSpaceOnUse">
-              <stop offset="0.06" stop-color="#7E96BC"></stop>
-              <stop offset="0.52" stop-color="#AFC0DB"></stop>
-              <stop offset="0.94" stop-color="#DFE8F3"></stop>
-            </linearGradient>
-            <linearGradient id="page-transition-gradient-architecture" x1="8" y1="12" x2="92" y2="88" gradientUnits="userSpaceOnUse">
-              <stop offset="0.08" stop-color="#B46F67"></stop>
-              <stop offset="0.5" stop-color="#CD938B"></stop>
-              <stop offset="0.92" stop-color="#E9C9C1"></stop>
-            </linearGradient>
-            <linearGradient id="page-transition-gradient-playground" x1="10" y1="10" x2="90" y2="90" gradientUnits="userSpaceOnUse">
-              <stop offset="0.06" stop-color="#A88945"></stop>
-              <stop offset="0.5" stop-color="#C5A464"></stop>
-              <stop offset="0.94" stop-color="#E6D1A3"></stop>
-            </linearGradient>
-            <linearGradient id="page-transition-gradient-aiml" x1="8" y1="10" x2="92" y2="90" gradientUnits="userSpaceOnUse">
-              <stop offset="0.06" stop-color="#B78EA5"></stop>
-              <stop offset="0.5" stop-color="#D0B4C5"></stop>
-              <stop offset="0.94" stop-color="#ECE1EA"></stop>
-            </linearGradient>
-            <linearGradient id="page-transition-gradient-genai" x1="8" y1="10" x2="92" y2="90" gradientUnits="userSpaceOnUse">
-              <stop offset="0.06" stop-color="#C69A7A"></stop>
-              <stop offset="0.5" stop-color="#DDB599"></stop>
-              <stop offset="0.94" stop-color="#F0E5D8"></stop>
-            </linearGradient>
-          </defs>
           <path
             class="page-transition__path"
             fill="rgba(255, 255, 255, 0.88)"
@@ -248,30 +207,8 @@
         <div class="hero__skill-burst" data-skill-burst aria-hidden="true"></div>
       </main>
 
-      <section class="project-screen" id="project-screen" aria-labelledby="project-title" aria-hidden="true">
+      <section class="project-screen" id="project-screen" aria-hidden="true">
         <div class="project-screen__inner">
-          <div class="project-screen__panel project-screen__panel--generic" data-project-panel="generic">
-            <p class="project-screen__eyebrow">Selected work</p>
-            <h2 class="project-screen__title" id="project-title">Full-Stack</h2>
-            <p class="project-screen__lede">
-              Production web engineering, distributed APIs, and AI-native product experiences crafted for speed and clarity.
-            </p>
-            <div class="project-screen__facts" aria-label="project details">
-              <div class="project-screen__fact">
-                <span class="project-screen__label">Role</span>
-                <span class="project-screen__value">Software Engineer</span>
-              </div>
-              <div class="project-screen__fact">
-                <span class="project-screen__label">Focus</span>
-                <span class="project-screen__value">Web Platforms &amp; AI Systems</span>
-              </div>
-              <div class="project-screen__fact">
-                <span class="project-screen__label">Output</span>
-                <span class="project-screen__value">Scalable Apps, Models, APIs</span>
-              </div>
-            </div>
-          </div>
-
           <!-- FULLSTACK CASE STUDY (staya-project layout) -->
           <article class="project-screen__panel staya-project" data-project-panel="fullstack" aria-label="Full-Stack Web case study" hidden>
             <button class="project-screen__back project-screen__back--fixed" type="button" data-view-toggle="home" aria-label="Back to home">
@@ -1053,13 +990,6 @@
       </nav>
     </div>
 
-    <svg class="glass-switcher__defs" aria-hidden="true">
-      <filter id="glass-switcher-filter" primitiveUnits="objectBoundingBox">
-        <feGaussianBlur in="SourceGraphic" stdDeviation="0.015" result="blur"></feGaussianBlur>
-        <feDisplacementMap in="blur" in2="blur" scale="0"></feDisplacementMap>
-      </filter>
-    </svg>
-
-    <script type="module" src="./script.js?v=6"></script>
+    <script type="module" src="./script.js?v=7"></script>
   </body>
 </html>

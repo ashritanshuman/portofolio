@@ -17,25 +17,16 @@
 :root {
   --page-bg: #ececeb;
   --page-fg: #161616;
-  --stack-accent: #4f8dff;
-  --muted: rgba(22, 22, 22, 0.54);
-  --page-top-glow: rgba(255, 255, 255, 0.72);
   --glass-light: #ffffff;
   --glass-dark: #000000;
   --glass-tint: #bbbbbc;
   --glass-reflex-dark: 1;
   --glass-reflex-light: 1;
-  --glass-saturation: 150%;
   --dock-size: 54px;
-  --dock-gap: 8px;
-  --dock-radius: 23.5%;
 
   /* Case study tokens */
   --case-content-width: min(1120px, calc(100vw - 72px));
   --case-section-gap: 64px;
-  --case-media-gap: 12px;
-  --case-logo-height: 80px;
-  --case-summary-width: 560px;
   --case-gallery-radius: 10px;
 }
 
@@ -90,24 +81,16 @@ body[data-theme="dark"] .cursor-dot {
   [data-cursor="dot"] * {
     cursor: none !important;
   }
-
-  .cursor-dot {
-    opacity: 0;
-  }
 }
 
 body[data-theme="dark"] {
   --page-bg: #000000;
   --page-fg: #f5f5f2;
-  --stack-accent: #84b6ff;
-  --muted: rgba(245, 245, 242, 0.56);
-  --page-top-glow: transparent;
   --glass-light: #ffffff;
   --glass-dark: #000000;
   --glass-tint: #bbbbbc;
   --glass-reflex-dark: 2;
   --glass-reflex-light: 0.3;
-  --glass-saturation: 150%;
   background-color: #000000;
 }
 
@@ -181,8 +164,6 @@ body[data-view]:not([data-view="home"]):not([data-view="about"]) .page-shell::be
 body[data-view]:not([data-view="home"]):not([data-view="about"]) {
   --page-bg: #ececeb;
   --page-fg: #161616;
-  --muted: rgba(22, 22, 22, 0.54);
-  --page-top-glow: rgba(255, 255, 255, 0.72);
   background-color: #ececeb;
   transition:
     background-color 640ms cubic-bezier(0.22, 1, 0.36, 1),
@@ -582,14 +563,6 @@ body[data-view="home"] .project-screen {
   display: none !important;
 }
 
-.project-screen__panel--generic {
-  width: min(880px, calc(100vw - 48px));
-  margin: 0 auto;
-  display: grid;
-  justify-items: center;
-  gap: 18px;
-}
-
 .project-screen__back {
   appearance: none;
   border: 1px solid color-mix(in srgb, var(--page-fg) 16%, transparent);
@@ -764,10 +737,6 @@ body[data-view]:not([data-view="home"]) .project-screen__back--fixed {
 .bbdo-project,
 .personal-project,
 .resume-project {
-  --case-logo-width: 220px;
-  --case-logo-max-height: 92px;
-  --case-logo-shift-x: 0px;
-  --case-logo-pad-right: 0px;
   width: 100%;
   min-height: auto;
   display: grid;
@@ -777,8 +746,6 @@ body[data-view]:not([data-view="home"]) .project-screen__back--fixed {
 }
 
 .staya-project {
-  --case-logo-width: 248px;
-  --case-logo-max-height: 82px;
   gap: 0;
   padding-bottom: 120px;
 }
@@ -789,48 +756,6 @@ body[data-view]:not([data-view="home"]) .project-screen__back--fixed {
   height: 100%;
   display: block;
   object-fit: cover;
-}
-
-.staya-project__meta-copy {
-  margin: -2px 0 0;
-  width: min(29rem, 100%);
-  font-size: 0.8rem;
-  line-height: 1.45;
-  color: color-mix(in srgb, var(--page-fg) 76%, transparent);
-}
-
-.staya-project__meta-copy a {
-  color: inherit;
-  text-decoration: underline;
-  text-underline-offset: 0.12em;
-}
-
-.staya-project__headline-block {
-  width: min(1120px, calc(100vw - 72px));
-  margin: 0 auto;
-  display: grid;
-  justify-items: center;
-  gap: 10px;
-  text-align: center;
-}
-
-.staya-project__headline {
-  margin: 0;
-  max-width: min(100%, 20ch);
-  font-size: clamp(3.4rem, 3vw + 1.8rem, 5.2rem);
-  line-height: 0.9;
-  font-weight: 700;
-  letter-spacing: -0.035em;
-  color: color-mix(in srgb, var(--page-fg) 98%, transparent);
-  text-wrap: balance;
-}
-
-.staya-project__lede {
-  margin: 18px 0 0;
-  width: min(100%, 58rem);
-  font-size: 1rem;
-  line-height: 1.5;
-  color: color-mix(in srgb, var(--page-fg) 68%, transparent);
 }
 
 .staya-project__gallery {
@@ -880,21 +805,6 @@ body[data-view]:not([data-view="home"]) .project-screen__back--fixed {
   position: relative;
   width: var(--case-content-width);
   margin: 0 auto;
-}
-
-.case-gallery--photos .case-gallery__track {
-  aspect-ratio: 4 / 3;
-}
-
-.case-gallery--photos .case-gallery__slide,
-.case-gallery__slide--contain {
-  background: var(--page-bg);
-}
-
-.case-gallery--photos .case-gallery__media img,
-.case-gallery__slide--contain .case-gallery__media img,
-.case-gallery__slide--contain .case-gallery__media video {
-  object-fit: contain;
 }
 
 .case-gallery__track {
@@ -1033,31 +943,7 @@ body[data-view]:not([data-view="home"]) .project-screen__back--fixed {
   transform: none;
 }
 
-.market-project {
-  --case-logo-width: 280px;
-  --case-logo-max-height: 78px;
-}
-
-.alrosa-project {
-  --case-logo-width: 268px;
-  --case-logo-max-height: 84px;
-}
-
-.ddb-project {
-  --case-logo-width: 280px;
-  --case-logo-max-height: 84px;
-  --case-logo-shift-x: 0px;
-  --case-logo-pad-right: 0px;
-}
-
-.bbdo-project {
-  --case-logo-width: 268px;
-  --case-logo-max-height: 84px;
-}
-
 .personal-project {
-  --case-logo-width: 220px;
-  --case-logo-max-height: 84px;
   --personal-card-gap: 28px;
   --personal-card-pad: 28px;
 }
@@ -1094,70 +980,6 @@ body[data-view]:not([data-view="home"]) .project-screen__back--fixed {
   color: color-mix(in srgb, var(--page-fg) 94%, transparent);
   text-wrap: balance;
   text-align: left;
-}
-
-.staya-project__logo,
-.market-project__logo,
-.alrosa-project__logo,
-.ddb-project__logo,
-.bbdo-project__logo {
-  width: min(var(--case-logo-width), calc(100vw - 40px));
-  max-width: 100%;
-  max-height: var(--case-logo-height);
-  height: auto;
-  display: block;
-  object-fit: contain;
-  padding-right: var(--case-logo-pad-right);
-  transform: translateX(var(--case-logo-shift-x));
-  box-sizing: content-box;
-}
-
-.staya-project__badge,
-.market-project__badge,
-.alrosa-project__badge,
-.ddb-project__badge,
-.bbdo-project__badge {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 34px;
-  padding: 0 14px;
-  border-radius: 12px;
-  border: 1px solid color-mix(in srgb, var(--page-fg) 12%, transparent);
-  background: color-mix(in srgb, var(--page-bg) 94%, transparent);
-  color: color-mix(in srgb, var(--page-fg) 74%, transparent);
-  font-size: 0.86rem;
-  line-height: 1;
-  letter-spacing: 0.01em;
-  box-shadow: inset 0 0 0 1px color-mix(in srgb, #ffffff 24%, transparent);
-}
-
-.staya-project__years,
-.market-project__years,
-.alrosa-project__years,
-.ddb-project__years,
-.bbdo-project__years {
-  margin: -4px 0 0;
-  font-size: 0.8rem;
-  line-height: 1;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: color-mix(in srgb, var(--page-fg) 52%, transparent);
-}
-
-.staya-project__summary,
-.market-project__summary,
-.alrosa-project__summary,
-.ddb-project__summary,
-.bbdo-project__summary {
-  margin: 0;
-  width: min(var(--case-summary-width), 100%);
-  font-size: clamp(1.08rem, 0.28vw + 1rem, 1.4rem);
-  line-height: 1.28;
-  font-weight: 400;
-  letter-spacing: -0.01em;
-  color: color-mix(in srgb, var(--page-fg) 92%, transparent);
-  text-wrap: balance;
 }
 
 .ddb-project__media {
@@ -1237,15 +1059,12 @@ body[data-view]:not([data-view="home"]) .project-screen__back--fixed {
 }
 
 .alrosa-project__media-marquee,
-.alrosa-project__embed-wrap,
-.alrosa-project__feature,
-.alrosa-project__single {
+.alrosa-project__feature {
   width: min(1120px, calc(100vw - 72px));
   margin: 24px auto;
 }
 
-.alrosa-project__feature,
-.alrosa-project__single {
+.alrosa-project__feature {
   content-visibility: auto;
   contain-intrinsic-size: 1180px;
 }
@@ -1291,21 +1110,6 @@ body[data-view]:not([data-view="home"]) .project-screen__back--fixed {
   color: color-mix(in srgb, var(--page-fg) 28%, transparent);
 }
 
-.alrosa-project__embed-media {
-  width: 100%;
-  background: #0c0c0c;
-  border-radius: 8px;
-  overflow: hidden;
-  box-shadow: 0 18px 40px -34px rgba(15, 23, 42, 0.22);
-}
-
-.alrosa-project__embed {
-  width: 100%;
-  display: block;
-  aspect-ratio: 16 / 9;
-  border: 0;
-}
-
 .alrosa-project__section-title {
   margin: 0 0 18px;
   font-size: clamp(1.08rem, 0.44vw + 0.84rem, 1.78rem);
@@ -1319,21 +1123,6 @@ body[data-view]:not([data-view="home"]) .project-screen__back--fixed {
   color: inherit;
   text-decoration: underline;
   text-underline-offset: 0.12em;
-}
-
-.alrosa-project__single-media {
-  width: min(100%, 960px);
-  margin-inline: auto;
-  background: #f4f2ed;
-  border-radius: 8px;
-  overflow: hidden;
-  box-shadow: 0 18px 40px -34px rgba(15, 23, 42, 0.22);
-}
-
-.alrosa-project__single-image {
-  width: 100%;
-  height: auto;
-  display: block;
 }
 
 @keyframes bbdo-awards-marquee {
@@ -1546,8 +1335,7 @@ body[data-view]:not([data-view="home"]):not([data-view="about"]) .project-screen
   text-align: center;
 }
 
-.personal-project-card__badge,
-.personal-project-card__index {
+.personal-project-card__badge {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -2116,13 +1904,6 @@ body[data-view="about"] .project-screen {
   background: transparent;
 }
 
-.glass-switcher__defs {
-  position: absolute;
-  width: 0;
-  height: 0;
-  pointer-events: none;
-}
-
 .words-stagger {
   display: block;
   min-height: 1.05em;
@@ -2321,13 +2102,6 @@ body[data-view="about"] .project-screen {
   transform-origin: center;
 }
 
-@keyframes fade-up {
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
 @keyframes hero-word-appear {
   to {
     opacity: 1;
@@ -2375,8 +2149,6 @@ body[data-view="about"] .project-screen {
 
 /* GenAI project styles */
 .aidev-project {
-  --case-logo-width: 220px;
-  --case-logo-max-height: 84px;
   --aidev-card-gap: 28px;
   --aidev-card-pad: 28px;
 }
@@ -2901,24 +2673,21 @@ body[data-view="about"] .project-screen {
   .bbdo-project__footer,
   .personal-project__footer,
   .aidev-project__footer,
-  .resume-project__footer,
-  .resume-project__section {
+  .resume-project__footer {
     width: min(100%, calc(100vw - 48px));
     margin-top: 34px;
   }
 
   .resume-project__section {
+    width: min(100%, calc(100vw - 48px));
     margin-top: 0;
   }
 
   .bbdo-project__awards-marquee,
   .bbdo-project__selected,
   .alrosa-project__media-marquee,
-  .alrosa-project__embed-wrap,
   .alrosa-project__feature,
-  .alrosa-project__single,
   .staya-project__gallery,
-  .staya-project__headline-block,
   .ddb-project__media {
     width: min(100%, calc(100vw - 48px));
   }
@@ -3170,20 +2939,12 @@ body[data-view="about"] .project-screen {
     margin: 74px auto 48px;
   }
 
-  .staya-project__headline {
-    max-width: 12ch;
-    font-size: clamp(2.4rem, 8vw, 3.2rem);
-  }
-
   .staya-project__gallery,
   .case-gallery,
   .bbdo-project__awards-marquee,
   .bbdo-project__selected,
   .alrosa-project__media-marquee,
-  .alrosa-project__embed-wrap,
   .alrosa-project__feature,
-  .alrosa-project__single,
-  .staya-project__headline-block,
   .ddb-project__media,
   .staya-project__footer,
   .market-project__footer,
