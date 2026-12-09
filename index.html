@@ -20,12 +20,14 @@
   <link rel="icon" href="./assets/icons/favicon.ico" />
   <link rel="shortcut icon" href="./assets/icons/favicon.ico" />
   <link rel="apple-touch-icon" href="./assets/icons/favicon.ico" />
-  <link rel="stylesheet" href="./styles.css?v=10" />
+  <link rel="stylesheet" href="./styles/tokens.css" />
+  <link rel="stylesheet" href="./styles/base.css" />
+  <link rel="stylesheet" href="./styles/hero-dock.css" />
+  <link rel="stylesheet" href="./styles/transitions.css" />
+  <link rel="stylesheet" href="./styles/sections.css" />
+  <link rel="stylesheet" href="./styles/responsive.css" />
   <script defer src="https://unpkg.com/gsap@3/dist/gsap.min.js"></script>
   <script defer src="https://unpkg.com/gsap@3/dist/MorphSVGPlugin.min.js"></script>
-  <script type="importmap">
-      { "imports": { "web-haptics": "https://cdn.jsdelivr.net/npm/web-haptics@0.0.6/dist/index.mjs" } }
-    </script>
 </head>
 
 <body data-view="home">
@@ -116,87 +118,7 @@
             Gen AI</span>
         </h1>
 
-        <div class="hero__mobile-apps" aria-label="Mobile primary links">
-          <a class="hero__mobile-app" href="#" aria-label="AI &amp; ML" data-view-toggle="aiml">
-            <span class="hero__mobile-app-icon">
-              <img class="hero__mobile-app-image" src="./assets/icons/aiml.svg" alt="" />
-            </span>
-            <span class="hero__mobile-app-label">AI &amp; ML</span>
-          </a>
-
-          <a class="hero__mobile-app" href="#" aria-label="Cloud" data-view-toggle="cloud">
-            <span class="hero__mobile-app-icon">
-              <img class="hero__mobile-app-image" src="./assets/icons/cloud.svg" alt="" />
-            </span>
-            <span class="hero__mobile-app-label">Cloud</span>
-          </a>
-
-          <a class="hero__mobile-app" href="https://linkedin.com/in/ashritanshuman/" target="_blank"
-            rel="noreferrer noopener" aria-label="LinkedIn">
-            <span class="hero__mobile-app-icon">
-              <img class="hero__mobile-app-image" src="./assets/icons/linkedin.svg" alt="" />
-            </span>
-            <span class="hero__mobile-app-label">LinkedIn</span>
-          </a>
-
-          <a class="hero__mobile-app" href="https://github.com/ashritanshuman" target="_blank" rel="noreferrer noopener"
-            aria-label="GitHub">
-            <span class="hero__mobile-app-icon">
-              <img class="hero__mobile-app-image" src="./assets/icons/github.svg" alt="" />
-            </span>
-            <span class="hero__mobile-app-label">GitHub</span>
-          </a>
-
-          <a class="hero__mobile-app" href="#" aria-label="Full-Stack" data-view-toggle="fullstack">
-            <span class="hero__mobile-app-icon">
-              <img class="hero__mobile-app-image" src="./assets/icons/fullstack.svg" alt="" />
-            </span>
-            <span class="hero__mobile-app-label">Full-Stack</span>
-          </a>
-
-          <a class="hero__mobile-app" href="#" aria-label="Open Source" data-view-toggle="opensource">
-            <span class="hero__mobile-app-icon">
-              <img class="hero__mobile-app-image" src="./assets/icons/opensource.svg" alt="" />
-            </span>
-            <span class="hero__mobile-app-label">Open Source</span>
-          </a>
-
-          <a class="hero__mobile-app" href="#" aria-label="Systems" data-view-toggle="architecture">
-            <span class="hero__mobile-app-icon">
-              <img class="hero__mobile-app-image" src="./assets/icons/architecture.svg" alt="" />
-            </span>
-            <span class="hero__mobile-app-label">Systems</span>
-          </a>
-
-          <a class="hero__mobile-app" href="mailto:ashrit39@gmail.com" target="_blank" rel="noreferrer noopener"
-            aria-label="Email">
-            <span class="hero__mobile-app-icon">
-              <img class="hero__mobile-app-image" src="./assets/icons/email.svg?v=2" alt="" />
-            </span>
-            <span class="hero__mobile-app-label">Email</span>
-          </a>
-
-          <a class="hero__mobile-app" href="#" aria-label="Resume" data-view-toggle="resume">
-            <span class="hero__mobile-app-icon">
-              <img class="hero__mobile-app-image" src="./assets/icons/resume.svg" alt="" />
-            </span>
-            <span class="hero__mobile-app-label">Resume</span>
-          </a>
-
-          <a class="hero__mobile-app" href="#" aria-label="3D &amp; Motion" data-view-toggle="playground">
-            <span class="hero__mobile-app-icon">
-              <img class="hero__mobile-app-image" src="./assets/icons/playground.svg" alt="" />
-            </span>
-            <span class="hero__mobile-app-label">3D &amp; Motion</span>
-          </a>
-
-          <a class="hero__mobile-app" href="#" aria-label="Gen AI" data-view-toggle="genai">
-            <span class="hero__mobile-app-icon">
-              <img class="hero__mobile-app-image" src="./assets/icons/genai.svg" alt="" />
-            </span>
-            <span class="hero__mobile-app-label">Gen AI</span>
-          </a>
-        </div>
+        <div class="hero__mobile-apps" aria-label="Mobile primary links"></div>
       </div>
       <div class="hero__skill-burst" data-skill-burst aria-hidden="true"></div>
     </main>
@@ -223,34 +145,7 @@
             </p>
           </header>
 
-          <section class="bbdo-project__awards-marquee" aria-label="Full-Stack technologies">
-            <div class="bbdo-project__awards-marquee-viewport">
-              <div class="bbdo-project__awards-marquee-track">
-                <div class="bbdo-project__awards-marquee-group">
-                  <span class="bbdo-project__awards-item">React 19</span>
-                  <span class="bbdo-project__awards-item">Next.js RSC</span>
-                  <span class="bbdo-project__awards-item">TypeScript</span>
-                  <span class="bbdo-project__awards-item">FastAPI</span>
-                  <span class="bbdo-project__awards-item">tRPC</span>
-                  <span class="bbdo-project__awards-item">PostgreSQL</span>
-                  <span class="bbdo-project__awards-item">Prisma</span>
-                  <span class="bbdo-project__awards-item">Redis</span>
-                  <span class="bbdo-project__awards-item">Tailwind CSS</span>
-                </div>
-                <div class="bbdo-project__awards-marquee-group" aria-hidden="true">
-                  <span class="bbdo-project__awards-item">React 19</span>
-                  <span class="bbdo-project__awards-item">Next.js RSC</span>
-                  <span class="bbdo-project__awards-item">TypeScript</span>
-                  <span class="bbdo-project__awards-item">FastAPI</span>
-                  <span class="bbdo-project__awards-item">tRPC</span>
-                  <span class="bbdo-project__awards-item">PostgreSQL</span>
-                  <span class="bbdo-project__awards-item">Prisma</span>
-                  <span class="bbdo-project__awards-item">Redis</span>
-                  <span class="bbdo-project__awards-item">Tailwind CSS</span>
-                </div>
-              </div>
-            </div>
-          </section>
+          <section data-marquee="fullstack"></section>
 
           <section class="personal-project__cards-section" aria-label="Full-Stack case studies">
             <ol class="personal-project__cards">
@@ -336,32 +231,7 @@
             </p>
           </header>
 
-          <section class="bbdo-project__awards-marquee" aria-label="Cloud and realtime technologies">
-            <div class="bbdo-project__awards-marquee-viewport">
-              <div class="bbdo-project__awards-marquee-track">
-                <div class="bbdo-project__awards-marquee-group">
-                  <span class="bbdo-project__awards-item">Docker</span>
-                  <span class="bbdo-project__awards-item">Kubernetes</span>
-                  <span class="bbdo-project__awards-item">vLLM</span>
-                  <span class="bbdo-project__awards-item">Redis Cache</span>
-                  <span class="bbdo-project__awards-item">OpenTelemetry</span>
-                  <span class="bbdo-project__awards-item">GPU Autoscaling</span>
-                  <span class="bbdo-project__awards-item">Edge Routing</span>
-                  <span class="bbdo-project__awards-item">WebSockets</span>
-                </div>
-                <div class="bbdo-project__awards-marquee-group" aria-hidden="true">
-                  <span class="bbdo-project__awards-item">Docker</span>
-                  <span class="bbdo-project__awards-item">Kubernetes</span>
-                  <span class="bbdo-project__awards-item">vLLM</span>
-                  <span class="bbdo-project__awards-item">Redis Cache</span>
-                  <span class="bbdo-project__awards-item">OpenTelemetry</span>
-                  <span class="bbdo-project__awards-item">GPU Autoscaling</span>
-                  <span class="bbdo-project__awards-item">Edge Routing</span>
-                  <span class="bbdo-project__awards-item">WebSockets</span>
-                </div>
-              </div>
-            </div>
-          </section>
+          <section data-marquee="cloud"></section>
 
           <div class="market-project__media">
             <canvas class="motion-canvas market-project__gif" data-motion-scene="cloud-telemetry"
@@ -433,32 +303,7 @@
             </p>
           </header>
 
-          <section class="alrosa-project__media-marquee" aria-label="Core technologies">
-            <div class="alrosa-project__media-marquee-viewport">
-              <div class="alrosa-project__media-marquee-track">
-                <div class="alrosa-project__media-marquee-group">
-                  <span class="alrosa-project__media-item">CLI Scaffolds</span>
-                  <span class="alrosa-project__media-item">Agent SDKs</span>
-                  <span class="alrosa-project__media-item">TypeScript</span>
-                  <span class="alrosa-project__media-item">Python AST</span>
-                  <span class="alrosa-project__media-item">Typed Contracts</span>
-                  <span class="alrosa-project__media-item">MCP Tooling</span>
-                  <span class="alrosa-project__media-item">Eval Benchmarks</span>
-                  <span class="alrosa-project__media-item">npm &amp; PyPI</span>
-                </div>
-                <div class="alrosa-project__media-marquee-group" aria-hidden="true">
-                  <span class="alrosa-project__media-item">CLI Scaffolds</span>
-                  <span class="alrosa-project__media-item">Agent SDKs</span>
-                  <span class="alrosa-project__media-item">TypeScript</span>
-                  <span class="alrosa-project__media-item">Python AST</span>
-                  <span class="alrosa-project__media-item">Typed Contracts</span>
-                  <span class="alrosa-project__media-item">MCP Tooling</span>
-                  <span class="alrosa-project__media-item">Eval Benchmarks</span>
-                  <span class="alrosa-project__media-item">npm &amp; PyPI</span>
-                </div>
-              </div>
-            </div>
-          </section>
+          <section data-marquee="opensource"></section>
 
           <div class="alrosa-project__media">
             <canvas class="motion-canvas alrosa-project__gif" data-motion-scene="neural-mesh"
@@ -525,32 +370,7 @@
             </p>
           </header>
 
-          <section class="bbdo-project__awards-marquee" aria-label="System design technologies">
-            <div class="bbdo-project__awards-marquee-viewport">
-              <div class="bbdo-project__awards-marquee-track">
-                <div class="bbdo-project__awards-marquee-group">
-                  <span class="bbdo-project__awards-item">Event-Driven Bus</span>
-                  <span class="bbdo-project__awards-item">Idempotent State</span>
-                  <span class="bbdo-project__awards-item">HNSW Vector Index</span>
-                  <span class="bbdo-project__awards-item">Read Replicas</span>
-                  <span class="bbdo-project__awards-item">BullMQ Queues</span>
-                  <span class="bbdo-project__awards-item">Rate Limiting</span>
-                  <span class="bbdo-project__awards-item">gRPC Mesh</span>
-                  <span class="bbdo-project__awards-item">Backpressure</span>
-                </div>
-                <div class="bbdo-project__awards-marquee-group" aria-hidden="true">
-                  <span class="bbdo-project__awards-item">Event-Driven Bus</span>
-                  <span class="bbdo-project__awards-item">Idempotent State</span>
-                  <span class="bbdo-project__awards-item">HNSW Vector Index</span>
-                  <span class="bbdo-project__awards-item">Read Replicas</span>
-                  <span class="bbdo-project__awards-item">BullMQ Queues</span>
-                  <span class="bbdo-project__awards-item">Rate Limiting</span>
-                  <span class="bbdo-project__awards-item">gRPC Mesh</span>
-                  <span class="bbdo-project__awards-item">Backpressure</span>
-                </div>
-              </div>
-            </div>
-          </section>
+          <section data-marquee="architecture"></section>
 
           <section class="ddb-project__media">
             <canvas class="motion-canvas ddb-project__video" data-motion-scene="distributed-bus"
@@ -590,32 +410,7 @@
             </p>
           </header>
 
-          <section class="bbdo-project__awards-marquee" aria-label="Motion capabilities">
-            <div class="bbdo-project__awards-marquee-viewport">
-              <div class="bbdo-project__awards-marquee-track">
-                <div class="bbdo-project__awards-marquee-group">
-                  <span class="bbdo-project__awards-item">GSAP 3</span>
-                  <span class="bbdo-project__awards-item">MorphSVG</span>
-                  <span class="bbdo-project__awards-item">Three.js</span>
-                  <span class="bbdo-project__awards-item">GLSL Shaders</span>
-                  <span class="bbdo-project__awards-item">Web Audio API</span>
-                  <span class="bbdo-project__awards-item">Canvas 2D</span>
-                  <span class="bbdo-project__awards-item">Spring Physics</span>
-                  <span class="bbdo-project__awards-item">WebHaptics</span>
-                </div>
-                <div class="bbdo-project__awards-marquee-group" aria-hidden="true">
-                  <span class="bbdo-project__awards-item">GSAP 3</span>
-                  <span class="bbdo-project__awards-item">MorphSVG</span>
-                  <span class="bbdo-project__awards-item">Three.js</span>
-                  <span class="bbdo-project__awards-item">GLSL Shaders</span>
-                  <span class="bbdo-project__awards-item">Web Audio API</span>
-                  <span class="bbdo-project__awards-item">Canvas 2D</span>
-                  <span class="bbdo-project__awards-item">Spring Physics</span>
-                  <span class="bbdo-project__awards-item">WebHaptics</span>
-                </div>
-              </div>
-            </div>
-          </section>
+          <section data-marquee="playground"></section>
 
           <section class="bbdo-project__selected" aria-label="Interactive experiments">
             <h2 class="bbdo-project__section-title">Interactive experiments:</h2>
@@ -683,32 +478,7 @@
             </p>
           </header>
 
-          <section class="bbdo-project__awards-marquee" aria-label="AI and ML technologies">
-            <div class="bbdo-project__awards-marquee-viewport">
-              <div class="bbdo-project__awards-marquee-track">
-                <div class="bbdo-project__awards-marquee-group">
-                  <span class="bbdo-project__awards-item">PyTorch</span>
-                  <span class="bbdo-project__awards-item">YOLOv8</span>
-                  <span class="bbdo-project__awards-item">ONNX Runtime</span>
-                  <span class="bbdo-project__awards-item">TensorRT FP16</span>
-                  <span class="bbdo-project__awards-item">Temporal Fusion</span>
-                  <span class="bbdo-project__awards-item">BGE Embeddings</span>
-                  <span class="bbdo-project__awards-item">SPLADE</span>
-                  <span class="bbdo-project__awards-item">Cross-Encoder</span>
-                </div>
-                <div class="bbdo-project__awards-marquee-group" aria-hidden="true">
-                  <span class="bbdo-project__awards-item">PyTorch</span>
-                  <span class="bbdo-project__awards-item">YOLOv8</span>
-                  <span class="bbdo-project__awards-item">ONNX Runtime</span>
-                  <span class="bbdo-project__awards-item">TensorRT FP16</span>
-                  <span class="bbdo-project__awards-item">Temporal Fusion</span>
-                  <span class="bbdo-project__awards-item">BGE Embeddings</span>
-                  <span class="bbdo-project__awards-item">SPLADE</span>
-                  <span class="bbdo-project__awards-item">Cross-Encoder</span>
-                </div>
-              </div>
-            </div>
-          </section>
+          <section data-marquee="aiml"></section>
 
           <section class="personal-project__cards-section" aria-label="AI and ML case studies">
             <ol class="personal-project__cards">
@@ -816,32 +586,7 @@
             </p>
           </header>
 
-          <section class="bbdo-project__awards-marquee" aria-label="Gen AI technologies">
-            <div class="bbdo-project__awards-marquee-viewport">
-              <div class="bbdo-project__awards-marquee-track">
-                <div class="bbdo-project__awards-marquee-group">
-                  <span class="bbdo-project__awards-item">LangGraph</span>
-                  <span class="bbdo-project__awards-item">Tool Calling</span>
-                  <span class="bbdo-project__awards-item">Agentic RAG</span>
-                  <span class="bbdo-project__awards-item">pgvector HNSW</span>
-                  <span class="bbdo-project__awards-item">SSE Streaming</span>
-                  <span class="bbdo-project__awards-item">WebRTC Multimodal</span>
-                  <span class="bbdo-project__awards-item">QLoRA / DPO</span>
-                  <span class="bbdo-project__awards-item">Faithfulness Evals</span>
-                </div>
-                <div class="bbdo-project__awards-marquee-group" aria-hidden="true">
-                  <span class="bbdo-project__awards-item">LangGraph</span>
-                  <span class="bbdo-project__awards-item">Tool Calling</span>
-                  <span class="bbdo-project__awards-item">Agentic RAG</span>
-                  <span class="bbdo-project__awards-item">pgvector HNSW</span>
-                  <span class="bbdo-project__awards-item">SSE Streaming</span>
-                  <span class="bbdo-project__awards-item">WebRTC Multimodal</span>
-                  <span class="bbdo-project__awards-item">QLoRA / DPO</span>
-                  <span class="bbdo-project__awards-item">Faithfulness Evals</span>
-                </div>
-              </div>
-            </div>
-          </section>
+          <section data-marquee="genai"></section>
 
           <section class="aidev-project__cards-section" aria-label="Gen AI case studies">
             <ol class="aidev-project__cards">
@@ -965,40 +710,7 @@
             </p>
           </header>
 
-          <section class="bbdo-project__awards-marquee" aria-label="Resume technical skills">
-            <div class="bbdo-project__awards-marquee-viewport">
-              <div class="bbdo-project__awards-marquee-track">
-                <div class="bbdo-project__awards-marquee-group">
-                  <span class="bbdo-project__awards-item">Python</span>
-                  <span class="bbdo-project__awards-item">Java</span>
-                  <span class="bbdo-project__awards-item">JavaScript</span>
-                  <span class="bbdo-project__awards-item">SQL</span>
-                  <span class="bbdo-project__awards-item">React.js</span>
-                  <span class="bbdo-project__awards-item">Tailwind CSS</span>
-                  <span class="bbdo-project__awards-item">MongoDB</span>
-                  <span class="bbdo-project__awards-item">Express.js</span>
-                  <span class="bbdo-project__awards-item">Firebase</span>
-                  <span class="bbdo-project__awards-item">Docker</span>
-                  <span class="bbdo-project__awards-item">Linux</span>
-                  <span class="bbdo-project__awards-item">NumPy &amp; Pandas</span>
-                </div>
-                <div class="bbdo-project__awards-marquee-group" aria-hidden="true">
-                  <span class="bbdo-project__awards-item">Python</span>
-                  <span class="bbdo-project__awards-item">Java</span>
-                  <span class="bbdo-project__awards-item">JavaScript</span>
-                  <span class="bbdo-project__awards-item">SQL</span>
-                  <span class="bbdo-project__awards-item">React.js</span>
-                  <span class="bbdo-project__awards-item">Tailwind CSS</span>
-                  <span class="bbdo-project__awards-item">MongoDB</span>
-                  <span class="bbdo-project__awards-item">Express.js</span>
-                  <span class="bbdo-project__awards-item">Firebase</span>
-                  <span class="bbdo-project__awards-item">Docker</span>
-                  <span class="bbdo-project__awards-item">Linux</span>
-                  <span class="bbdo-project__awards-item">NumPy &amp; Pandas</span>
-                </div>
-              </div>
-            </div>
-          </section>
+          <section data-marquee="resume"></section>
 
           <section class="resume-project__section" aria-label="Resume document">
             <div class="resume-project__card">
@@ -1247,111 +959,12 @@
 
     <nav class="dock wrapper" aria-label="Primary links">
       <div class="dock__glass">
-        <ul class="dock__track toolbar nav-list">
-          <li class="dock__item toolbarItem nav-item">
-            <a class="dock__link toolbarLink nav-item__link" href="#" aria-label="Gen AI" data-view-toggle="genai">
-              <span class="dock__tile">
-                <img class="dock__image" src="./assets/icons/genai.svg" alt="" />
-              </span>
-              <span class="dock__label nav-item__tooltip">Gen AI</span>
-            </a>
-          </li>
-          <li class="dock__item toolbarItem nav-item">
-            <a class="dock__link toolbarLink nav-item__link" href="#" aria-label="AI &amp; ML" data-view-toggle="aiml">
-              <span class="dock__tile">
-                <img class="dock__image" src="./assets/icons/aiml.svg" alt="" />
-              </span>
-              <span class="dock__label nav-item__tooltip">AI &amp; ML</span>
-            </a>
-          </li>
-          <li class="dock__item toolbarItem nav-item">
-            <a class="dock__link toolbarLink nav-item__link" href="#" aria-label="Full-Stack"
-              data-transition-trigger="fullstack" data-view-toggle="fullstack">
-              <span class="dock__tile">
-                <img class="dock__image" src="./assets/icons/fullstack.svg" alt="" />
-              </span>
-              <span class="dock__label nav-item__tooltip">Full-Stack</span>
-            </a>
-          </li>
-          <li class="dock__item toolbarItem nav-item">
-            <a class="dock__link toolbarLink nav-item__link" href="#" aria-label="Cloud" data-view-toggle="cloud">
-              <span class="dock__tile">
-                <img class="dock__image" src="./assets/icons/cloud.svg" alt="" />
-              </span>
-              <span class="dock__label nav-item__tooltip">Cloud</span>
-            </a>
-          </li>
-          <li class="dock__item toolbarItem nav-item">
-            <a class="dock__link toolbarLink nav-item__link" href="#" aria-label="Open Source"
-              data-view-toggle="opensource">
-              <span class="dock__tile">
-                <img class="dock__image" src="./assets/icons/opensource.svg" alt="" />
-              </span>
-              <span class="dock__label nav-item__tooltip">Open Source</span>
-            </a>
-          </li>
-          <li class="dock__item toolbarItem nav-item">
-            <a class="dock__link toolbarLink nav-item__link" href="#" aria-label="Systems"
-              data-view-toggle="architecture">
-              <span class="dock__tile">
-                <img class="dock__image" src="./assets/icons/architecture.svg" alt="" />
-              </span>
-              <span class="dock__label nav-item__tooltip">Systems</span>
-            </a>
-          </li>
-          <li class="dock__item toolbarItem nav-item">
-            <a class="dock__link toolbarLink nav-item__link" href="#" aria-label="3D &amp; Motion"
-              data-view-toggle="playground">
-              <span class="dock__tile">
-                <img class="dock__image" src="./assets/icons/playground.svg" alt="" />
-              </span>
-              <span class="dock__label nav-item__tooltip">3D &amp; Motion</span>
-            </a>
-          </li>
-          <li class="dock__divider" aria-hidden="true">
-            <span class="dock__divider-line"></span>
-          </li>
-          <li class="dock__item toolbarItem nav-item">
-            <a class="dock__link toolbarLink nav-item__link" href="https://linkedin.com/in/ashritanshuman/"
-              target="_blank" rel="noreferrer noopener" aria-label="LinkedIn">
-              <span class="dock__tile">
-                <img class="dock__image" src="./assets/icons/linkedin.svg" alt="" />
-              </span>
-              <span class="dock__label nav-item__tooltip">LinkedIn</span>
-            </a>
-          </li>
-          <li class="dock__item toolbarItem nav-item">
-            <a class="dock__link toolbarLink nav-item__link" href="https://github.com/ashritanshuman" target="_blank"
-              rel="noreferrer noopener" aria-label="GitHub">
-              <span class="dock__tile">
-                <img class="dock__image" src="./assets/icons/github.svg" alt="" />
-              </span>
-              <span class="dock__label nav-item__tooltip">GitHub</span>
-            </a>
-          </li>
-          <li class="dock__item toolbarItem nav-item">
-            <a class="dock__link toolbarLink nav-item__link" href="mailto:ashrit39@gmail.com" target="_blank"
-              rel="noreferrer noopener" aria-label="Email">
-              <span class="dock__tile">
-                <img class="dock__image" src="./assets/icons/email.svg?v=2" alt="" />
-              </span>
-              <span class="dock__label nav-item__tooltip">Email</span>
-            </a>
-          </li>
-          <li class="dock__item toolbarItem nav-item">
-            <a class="dock__link toolbarLink nav-item__link" href="#" aria-label="Resume" data-view-toggle="resume">
-              <span class="dock__tile">
-                <img class="dock__image" src="./assets/icons/resume.svg" alt="" />
-              </span>
-              <span class="dock__label nav-item__tooltip">Resume</span>
-            </a>
-          </li>
-        </ul>
+        <ul class="dock__track toolbar nav-list"></ul>
       </div>
     </nav>
   </div>
 
-  <script type="module" src="./script.js?v=10"></script>
+  <script type="module" src="./js/main.js"></script>
 </body>
 
 </html>
