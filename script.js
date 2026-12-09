@@ -626,7 +626,7 @@ onReady(() => {
       return;
     }
 
-    panel.querySelectorAll("[data-project-gallery]").forEach((gallery) => {
+    panel.querySelectorAll("[data-project-gallery], .case-gallery").forEach((gallery) => {
       if (typeof gallery.__syncActiveMedia === "function") {
         gallery.__syncActiveMedia();
       }
@@ -639,7 +639,7 @@ onReady(() => {
     }
 
     panel.querySelectorAll("[data-lazy-media]").forEach((element) => {
-      if (element.closest("[data-project-gallery-slide]")) {
+      if (element.closest("[data-project-gallery-slide], .case-gallery__slide")) {
         return;
       }
 

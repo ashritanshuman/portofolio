@@ -209,8 +209,8 @@
 
       <section class="project-screen" id="project-screen" aria-hidden="true">
         <div class="project-screen__inner">
-          <!-- FULLSTACK CASE STUDY (staya-project layout) -->
-          <article class="project-screen__panel staya-project" data-project-panel="fullstack" aria-label="Full-Stack Web case study" hidden>
+          <!-- FULLSTACK CASE STUDIES (personal-project card feed layout matching aiml) -->
+          <article class="project-screen__panel personal-project" data-project-panel="fullstack" aria-label="Full-Stack Web case study" hidden>
             <button class="project-screen__back project-screen__back--fixed" type="button" data-view-toggle="home" aria-label="Back to home">
               <svg class="project-screen__back-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20" aria-hidden="true">
                 <path d="M11.875 4.375 6.25 10l5.625 5.625" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" />
@@ -218,25 +218,56 @@
               <span class="project-screen__back-label">Back</span>
             </button>
 
-            <header class="staya-project__hero">
-              <p class="staya-project__intro">
+            <header class="personal-project__hero">
+              <p class="personal-project__intro">
                 I architect end-to-end web applications with React, Next.js, and TypeScript—pairing tactile, motion-rich frontends with fast, type-safe APIs, streaming SSR payloads, and reliable databases.
               </p>
             </header>
 
-            <section class="staya-project__gallery" aria-label="Full-Stack gallery">
-              <figure class="staya-project__frame staya-project__frame--video">
-                <canvas class="motion-canvas staya-project__video" data-motion-scene="fullstack-deploy" aria-label="Live edge deployment pipeline visualization"></canvas>
-              </figure>
-              <figure class="staya-project__frame staya-project__frame--photo-wide staya-project__frame--photo">
-                <img class="staya-project__image" data-lazy-media data-src="./assets/cases/fullstack/design-system.svg" alt="Type-safe full-stack web architecture diagram" loading="lazy" decoding="async" />
-              </figure>
-              <figure class="staya-project__frame staya-project__frame--photo-wide staya-project__frame--photo">
-                <img class="staya-project__image" data-lazy-media data-src="./assets/cases/fullstack/edge-vitals.svg" alt="Core Web Vitals 100/100 lighthouse metrics" loading="lazy" decoding="async" />
-              </figure>
+            <section class="personal-project__cards-section" aria-label="Full-Stack case studies">
+              <ol class="personal-project__cards">
+                <li class="personal-project-card personal-project-card--glass personal-project-card--ride">
+                  <article class="personal-project-card__content">
+                    <div class="personal-project-card__copy">
+                      <div class="personal-project-card__meta">
+                        <div class="personal-project-card__badge">Next.js RSC · TypeScript</div>
+                        <div class="personal-project-card__badge">FastAPI + SSE · 99.98% SLA</div>
+                      </div>
+                      <h2 class="personal-project-card__title">Type-Safe Edge &amp; Streaming Web Platform</h2>
+                      <p class="personal-project-card__description">
+                        Architected a full-stack web platform combining React Server Components, Edge Auth middleware, and FastAPI SSE streams backed by PostgreSQL, pgvector, and Redis rate-limiting at 99.98% SLA.
+                      </p>
+                    </div>
+                    <div class="personal-project-card__media">
+                      <canvas class="motion-canvas personal-project-card__video" data-motion-scene="fullstack-deploy" aria-label="Live edge deployment pipeline visualization"></canvas>
+                    </div>
+                    <div class="personal-project-card__media personal-project-card__media--image">
+                      <img class="personal-project-card__image" data-lazy-media data-src="./assets/cases/fullstack/design-system.svg" alt="Type-safe full-stack web architecture diagram" loading="lazy" decoding="async" />
+                    </div>
+                  </article>
+                </li>
+
+                <li class="personal-project-card personal-project-card--glass personal-project-card--ride">
+                  <article class="personal-project-card__content">
+                    <div class="personal-project-card__copy">
+                      <div class="personal-project-card__meta">
+                        <div class="personal-project-card__badge">Core Web Vitals · 100/100</div>
+                        <div class="personal-project-card__badge">GSAP 3 · Zero CLS</div>
+                      </div>
+                      <h2 class="personal-project-card__title">Edge Delivery &amp; Core Web Vitals Optimization</h2>
+                      <p class="personal-project-card__description">
+                        Engineered fluid GSAP/Canvas motion choreography, asset preloading, and streaming SSR payloads across edge regions—hitting 100/100 scores across Lighthouse Performance, Accessibility, Best Practices, and SEO.
+                      </p>
+                    </div>
+                    <div class="personal-project-card__media personal-project-card__media--image">
+                      <img class="personal-project-card__image" data-lazy-media data-src="./assets/cases/fullstack/edge-vitals.svg" alt="Core Web Vitals 100/100 lighthouse metrics" loading="lazy" decoding="async" />
+                    </div>
+                  </article>
+                </li>
+              </ol>
             </section>
 
-            <div class="staya-project__footer">
+            <div class="personal-project__footer">
               <button class="project-screen__back project-screen__back--inline" type="button" data-view-toggle="home" aria-label="Back to home">
                 <svg class="project-screen__back-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20" aria-hidden="true">
                   <path d="M11.875 4.375 6.25 10l5.625 5.625" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" />
@@ -990,6 +1021,6 @@
       </nav>
     </div>
 
-    <script type="module" src="./script.js?v=7"></script>
+    <script type="module" src="./script.js?v=8"></script>
   </body>
 </html>
