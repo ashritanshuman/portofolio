@@ -1,0 +1,532 @@
+@media (prefers-reduced-motion: reduce) {
+  .bbdo-project__awards-marquee-track,
+  .alrosa-project__media-marquee-track {
+    animation: none;
+  }
+
+  .words-stagger__word {
+    filter: none;
+    transform: none;
+    transition: opacity 200ms ease;
+  }
+
+  .hero__line-copy {
+    animation: none;
+    opacity: 1;
+    filter: none;
+    transform: none;
+  }
+
+  .hero__stack-slot,
+  .hero__stack-slot::before,
+  .hero__stack-slot::after {
+    animation: none;
+    opacity: 1;
+    transform: translateY(0.04em) scale(1);
+  }
+
+  .about-screen__cta {
+    transition: opacity 100ms ease;
+  }
+
+  .hero__content {
+    transition: opacity 200ms ease;
+  }
+
+  .project-screen__inner {
+    transition: opacity 200ms ease;
+    transform: none !important;
+  }
+
+  .page-transition.is-active {
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .resume-project__toolbar {
+    padding: 14px 16px;
+  }
+
+  .resume-sheet {
+    padding: 24px 16px 32px;
+  }
+
+  .resume-project__tex {
+    padding: 18px 16px;
+    font-size: 0.74rem;
+  }
+}
+
+@media print {
+  .page-header,
+  .dock,
+  .cursor-dot,
+  .page-transition,
+  .hero,
+  .project-screen__back,
+  .bbdo-project__awards-marquee,
+  .resume-project__hero,
+  .resume-project__toolbar,
+  .resume-project__footer {
+    display: none !important;
+  }
+
+  body,
+  .page-shell,
+  .project-screen,
+  .resume-project__section,
+  .resume-project__card {
+    background: #ffffff !important;
+    box-shadow: none !important;
+    border: 0 !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    position: static !important;
+    overflow: visible !important;
+  }
+
+  .resume-sheet {
+    padding: 0 !important;
+  }
+}
+
+@media (max-width: 900px) {
+  .page-header {
+    top: 28px;
+  }
+
+  .site-switcher {
+    --switcher-segment-height: 26px;
+    --switcher-theme-width: 30px;
+    --switcher-play-width: 30px;
+    --switcher-audio-gap: 5px;
+  }
+
+  .site-switcher.is-audio-expanded {
+    --switcher-progress-width: 68px;
+  }
+
+  .site-switcher__button {
+    font-size: 0.76rem;
+  }
+
+  .hero {
+    min-height: 100vh;
+    min-height: 100svh;
+    padding: 22px;
+  }
+
+  .hero__content {
+    gap: 38px;
+    transform: translateY(-48px);
+  }
+
+  .hero__avatar-stack {
+    width: 102px;
+    height: 102px;
+  }
+
+  .hero__name {
+    font-size: 1rem;
+  }
+
+  .hero__title {
+    font-size: clamp(2.475rem, 1.2vw + 1.575rem, 3.15rem);
+    line-height: 0.94;
+  }
+
+  .hero__skill-pill {
+    padding: 8px 12px 9px;
+    font-size: 0.76rem;
+  }
+
+  .hero__skill-pill::before {
+    width: 6px;
+    height: 6px;
+    margin-right: 7px;
+  }
+
+  .project-screen__inner {
+    width: min(700px, calc(100vw - 44px));
+    gap: 16px;
+    transform: translateY(-18px) scale(0.98);
+  }
+
+  body[data-view]:not([data-view="home"]) .project-screen__inner {
+    transform: translateY(-18px) scale(1);
+  }
+
+  .project-screen[data-layout="case-study"] .project-screen__inner {
+    width: 100%;
+    transform: none;
+  }
+
+  .project-screen[data-layout="about"] .project-screen__inner {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 142px 22px 72px;
+  }
+
+  .about-screen {
+    width: min(492px, 100%);
+  }
+
+  .about-screen__paragraph,
+  .about-screen__paragraph--lead {
+    font-size: 1rem;
+  }
+
+  .staya-project__hero,
+  .market-project__hero,
+  .alrosa-project__hero,
+  .ddb-project__hero,
+  .bbdo-project__hero,
+  .personal-project__hero,
+  .aidev-project__hero,
+  .resume-project__hero {
+    width: min(100%, calc(100vw - 48px));
+    margin: 96px auto 52px;
+  }
+
+  .staya-project__footer,
+  .market-project__footer,
+  .alrosa-project__footer,
+  .ddb-project__footer,
+  .bbdo-project__footer,
+  .personal-project__footer,
+  .aidev-project__footer,
+  .resume-project__footer {
+    width: min(100%, calc(100vw - 48px));
+    margin-top: 34px;
+  }
+
+  .resume-project__section {
+    width: min(100%, calc(100vw - 48px));
+    margin-top: 0;
+  }
+
+  .bbdo-project__awards-marquee,
+  .bbdo-project__selected,
+  .alrosa-project__media-marquee,
+  .alrosa-project__feature,
+  .staya-project__gallery,
+  .ddb-project__media {
+    width: min(100%, calc(100vw - 48px));
+  }
+
+  .personal-project__cards-section,
+  .aidev-project__cards-section {
+    width: min(100%, calc(100vw - 48px));
+  }
+
+  body[data-view]:not([data-view="home"]):not([data-view="about"]) .project-screen__back--fixed {
+    left: calc(24px + 28px) !important;
+  }
+
+  .staya-project__intro,
+  .market-project__intro,
+  .alrosa-project__intro,
+  .ddb-project__intro,
+  .bbdo-project__intro,
+  .personal-project__intro,
+  .aidev-project__intro,
+  .resume-project__intro {
+    width: calc(100% - (28px * 2));
+    margin-left: 28px;
+    font-size: clamp(1.33rem, 0.63vw + 0.91rem, 1.96rem);
+    line-height: 1.16;
+  }
+
+  .personal-project {
+    --personal-card-gap: 24px;
+    --personal-card-pad: 22px;
+  }
+
+  .personal-project-card__content {
+    gap: 20px;
+    padding: var(--personal-card-pad);
+  }
+}
+
+@media (max-width: 640px) {
+  :root {
+    --dock-size: 28px;
+    --dock-gap: 5px;
+    --dock-radius: 23.5%;
+  }
+
+  .page-header {
+    top: 24px;
+  }
+
+  .site-switcher {
+    --switcher-pad: 3px;
+    --switcher-segment-height: 24px;
+    --switcher-theme-width: 28px;
+    --switcher-play-width: 28px;
+    --switcher-audio-gap: 4px;
+  }
+
+  .site-switcher.is-audio-expanded {
+    --switcher-progress-width: 58px;
+  }
+
+  .site-switcher__button {
+    padding-inline: 8px;
+    font-size: 0.74rem;
+  }
+
+  .site-switcher__about {
+    padding-inline: 7px;
+  }
+
+  .site-switcher__icon {
+    width: 13px;
+    height: 13px;
+  }
+
+  .hero {
+    min-height: 100svh;
+    place-items: start center;
+    padding: 136px 20px 30px;
+  }
+
+  .hero__content {
+    width: min(100%, 344px);
+    gap: 14px;
+    transform: none;
+  }
+
+  .hero__identity {
+    gap: 6px;
+  }
+
+  .hero__avatar-stack {
+    width: 72px;
+    height: 72px;
+  }
+
+  .hero__name {
+    font-size: 0.88rem;
+    color: color-mix(in srgb, var(--page-fg) 74%, transparent);
+  }
+
+  .hero__title {
+    margin-top: 14px;
+    width: 100%;
+    font-size: clamp(1.38rem, 4.6vw + 0.36rem, 2.02rem);
+    line-height: 0.94;
+    letter-spacing: -0.03em;
+  }
+
+  .hero__line--with-stack {
+    gap: 0.08em;
+  }
+
+  .hero__mobile-apps {
+    width: min(100%, 332px);
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    justify-items: center;
+    gap: 20px 12px;
+    margin-top: 56px;
+  }
+
+  .hero__mobile-app {
+    width: 100%;
+    display: grid;
+    justify-items: center;
+    gap: 6px;
+    outline: none;
+  }
+
+  .hero__mobile-app-icon {
+    width: 56px;
+    height: 56px;
+    display: grid;
+    place-items: center;
+    border-radius: 22%;
+    overflow: hidden;
+    contain: layout style paint;
+    background: color-mix(in srgb, var(--page-bg) 96%, white 4%);
+    box-shadow:
+      0 12px 24px rgba(15, 23, 42, 0.07),
+      0 2px 5px rgba(15, 23, 42, 0.05),
+      inset 0 1px 0 rgba(255, 255, 255, 0.42),
+      inset 0 0 0 1px rgba(15, 23, 42, 0.04);
+    transition: transform 160ms ease-out;
+  }
+
+  .hero__mobile-app-image {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+  }
+
+  .hero__mobile-app-label {
+    display: block;
+    max-width: 100%;
+    font-size: 0.68rem;
+    line-height: 1.15;
+    text-align: center;
+    color: color-mix(in srgb, var(--page-fg) 72%, transparent);
+    text-wrap: balance;
+  }
+
+  body[data-theme="dark"] .hero__mobile-app-icon {
+    background: linear-gradient(180deg, rgba(34, 34, 38, 0.92), rgba(16, 16, 19, 0.96));
+    box-shadow:
+      0 18px 30px rgba(0, 0, 0, 0.34),
+      0 4px 10px rgba(0, 0, 0, 0.22),
+      inset 0 1px 0 rgba(255, 255, 255, 0.08),
+      inset 0 0 0 1px rgba(255, 255, 255, 0.06);
+  }
+
+  .hero__skill-pill {
+    padding: 7px 11px 8px;
+    font-size: 0.72rem;
+  }
+
+  .hero__skill-pill::before {
+    width: 5px;
+    height: 5px;
+    margin-right: 6px;
+  }
+
+  .project-screen {
+    padding: 20px;
+  }
+
+  .project-screen__back {
+    min-width: 68px;
+    height: 28px;
+    padding: 0 10px 0 9px;
+    gap: 5px;
+    font-size: 0.74rem;
+  }
+
+  .project-screen__back-icon {
+    width: 10px;
+    height: 10px;
+  }
+
+  .project-screen__back--fixed {
+    top: 34px;
+  }
+
+  .project-screen[data-layout="case-study"] {
+    padding: 0 0 20px;
+  }
+
+  .project-screen[data-layout="case-study"] .project-screen__inner {
+    width: 100%;
+    min-height: 100svh;
+    transform: none;
+  }
+
+  .project-screen[data-layout="about"] .project-screen__inner {
+    width: 100%;
+    max-width: 100%;
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 118px 32px 52px;
+    text-align: left;
+  }
+
+  .about-screen,
+  .project-screen__panel.about-screen {
+    width: min(100%, 29rem);
+    margin-inline: auto;
+  }
+
+  .about-screen__paragraph,
+  .about-screen__paragraph--lead {
+    font-size: 0.98rem;
+  }
+
+  .staya-project__hero,
+  .market-project__hero,
+  .alrosa-project__hero,
+  .ddb-project__hero,
+  .bbdo-project__hero,
+  .personal-project__hero,
+  .aidev-project__hero,
+  .resume-project__hero {
+    width: calc(100vw - 28px);
+    margin: 74px auto 48px;
+  }
+
+  .staya-project__gallery,
+  .case-gallery,
+  .bbdo-project__awards-marquee,
+  .bbdo-project__selected,
+  .alrosa-project__media-marquee,
+  .alrosa-project__feature,
+  .ddb-project__media,
+  .staya-project__footer,
+  .market-project__footer,
+  .alrosa-project__footer,
+  .ddb-project__footer,
+  .bbdo-project__footer,
+  .personal-project__footer,
+  .personal-project__cards-section,
+  .aidev-project__cards-section,
+  .aidev-project__footer,
+  .resume-project__section,
+  .resume-project__footer {
+    width: min(100%, calc(100vw - 28px));
+  }
+
+  .aidev-project {
+    --aidev-card-pad: 16px;
+    --aidev-card-gap: 20px;
+  }
+
+  .staya-project__intro,
+  .market-project__intro,
+  .alrosa-project__intro,
+  .ddb-project__intro,
+  .bbdo-project__intro,
+  .aidev-project__intro,
+  .personal-project__intro,
+  .resume-project__intro {
+    width: calc(100% - (16px * 2));
+    margin-left: 16px;
+    font-size: 1.09rem;
+    line-height: 1.22;
+  }
+
+  .personal-project {
+    --personal-card-gap: 20px;
+    --personal-card-pad: 16px;
+  }
+
+  .personal-project-card__content {
+    padding: var(--personal-card-pad);
+    gap: 14px;
+  }
+
+  body[data-view]:not([data-view="home"]):not([data-view="about"]) .project-screen__back--fixed {
+    left: calc(14px + 16px) !important;
+  }
+
+  .dock {
+    display: none;
+  }
+}
+
+@media (hover: none), (pointer: coarse) {
+  .dock__tile {
+    transform: scale(1);
+  }
+}
