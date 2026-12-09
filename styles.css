@@ -54,9 +54,7 @@ body {
   font-family: "DM Sans", "Helvetica Neue", "Arial Nova", sans-serif;
   text-rendering: geometricPrecision;
   -webkit-font-smoothing: antialiased;
-  transition:
-    background-color 520ms cubic-bezier(0.22, 1, 0.36, 1),
-    color 420ms cubic-bezier(0.22, 1, 0.36, 1);
+  transition: background-color 200ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .cursor-dot {
@@ -71,9 +69,7 @@ body {
   opacity: 0;
   transform: translate(-50%, -50%);
   z-index: 100;
-  transition:
-    opacity 160ms ease,
-    background-color 420ms cubic-bezier(0.22, 1, 0.36, 1);
+  transition: opacity 160ms ease;
 }
 
 body[data-theme="dark"] .cursor-dot {
@@ -125,7 +121,9 @@ a {
     radial-gradient(circle at 20% 18%, rgba(255, 255, 255, 0.34), rgba(255, 255, 255, 0) 28%),
     linear-gradient(180deg, #f4f4f3 0%, #efefee 36%, #ececeb 100%);
   opacity: 1;
-  transition: opacity 520ms cubic-bezier(0.22, 1, 0.36, 1);
+  transform: translateZ(0);
+  contain: strict;
+  transition: opacity 200ms cubic-bezier(0.22, 1, 0.36, 1);
   will-change: opacity;
 }
 
@@ -222,9 +220,6 @@ body[data-view]:not([data-view="home"]) .dock {
   -webkit-backdrop-filter: blur(10px);
   overflow: hidden;
   pointer-events: auto;
-  transition:
-    border-color 420ms cubic-bezier(0.22, 1, 0.36, 1),
-    box-shadow 420ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .site-switcher.is-audio-expanded {
@@ -252,9 +247,6 @@ body[data-view]:not([data-view="home"]) .dock {
   letter-spacing: 0.01em;
   cursor: pointer;
   z-index: 1;
-  transition:
-    color 220ms ease,
-    background-color 220ms ease;
 }
 
 .site-switcher__button:active {
@@ -458,8 +450,8 @@ body[data-view]:not([data-view="home"]) .dock {
   z-index: 1;
   color: currentColor;
   transition:
-    opacity 220ms ease,
-    transform 320ms cubic-bezier(0.22, 1, 0.36, 1);
+    opacity 160ms ease,
+    transform 220ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .site-switcher__icon--sun {
@@ -1463,7 +1455,8 @@ body[data-view]:not([data-view="home"]):not([data-view="about"]) .project-screen
   border-radius: 50%;
   object-fit: cover;
   opacity: 0;
-  transition: opacity 480ms cubic-bezier(0.22, 1, 0.36, 1);
+  transform: translateZ(0);
+  transition: opacity 200ms cubic-bezier(0.22, 1, 0.36, 1);
   will-change: opacity;
 }
 
@@ -1616,7 +1609,6 @@ body[data-theme="dark"] .avatar-bubble__content {
   display: block;
   object-fit: contain;
   pointer-events: none;
-  transition: filter 420ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 body[data-theme="dark"] .hero__stack-icon {
@@ -1945,9 +1937,6 @@ body[data-view="about"] .project-screen {
   background-color: color-mix(in srgb, var(--glass-tint) 15%, rgba(255, 255, 255, 0.16));
   backdrop-filter: blur(14px) saturate(150%);
   -webkit-backdrop-filter: blur(14px) saturate(150%);
-  transition:
-    background-color 480ms cubic-bezier(0.22, 1, 0.36, 1),
-    box-shadow 480ms cubic-bezier(0.22, 1, 0.36, 1);
   box-shadow:
     inset 0 0 0 1px color-mix(in srgb, var(--glass-light) calc(var(--glass-reflex-light) * 12%), transparent),
     inset 1.6px 2.4px 0 -1.6px color-mix(in srgb, var(--glass-light) calc(var(--glass-reflex-light) * 82%), transparent),
@@ -2820,15 +2809,14 @@ body[data-view="about"] .project-screen {
     place-items: center;
     border-radius: 22%;
     overflow: hidden;
+    contain: layout style paint;
     background: color-mix(in srgb, var(--page-bg) 96%, white 4%);
     box-shadow:
       0 12px 24px rgba(15, 23, 42, 0.07),
       0 2px 5px rgba(15, 23, 42, 0.05),
       inset 0 1px 0 rgba(255, 255, 255, 0.42),
       inset 0 0 0 1px rgba(15, 23, 42, 0.04);
-    transition:
-      transform 220ms ease,
-      box-shadow 220ms ease;
+    transition: transform 160ms ease-out;
   }
 
   .hero__mobile-app-image {

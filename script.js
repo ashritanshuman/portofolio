@@ -2210,6 +2210,11 @@ onReady(() => {
     updateSiteAudioProgress();
     getSfx("./assets/audio/switch-on.mp3");
     getSfx("./assets/audio/switch-off.mp3");
+    document.querySelectorAll(".hero__avatar").forEach((img) => {
+      if (img instanceof HTMLImageElement && typeof img.decode === "function") {
+        img.decode().catch(() => {});
+      }
+    });
 
     themeToggle.addEventListener("click", () => {
       haptic.trigger("light");
