@@ -1,1200 +1,1357 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Ashrit Anshuman Pradhan</title>
-    <meta
-      name="description"
-      content="Ashrit Anshuman Pradhan — Software Engineer, Web Developer, and AI, ML &amp; Gen AI Engineer."
-    />
-    <!-- Open Graph -->
-    <meta property="og:title" content="Ashrit Anshuman Pradhan — SWE, Web Developer &amp; AI/ML/GenAI" />
-    <meta property="og:description" content="Selected engineering work, GenAI systems, full-stack web apps, and ML pipelines." />
-    <meta property="og:type" content="website" />
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Ashrit Anshuman Pradhan — SWE, Web Developer &amp; AI/ML/GenAI" />
-    <meta name="twitter:description" content="Selected engineering work, GenAI systems, full-stack web apps, and ML pipelines." />
-    <link rel="icon" href="./assets/icons/favicon.ico" />
-    <link rel="shortcut icon" href="./assets/icons/favicon.ico" />
-    <link rel="apple-touch-icon" href="./assets/icons/favicon.ico" />
-    <link rel="stylesheet" href="./styles.css?v=9" />
-    <script defer src="https://unpkg.com/gsap@3/dist/gsap.min.js"></script>
-    <script defer src="https://unpkg.com/gsap@3/dist/MorphSVGPlugin.min.js"></script>
-    <script type="importmap">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ashrit Anshuman - Portfolio</title>
+  <meta name="description"
+    content="Ashrit Anshuman Pradhan — Software Engineer, Web Developer, and AI, ML &amp; Gen AI Engineer." />
+  <!-- Open Graph -->
+  <meta property="og:title" content="Ashrit Anshuman Pradhan — SWE, Web Developer &amp; AI/ML/GenAI" />
+  <meta property="og:description"
+    content="Selected engineering work, GenAI systems, full-stack web apps, and ML pipelines." />
+  <meta property="og:type" content="website" />
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Ashrit Anshuman Pradhan — SWE, Web Developer &amp; AI/ML/GenAI" />
+  <meta name="twitter:description"
+    content="Selected engineering work, GenAI systems, full-stack web apps, and ML pipelines." />
+  <link rel="icon" href="./assets/icons/favicon.ico" />
+  <link rel="shortcut icon" href="./assets/icons/favicon.ico" />
+  <link rel="apple-touch-icon" href="./assets/icons/favicon.ico" />
+  <link rel="stylesheet" href="./styles.css?v=9" />
+  <script defer src="https://unpkg.com/gsap@3/dist/gsap.min.js"></script>
+  <script defer src="https://unpkg.com/gsap@3/dist/MorphSVGPlugin.min.js"></script>
+  <script type="importmap">
       { "imports": { "web-haptics": "https://cdn.jsdelivr.net/npm/web-haptics@0.0.6/dist/index.mjs" } }
     </script>
-  </head>
-  <body data-view="home">
-    <div class="cursor-dot" data-cursor-dot aria-hidden="true"></div>
-    <div class="page-shell">
-      <div class="page-transition" aria-hidden="true">
-        <svg class="page-transition__svg" viewBox="0 0 100 100" preserveAspectRatio="xMidYMin slice">
-          <path
-            class="page-transition__path"
-            fill="rgba(255, 255, 255, 0.88)"
-            stroke="rgba(255, 255, 255, 0.88)"
-            stroke-width="2"
-            vector-effect="non-scaling-stroke"
-            d="M 0 100 V 100 Q 50 100 100 100 V 100 z"
-          ></path>
-        </svg>
+</head>
+
+<body data-view="home">
+  <div class="cursor-dot" data-cursor-dot aria-hidden="true"></div>
+  <div class="page-shell">
+    <div class="page-transition" aria-hidden="true">
+      <svg class="page-transition__svg" viewBox="0 0 100 100" preserveAspectRatio="xMidYMin slice">
+        <path class="page-transition__path" fill="rgba(255, 255, 255, 0.88)" stroke="rgba(255, 255, 255, 0.88)"
+          stroke-width="2" vector-effect="non-scaling-stroke" d="M 0 100 V 100 Q 50 100 100 100 V 100 z"></path>
+      </svg>
+    </div>
+
+    <header class="page-header">
+      <div class="site-switcher" aria-label="Site controls">
+        <button class="site-switcher__button site-switcher__theme" type="button" data-theme-toggle
+          aria-label="Toggle light and dark theme" aria-pressed="false">
+          <svg class="site-switcher__icon site-switcher__icon--sun" xmlns="http://www.w3.org/2000/svg" fill="none"
+            viewBox="0 0 36 36" aria-hidden="true">
+            <path fill="currentColor" fill-rule="evenodd"
+              d="M18 12a6 6 0 1 1 0 12 6 6 0 0 1 0-12Zm0 2a4 4 0 1 0 0 8 4 4 0 0 0 0-8Z" clip-rule="evenodd" />
+            <path fill="currentColor"
+              d="M17 6.038a1 1 0 1 1 2 0v3a1 1 0 0 1-2 0v-3ZM24.244 7.742a1 1 0 1 1 1.618 1.176L24.1 11.345a1 1 0 1 1-1.618-1.176l1.763-2.427ZM29.104 13.379a1 1 0 0 1 .618 1.902l-2.854.927a1 1 0 1 1-.618-1.902l2.854-.927ZM29.722 20.795a1 1 0 0 1-.619 1.902l-2.853-.927a1 1 0 1 1 .618-1.902l2.854.927ZM25.862 27.159a1 1 0 0 1-1.618 1.175l-1.763-2.427a1 1 0 1 1 1.618-1.175l1.763 2.427ZM19 30.038a1 1 0 0 1-2 0v-3a1 1 0 1 1 2 0v3ZM11.755 28.334a1 1 0 0 1-1.618-1.175l1.764-2.427a1 1 0 1 1 1.618 1.175l-1.764 2.427ZM6.896 22.697a1 1 0 1 1-.618-1.902l2.853-.927a1 1 0 1 1 .618 1.902l-2.853.927ZM6.278 15.28a1 1 0 1 1 .618-1.901l2.853.927a1 1 0 1 1-.618 1.902l-2.853-.927ZM10.137 8.918a1 1 0 0 1 1.618-1.176l1.764 2.427a1 1 0 0 1-1.618 1.176l-1.764-2.427Z" />
+          </svg>
+          <svg class="site-switcher__icon site-switcher__icon--moon" xmlns="http://www.w3.org/2000/svg" fill="none"
+            viewBox="0 0 36 36" aria-hidden="true">
+            <path fill="currentColor"
+              d="M12.5 8.473a10.968 10.968 0 0 1 8.785-.97 7.435 7.435 0 0 0-3.737 4.672l-.09.373A7.454 7.454 0 0 0 28.732 20.4a10.97 10.97 0 0 1-5.232 7.125l-.497.27c-5.014 2.566-11.175.916-14.234-3.813l-.295-.483C5.53 18.403 7.13 11.93 12.017 8.77l.483-.297Zm4.234.616a8.946 8.946 0 0 0-2.805.883l-.429.234A9 9 0 0 0 10.206 22.5l.241.395A9 9 0 0 0 22.5 25.794l.416-.255a8.94 8.94 0 0 0 2.167-1.99 9.433 9.433 0 0 1-2.782-.313c-5.043-1.352-8.036-6.535-6.686-11.578l.147-.491c.242-.745.573-1.44.972-2.078Z" />
+          </svg>
+          <span class="site-switcher__sr">Theme</span>
+        </button>
+        <div class="site-switcher__audio" data-site-audio>
+          <button class="site-switcher__button site-switcher__play" type="button" data-site-audio-toggle
+            aria-label="Play soundtrack" aria-pressed="false">
+            <svg class="site-switcher__play-icon site-switcher__play-icon--play" xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path
+                d="M7.5 5.8c0-.93 1.02-1.5 1.81-1.03l5.74 3.44c.76.46.76 1.58 0 2.04L9.31 13.7c-.79.47-1.81-.1-1.81-1.03V5.8Z"
+                fill="currentColor" />
+            </svg>
+            <svg class="site-switcher__play-icon site-switcher__play-icon--pause" xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path
+                d="M6.8 5.4a.8.8 0 0 1 .8-.8h1.2a.8.8 0 0 1 .8.8v9.2a.8.8 0 0 1-.8.8H7.6a.8.8 0 0 1-.8-.8V5.4Zm4.6 0a.8.8 0 0 1 .8-.8h1.2a.8.8 0 0 1 .8.8v9.2a.8.8 0 0 1-.8.8h-1.2a.8.8 0 0 1-.8-.8V5.4Z"
+                fill="currentColor" />
+            </svg>
+            <span class="site-switcher__sr">Play</span>
+          </button>
+          <div class="site-switcher__progress" data-site-audio-progress aria-hidden="true">
+            <div class="site-switcher__progress-track">
+              <div class="site-switcher__progress-fill" data-site-audio-progress-fill></div>
+            </div>
+          </div>
+        </div>
+        <button class="site-switcher__button site-switcher__about" type="button" data-view-toggle="about">
+          <span class="site-switcher__label">about</span>
+        </button>
       </div>
+    </header>
 
-      <header class="page-header">
-        <div class="site-switcher" aria-label="Site controls">
-          <button class="site-switcher__button site-switcher__theme" type="button" data-theme-toggle aria-label="Toggle light and dark theme" aria-pressed="false">
-            <svg class="site-switcher__icon site-switcher__icon--sun" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 36 36" aria-hidden="true">
-              <path fill="currentColor" fill-rule="evenodd" d="M18 12a6 6 0 1 1 0 12 6 6 0 0 1 0-12Zm0 2a4 4 0 1 0 0 8 4 4 0 0 0 0-8Z" clip-rule="evenodd"/>
-              <path fill="currentColor" d="M17 6.038a1 1 0 1 1 2 0v3a1 1 0 0 1-2 0v-3ZM24.244 7.742a1 1 0 1 1 1.618 1.176L24.1 11.345a1 1 0 1 1-1.618-1.176l1.763-2.427ZM29.104 13.379a1 1 0 0 1 .618 1.902l-2.854.927a1 1 0 1 1-.618-1.902l2.854-.927ZM29.722 20.795a1 1 0 0 1-.619 1.902l-2.853-.927a1 1 0 1 1 .618-1.902l2.854.927ZM25.862 27.159a1 1 0 0 1-1.618 1.175l-1.763-2.427a1 1 0 1 1 1.618-1.175l1.763 2.427ZM19 30.038a1 1 0 0 1-2 0v-3a1 1 0 1 1 2 0v3ZM11.755 28.334a1 1 0 0 1-1.618-1.175l1.764-2.427a1 1 0 1 1 1.618 1.175l-1.764 2.427ZM6.896 22.697a1 1 0 1 1-.618-1.902l2.853-.927a1 1 0 1 1 .618 1.902l-2.853.927ZM6.278 15.28a1 1 0 1 1 .618-1.901l2.853.927a1 1 0 1 1-.618 1.902l-2.853-.927ZM10.137 8.918a1 1 0 0 1 1.618-1.176l1.764 2.427a1 1 0 0 1-1.618 1.176l-1.764-2.427Z"/>
-            </svg>
-            <svg class="site-switcher__icon site-switcher__icon--moon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 36 36" aria-hidden="true">
-              <path fill="currentColor" d="M12.5 8.473a10.968 10.968 0 0 1 8.785-.97 7.435 7.435 0 0 0-3.737 4.672l-.09.373A7.454 7.454 0 0 0 28.732 20.4a10.97 10.97 0 0 1-5.232 7.125l-.497.27c-5.014 2.566-11.175.916-14.234-3.813l-.295-.483C5.53 18.403 7.13 11.93 12.017 8.77l.483-.297Zm4.234.616a8.946 8.946 0 0 0-2.805.883l-.429.234A9 9 0 0 0 10.206 22.5l.241.395A9 9 0 0 0 22.5 25.794l.416-.255a8.94 8.94 0 0 0 2.167-1.99 9.433 9.433 0 0 1-2.782-.313c-5.043-1.352-8.036-6.535-6.686-11.578l.147-.491c.242-.745.573-1.44.972-2.078Z"/>
-            </svg>
-            <span class="site-switcher__sr">Theme</span>
-          </button>
-          <div class="site-switcher__audio" data-site-audio>
-            <button class="site-switcher__button site-switcher__play" type="button" data-site-audio-toggle aria-label="Play soundtrack" aria-pressed="false">
-              <svg class="site-switcher__play-icon site-switcher__play-icon--play" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-                <path d="M7.5 5.8c0-.93 1.02-1.5 1.81-1.03l5.74 3.44c.76.46.76 1.58 0 2.04L9.31 13.7c-.79.47-1.81-.1-1.81-1.03V5.8Z" fill="currentColor"/>
-              </svg>
-              <svg class="site-switcher__play-icon site-switcher__play-icon--pause" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-                <path d="M6.8 5.4a.8.8 0 0 1 .8-.8h1.2a.8.8 0 0 1 .8.8v9.2a.8.8 0 0 1-.8.8H7.6a.8.8 0 0 1-.8-.8V5.4Zm4.6 0a.8.8 0 0 1 .8-.8h1.2a.8.8 0 0 1 .8.8v9.2a.8.8 0 0 1-.8.8h-1.2a.8.8 0 0 1-.8-.8V5.4Z" fill="currentColor"/>
-              </svg>
-              <span class="site-switcher__sr">Play</span>
-            </button>
-            <div class="site-switcher__progress" data-site-audio-progress aria-hidden="true">
-              <div class="site-switcher__progress-track">
-                <div class="site-switcher__progress-fill" data-site-audio-progress-fill></div>
+    <main class="hero" id="about">
+      <div class="hero__content">
+        <div class="hero__identity">
+          <div class="hero__avatar-stack" aria-hidden="true">
+            <img class="hero__avatar hero__avatar--light" src="./assets/images/ava_light.png" alt="" width="320"
+              height="320" fetchpriority="high" decoding="async" />
+            <img class="hero__avatar hero__avatar--dark" src="./assets/images/ava_dark.png" alt="" width="320"
+              height="320" fetchpriority="high" decoding="async" />
+            <div class="avatar-bubble">
+              <div class="avatar-bubble__content">
+                <span class="avatar-bubble__text"></span>
+                <div class="avatar-bubble__tail"></div>
               </div>
             </div>
           </div>
-          <button class="site-switcher__button site-switcher__about" type="button" data-view-toggle="about">
-            <span class="site-switcher__label">about</span>
-          </button>
+          <p class="hero__name">Ashrit Anshuman Pradhan</p>
         </div>
-      </header>
 
-      <main class="hero" id="about">
-        <div class="hero__content">
-          <div class="hero__identity">
-            <div class="hero__avatar-stack" aria-hidden="true">
-              <img class="hero__avatar hero__avatar--light" src="./assets/images/ava_light.png" alt="" width="320" height="320" fetchpriority="high" decoding="async" />
-              <img class="hero__avatar hero__avatar--dark" src="./assets/images/ava_dark.png" alt="" width="320" height="320" fetchpriority="high" decoding="async" />
-              <div class="avatar-bubble">
-                <div class="avatar-bubble__content">
-                  <span class="avatar-bubble__text"></span>
-                  <div class="avatar-bubble__tail"></div>
-                </div>
-              </div>
-            </div>
-            <p class="hero__name">Ashrit Anshuman Pradhan</p>
-          </div>
-
-          <h1 class="hero__title">
-            <span class="hero__line hero__line--with-stack">
-              <span class="hero__line-copy">SWE &amp;</span>
-              <span
-                class="hero__stack-slot"
-                data-stack-burst-trigger
-                role="button"
-                tabindex="0"
-                aria-label="Reveal skills"
-              >
-                <img class="hero__stack-icon" src="./assets/icons/icon_stack.svg" alt="" />
-              </span>
-              <span class="hero__line-copy">Web Developer</span>
+        <h1 class="hero__title">
+          <span class="hero__line hero__line--with-stack">
+            <span class="hero__line-copy">SWE &amp;</span>
+            <span class="hero__stack-slot" data-stack-burst-trigger role="button" tabindex="0"
+              aria-label="Reveal skills">
+              <img class="hero__stack-icon" src="./assets/icons/icon_stack.svg" alt="" />
             </span>
-            <span class="hero__line words-stagger" data-delay="380" data-stagger="100" data-duration="480">AI, ML &amp; Gen AI</span>
-          </h1>
+            <span class="hero__line-copy">Web Developer</span>
+          </span>
+          <span class="hero__line words-stagger" data-delay="380" data-stagger="100" data-duration="480">AI, ML &amp;
+            Gen AI</span>
+        </h1>
 
-          <div class="hero__mobile-apps" aria-label="Mobile primary links">
-            <a class="hero__mobile-app" href="#" aria-label="AI &amp; ML" data-view-toggle="aiml">
-              <span class="hero__mobile-app-icon">
-                <img class="hero__mobile-app-image" src="./assets/icons/aiml.svg" alt="" />
-              </span>
-              <span class="hero__mobile-app-label">AI &amp; ML</span>
-            </a>
+        <div class="hero__mobile-apps" aria-label="Mobile primary links">
+          <a class="hero__mobile-app" href="#" aria-label="AI &amp; ML" data-view-toggle="aiml">
+            <span class="hero__mobile-app-icon">
+              <img class="hero__mobile-app-image" src="./assets/icons/aiml.svg" alt="" />
+            </span>
+            <span class="hero__mobile-app-label">AI &amp; ML</span>
+          </a>
 
-            <a class="hero__mobile-app" href="#" aria-label="Cloud" data-view-toggle="cloud">
-              <span class="hero__mobile-app-icon">
-                <img class="hero__mobile-app-image" src="./assets/icons/cloud.svg" alt="" />
-              </span>
-              <span class="hero__mobile-app-label">Cloud</span>
-            </a>
+          <a class="hero__mobile-app" href="#" aria-label="Cloud" data-view-toggle="cloud">
+            <span class="hero__mobile-app-icon">
+              <img class="hero__mobile-app-image" src="./assets/icons/cloud.svg" alt="" />
+            </span>
+            <span class="hero__mobile-app-label">Cloud</span>
+          </a>
 
-            <a
-              class="hero__mobile-app"
-              href="https://linkedin.com/in/ashritanshuman/"
-              target="_blank"
-              rel="noreferrer noopener"
-              aria-label="LinkedIn"
-            >
-              <span class="hero__mobile-app-icon">
-                <img class="hero__mobile-app-image" src="./assets/icons/linkedin.svg" alt="" />
-              </span>
-              <span class="hero__mobile-app-label">LinkedIn</span>
-            </a>
+          <a class="hero__mobile-app" href="https://linkedin.com/in/ashritanshuman/" target="_blank"
+            rel="noreferrer noopener" aria-label="LinkedIn">
+            <span class="hero__mobile-app-icon">
+              <img class="hero__mobile-app-image" src="./assets/icons/linkedin.svg" alt="" />
+            </span>
+            <span class="hero__mobile-app-label">LinkedIn</span>
+          </a>
 
-            <a
-              class="hero__mobile-app"
-              href="https://github.com/ashritanshuman"
-              target="_blank"
-              rel="noreferrer noopener"
-              aria-label="GitHub"
-            >
-              <span class="hero__mobile-app-icon">
-                <img class="hero__mobile-app-image" src="./assets/icons/github.svg" alt="" />
-              </span>
-              <span class="hero__mobile-app-label">GitHub</span>
-            </a>
+          <a class="hero__mobile-app" href="https://github.com/ashritanshuman" target="_blank" rel="noreferrer noopener"
+            aria-label="GitHub">
+            <span class="hero__mobile-app-icon">
+              <img class="hero__mobile-app-image" src="./assets/icons/github.svg" alt="" />
+            </span>
+            <span class="hero__mobile-app-label">GitHub</span>
+          </a>
 
-            <a class="hero__mobile-app" href="#" aria-label="Full-Stack" data-view-toggle="fullstack">
-              <span class="hero__mobile-app-icon">
-                <img class="hero__mobile-app-image" src="./assets/icons/fullstack.svg" alt="" />
-              </span>
-              <span class="hero__mobile-app-label">Full-Stack</span>
-            </a>
+          <a class="hero__mobile-app" href="#" aria-label="Full-Stack" data-view-toggle="fullstack">
+            <span class="hero__mobile-app-icon">
+              <img class="hero__mobile-app-image" src="./assets/icons/fullstack.svg" alt="" />
+            </span>
+            <span class="hero__mobile-app-label">Full-Stack</span>
+          </a>
 
-            <a class="hero__mobile-app" href="#" aria-label="Open Source" data-view-toggle="opensource">
-              <span class="hero__mobile-app-icon">
-                <img class="hero__mobile-app-image" src="./assets/icons/opensource.svg" alt="" />
-              </span>
-              <span class="hero__mobile-app-label">Open Source</span>
-            </a>
+          <a class="hero__mobile-app" href="#" aria-label="Open Source" data-view-toggle="opensource">
+            <span class="hero__mobile-app-icon">
+              <img class="hero__mobile-app-image" src="./assets/icons/opensource.svg" alt="" />
+            </span>
+            <span class="hero__mobile-app-label">Open Source</span>
+          </a>
 
-            <a class="hero__mobile-app" href="#" aria-label="Systems" data-view-toggle="architecture">
-              <span class="hero__mobile-app-icon">
-                <img class="hero__mobile-app-image" src="./assets/icons/architecture.svg" alt="" />
-              </span>
-              <span class="hero__mobile-app-label">Systems</span>
-            </a>
+          <a class="hero__mobile-app" href="#" aria-label="Systems" data-view-toggle="architecture">
+            <span class="hero__mobile-app-icon">
+              <img class="hero__mobile-app-image" src="./assets/icons/architecture.svg" alt="" />
+            </span>
+            <span class="hero__mobile-app-label">Systems</span>
+          </a>
 
-            <a
-              class="hero__mobile-app"
-              href="mailto:ashrit39@gmail.com"
-              target="_blank"
-              rel="noreferrer noopener"
-              aria-label="Email"
-            >
-              <span class="hero__mobile-app-icon">
-                <img class="hero__mobile-app-image" src="./assets/icons/email.svg?v=2" alt="" />
-              </span>
-              <span class="hero__mobile-app-label">Email</span>
-            </a>
+          <a class="hero__mobile-app" href="mailto:ashrit39@gmail.com" target="_blank" rel="noreferrer noopener"
+            aria-label="Email">
+            <span class="hero__mobile-app-icon">
+              <img class="hero__mobile-app-image" src="./assets/icons/email.svg?v=2" alt="" />
+            </span>
+            <span class="hero__mobile-app-label">Email</span>
+          </a>
 
-            <a class="hero__mobile-app" href="#" aria-label="Resume" data-view-toggle="resume">
-              <span class="hero__mobile-app-icon">
-                <img class="hero__mobile-app-image" src="./assets/icons/resume.svg" alt="" />
-              </span>
-              <span class="hero__mobile-app-label">Resume</span>
-            </a>
+          <a class="hero__mobile-app" href="#" aria-label="Resume" data-view-toggle="resume">
+            <span class="hero__mobile-app-icon">
+              <img class="hero__mobile-app-image" src="./assets/icons/resume.svg" alt="" />
+            </span>
+            <span class="hero__mobile-app-label">Resume</span>
+          </a>
 
-            <a class="hero__mobile-app" href="#" aria-label="3D &amp; Motion" data-view-toggle="playground">
-              <span class="hero__mobile-app-icon">
-                <img class="hero__mobile-app-image" src="./assets/icons/playground.svg" alt="" />
-              </span>
-              <span class="hero__mobile-app-label">3D &amp; Motion</span>
-            </a>
+          <a class="hero__mobile-app" href="#" aria-label="3D &amp; Motion" data-view-toggle="playground">
+            <span class="hero__mobile-app-icon">
+              <img class="hero__mobile-app-image" src="./assets/icons/playground.svg" alt="" />
+            </span>
+            <span class="hero__mobile-app-label">3D &amp; Motion</span>
+          </a>
 
-            <a class="hero__mobile-app" href="#" aria-label="Gen AI" data-view-toggle="genai">
-              <span class="hero__mobile-app-icon">
-                <img class="hero__mobile-app-image" src="./assets/icons/genai.svg" alt="" />
-              </span>
-              <span class="hero__mobile-app-label">Gen AI</span>
-            </a>
-          </div>
+          <a class="hero__mobile-app" href="#" aria-label="Gen AI" data-view-toggle="genai">
+            <span class="hero__mobile-app-icon">
+              <img class="hero__mobile-app-image" src="./assets/icons/genai.svg" alt="" />
+            </span>
+            <span class="hero__mobile-app-label">Gen AI</span>
+          </a>
         </div>
-        <div class="hero__skill-burst" data-skill-burst aria-hidden="true"></div>
-      </main>
+      </div>
+      <div class="hero__skill-burst" data-skill-burst aria-hidden="true"></div>
+    </main>
 
-      <section class="project-screen" id="project-screen" aria-hidden="true">
-        <div class="project-screen__inner">
-          <!-- FULLSTACK CASE STUDIES (personal-project card feed layout matching aiml) -->
-          <article class="project-screen__panel personal-project" data-project-panel="fullstack" aria-label="Full-Stack Web case study" hidden>
-            <button class="project-screen__back project-screen__back--fixed" type="button" data-view-toggle="home" aria-label="Back to home">
-              <svg class="project-screen__back-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20" aria-hidden="true">
-                <path d="M11.875 4.375 6.25 10l5.625 5.625" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" />
+    <section class="project-screen" id="project-screen" aria-hidden="true">
+      <div class="project-screen__inner">
+        <!-- FULLSTACK CASE STUDIES (personal-project card feed layout matching aiml) -->
+        <article class="project-screen__panel personal-project" data-project-panel="fullstack"
+          aria-label="Full-Stack Web case study" hidden>
+          <button class="project-screen__back project-screen__back--fixed" type="button" data-view-toggle="home"
+            aria-label="Back to home">
+            <svg class="project-screen__back-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20"
+              aria-hidden="true">
+              <path d="M11.875 4.375 6.25 10l5.625 5.625" stroke="currentColor" stroke-linecap="round"
+                stroke-linejoin="round" stroke-width="1.5" />
+            </svg>
+            <span class="project-screen__back-label">Back</span>
+          </button>
+
+          <header class="personal-project__hero">
+            <p class="personal-project__intro">
+              I architect end-to-end web applications with React, Next.js, and TypeScript—pairing tactile, motion-rich
+              frontends with fast, type-safe APIs, streaming SSR payloads, and reliable databases.
+            </p>
+          </header>
+
+          <section class="bbdo-project__awards-marquee" aria-label="Full-Stack technologies">
+            <div class="bbdo-project__awards-marquee-viewport">
+              <div class="bbdo-project__awards-marquee-track">
+                <div class="bbdo-project__awards-marquee-group">
+                  <span class="bbdo-project__awards-item">React 19</span>
+                  <span class="bbdo-project__awards-item">Next.js RSC</span>
+                  <span class="bbdo-project__awards-item">TypeScript</span>
+                  <span class="bbdo-project__awards-item">FastAPI</span>
+                  <span class="bbdo-project__awards-item">tRPC</span>
+                  <span class="bbdo-project__awards-item">PostgreSQL</span>
+                  <span class="bbdo-project__awards-item">Prisma</span>
+                  <span class="bbdo-project__awards-item">Redis</span>
+                  <span class="bbdo-project__awards-item">Tailwind CSS</span>
+                </div>
+                <div class="bbdo-project__awards-marquee-group" aria-hidden="true">
+                  <span class="bbdo-project__awards-item">React 19</span>
+                  <span class="bbdo-project__awards-item">Next.js RSC</span>
+                  <span class="bbdo-project__awards-item">TypeScript</span>
+                  <span class="bbdo-project__awards-item">FastAPI</span>
+                  <span class="bbdo-project__awards-item">tRPC</span>
+                  <span class="bbdo-project__awards-item">PostgreSQL</span>
+                  <span class="bbdo-project__awards-item">Prisma</span>
+                  <span class="bbdo-project__awards-item">Redis</span>
+                  <span class="bbdo-project__awards-item">Tailwind CSS</span>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="personal-project__cards-section" aria-label="Full-Stack case studies">
+            <ol class="personal-project__cards">
+              <li class="personal-project-card personal-project-card--glass personal-project-card--ride">
+                <article class="personal-project-card__content">
+                  <div class="personal-project-card__copy">
+                    <div class="personal-project-card__meta">
+                      <div class="personal-project-card__badge">Next.js RSC · TypeScript</div>
+                      <div class="personal-project-card__badge">FastAPI + SSE · 99.98% SLA</div>
+                    </div>
+                    <h2 class="personal-project-card__title">Type-Safe Edge &amp; Streaming Web Platform</h2>
+                    <p class="personal-project-card__description">
+                      Architected a full-stack web platform combining React Server Components, Edge Auth middleware, and
+                      FastAPI SSE streams backed by PostgreSQL, pgvector, and Redis rate-limiting at 99.98% SLA.
+                    </p>
+                  </div>
+                  <div class="personal-project-card__media">
+                    <canvas class="motion-canvas personal-project-card__video" data-motion-scene="fullstack-deploy"
+                      aria-label="Live edge deployment pipeline visualization"></canvas>
+                  </div>
+                  <div class="personal-project-card__media personal-project-card__media--image">
+                    <img class="personal-project-card__image" data-lazy-media
+                      data-src="./assets/cases/fullstack/design-system.svg"
+                      alt="Type-safe full-stack web architecture diagram" loading="lazy" decoding="async" />
+                  </div>
+                </article>
+              </li>
+
+              <li class="personal-project-card personal-project-card--glass personal-project-card--ride">
+                <article class="personal-project-card__content">
+                  <div class="personal-project-card__copy">
+                    <div class="personal-project-card__meta">
+                      <div class="personal-project-card__badge">Core Web Vitals · 100/100</div>
+                      <div class="personal-project-card__badge">GSAP 3 · Zero CLS</div>
+                    </div>
+                    <h2 class="personal-project-card__title">Edge Delivery &amp; Core Web Vitals Optimization</h2>
+                    <p class="personal-project-card__description">
+                      Engineered fluid GSAP/Canvas motion choreography, asset preloading, and streaming SSR payloads
+                      across edge regions—hitting 100/100 scores across Lighthouse Performance, Accessibility, Best
+                      Practices, and SEO.
+                    </p>
+                  </div>
+                  <div class="personal-project-card__media personal-project-card__media--image">
+                    <img class="personal-project-card__image" data-lazy-media
+                      data-src="./assets/cases/fullstack/edge-vitals.svg"
+                      alt="Core Web Vitals 100/100 lighthouse metrics" loading="lazy" decoding="async" />
+                  </div>
+                </article>
+              </li>
+            </ol>
+          </section>
+
+          <div class="personal-project__footer">
+            <button class="project-screen__back project-screen__back--inline" type="button" data-view-toggle="home"
+              aria-label="Back to home">
+              <svg class="project-screen__back-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20"
+                aria-hidden="true">
+                <path d="M11.875 4.375 6.25 10l5.625 5.625" stroke="currentColor" stroke-linecap="round"
+                  stroke-linejoin="round" stroke-width="1.5" />
               </svg>
               <span class="project-screen__back-label">Back</span>
             </button>
+          </div>
+        </article>
 
-            <header class="personal-project__hero">
-              <p class="personal-project__intro">
-                I architect end-to-end web applications with React, Next.js, and TypeScript—pairing tactile, motion-rich frontends with fast, type-safe APIs, streaming SSR payloads, and reliable databases.
-              </p>
-            </header>
+        <!-- CLOUD & SYSTEMS CASE STUDY (market-project layout) -->
+        <article class="project-screen__panel market-project" data-project-panel="cloud"
+          aria-label="Cloud &amp; Realtime Systems case study" hidden>
+          <button class="project-screen__back project-screen__back--fixed" type="button" data-view-toggle="home"
+            aria-label="Back to home">
+            <svg class="project-screen__back-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20"
+              aria-hidden="true">
+              <path d="M11.875 4.375 6.25 10l5.625 5.625" stroke="currentColor" stroke-linecap="round"
+                stroke-linejoin="round" stroke-width="1.5" />
+            </svg>
+            <span class="project-screen__back-label">Back</span>
+          </button>
 
-            <section class="bbdo-project__awards-marquee" aria-label="Full-Stack technologies">
-              <div class="bbdo-project__awards-marquee-viewport">
-                <div class="bbdo-project__awards-marquee-track">
-                  <div class="bbdo-project__awards-marquee-group">
-                    <span class="bbdo-project__awards-item">React 19</span>
-                    <span class="bbdo-project__awards-item">Next.js RSC</span>
-                    <span class="bbdo-project__awards-item">TypeScript</span>
-                    <span class="bbdo-project__awards-item">FastAPI</span>
-                    <span class="bbdo-project__awards-item">tRPC</span>
-                    <span class="bbdo-project__awards-item">PostgreSQL</span>
-                    <span class="bbdo-project__awards-item">Prisma</span>
-                    <span class="bbdo-project__awards-item">Redis</span>
-                    <span class="bbdo-project__awards-item">Tailwind CSS</span>
+          <header class="market-project__hero">
+            <p class="market-project__intro">
+              I engineer high-throughput inference infrastructure and cloud-native microservices—built with Docker,
+              Kubernetes, vLLM, semantic Redis caching, and OpenTelemetry for predictable sub-100ms tail latencies.
+            </p>
+          </header>
+
+          <section class="bbdo-project__awards-marquee" aria-label="Cloud and realtime technologies">
+            <div class="bbdo-project__awards-marquee-viewport">
+              <div class="bbdo-project__awards-marquee-track">
+                <div class="bbdo-project__awards-marquee-group">
+                  <span class="bbdo-project__awards-item">Docker</span>
+                  <span class="bbdo-project__awards-item">Kubernetes</span>
+                  <span class="bbdo-project__awards-item">vLLM</span>
+                  <span class="bbdo-project__awards-item">Redis Cache</span>
+                  <span class="bbdo-project__awards-item">OpenTelemetry</span>
+                  <span class="bbdo-project__awards-item">GPU Autoscaling</span>
+                  <span class="bbdo-project__awards-item">Edge Routing</span>
+                  <span class="bbdo-project__awards-item">WebSockets</span>
+                </div>
+                <div class="bbdo-project__awards-marquee-group" aria-hidden="true">
+                  <span class="bbdo-project__awards-item">Docker</span>
+                  <span class="bbdo-project__awards-item">Kubernetes</span>
+                  <span class="bbdo-project__awards-item">vLLM</span>
+                  <span class="bbdo-project__awards-item">Redis Cache</span>
+                  <span class="bbdo-project__awards-item">OpenTelemetry</span>
+                  <span class="bbdo-project__awards-item">GPU Autoscaling</span>
+                  <span class="bbdo-project__awards-item">Edge Routing</span>
+                  <span class="bbdo-project__awards-item">WebSockets</span>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <div class="market-project__media">
+            <canvas class="motion-canvas market-project__gif" data-motion-scene="cloud-telemetry"
+              aria-label="Realtime cloud cluster telemetry stream"></canvas>
+          </div>
+
+          <section aria-label="Cloud architecture gallery">
+            <div class="case-gallery" data-project-gallery>
+              <div class="case-gallery__track" data-project-gallery-track>
+                <div class="case-gallery__slide" data-project-gallery-slide>
+                  <div class="case-gallery__media">
+                    <img data-lazy-media data-src="./assets/cases/cloud/k8s-mesh.svg"
+                      alt="GPU Inference Autoscaler and Edge Mesh" loading="lazy" decoding="async" />
                   </div>
-                  <div class="bbdo-project__awards-marquee-group" aria-hidden="true">
-                    <span class="bbdo-project__awards-item">React 19</span>
-                    <span class="bbdo-project__awards-item">Next.js RSC</span>
-                    <span class="bbdo-project__awards-item">TypeScript</span>
-                    <span class="bbdo-project__awards-item">FastAPI</span>
-                    <span class="bbdo-project__awards-item">tRPC</span>
-                    <span class="bbdo-project__awards-item">PostgreSQL</span>
-                    <span class="bbdo-project__awards-item">Prisma</span>
-                    <span class="bbdo-project__awards-item">Redis</span>
-                    <span class="bbdo-project__awards-item">Tailwind CSS</span>
+                </div>
+                <div class="case-gallery__slide" data-project-gallery-slide>
+                  <div class="case-gallery__media">
+                    <img data-lazy-media data-src="./assets/cases/aiml/reranker.svg"
+                      alt="Hybrid semantic retrieval and caching layer" loading="lazy" decoding="async" />
+                  </div>
+                </div>
+                <div class="case-gallery__slide" data-project-gallery-slide>
+                  <div class="case-gallery__media">
+                    <canvas class="motion-canvas" data-motion-scene="rag-pipeline"
+                      aria-label="Token streaming pipeline"></canvas>
                   </div>
                 </div>
               </div>
-            </section>
+              <div class="case-gallery__controls">
+                <button class="case-gallery__nav" type="button" data-project-gallery-prev
+                  aria-label="Previous slide"></button>
+                <div class="case-gallery__dots" data-project-gallery-dots></div>
+                <button class="case-gallery__nav is-next" type="button" data-project-gallery-next
+                  aria-label="Next slide"></button>
+              </div>
+            </div>
+          </section>
 
-            <section class="personal-project__cards-section" aria-label="Full-Stack case studies">
-              <ol class="personal-project__cards">
-                <li class="personal-project-card personal-project-card--glass personal-project-card--ride">
-                  <article class="personal-project-card__content">
-                    <div class="personal-project-card__copy">
-                      <div class="personal-project-card__meta">
-                        <div class="personal-project-card__badge">Next.js RSC · TypeScript</div>
-                        <div class="personal-project-card__badge">FastAPI + SSE · 99.98% SLA</div>
+          <div class="market-project__footer">
+            <button class="project-screen__back project-screen__back--inline" type="button" data-view-toggle="home"
+              aria-label="Back to home">
+              <svg class="project-screen__back-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20"
+                aria-hidden="true">
+                <path d="M11.875 4.375 6.25 10l5.625 5.625" stroke="currentColor" stroke-linecap="round"
+                  stroke-linejoin="round" stroke-width="1.5" />
+              </svg>
+              <span class="project-screen__back-label">Back</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- OPEN SOURCE CASE STUDY (alrosa-project layout) -->
+        <article class="project-screen__panel alrosa-project" data-project-panel="opensource"
+          aria-label="Open Source &amp; Tooling case study" hidden>
+          <button class="project-screen__back project-screen__back--fixed" type="button" data-view-toggle="home"
+            aria-label="Back to home">
+            <svg class="project-screen__back-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20"
+              aria-hidden="true">
+              <path d="M11.875 4.375 6.25 10l5.625 5.625" stroke="currentColor" stroke-linecap="round"
+                stroke-linejoin="round" stroke-width="1.5" />
+            </svg>
+            <span class="project-screen__back-label">Back</span>
+          </button>
+
+          <header class="alrosa-project__hero">
+            <p class="alrosa-project__intro">
+              I build modular developer tools, agent runtime kits, and open-source SDKs in TypeScript and Python that
+              remove boilerplate from modern AI and web engineering.
+            </p>
+          </header>
+
+          <section class="alrosa-project__media-marquee" aria-label="Core technologies">
+            <div class="alrosa-project__media-marquee-viewport">
+              <div class="alrosa-project__media-marquee-track">
+                <div class="alrosa-project__media-marquee-group">
+                  <span class="alrosa-project__media-item">CLI Scaffolds</span>
+                  <span class="alrosa-project__media-item">Agent SDKs</span>
+                  <span class="alrosa-project__media-item">TypeScript</span>
+                  <span class="alrosa-project__media-item">Python AST</span>
+                  <span class="alrosa-project__media-item">Typed Contracts</span>
+                  <span class="alrosa-project__media-item">MCP Tooling</span>
+                  <span class="alrosa-project__media-item">Eval Benchmarks</span>
+                  <span class="alrosa-project__media-item">npm &amp; PyPI</span>
+                </div>
+                <div class="alrosa-project__media-marquee-group" aria-hidden="true">
+                  <span class="alrosa-project__media-item">CLI Scaffolds</span>
+                  <span class="alrosa-project__media-item">Agent SDKs</span>
+                  <span class="alrosa-project__media-item">TypeScript</span>
+                  <span class="alrosa-project__media-item">Python AST</span>
+                  <span class="alrosa-project__media-item">Typed Contracts</span>
+                  <span class="alrosa-project__media-item">MCP Tooling</span>
+                  <span class="alrosa-project__media-item">Eval Benchmarks</span>
+                  <span class="alrosa-project__media-item">npm &amp; PyPI</span>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <div class="alrosa-project__media">
+            <canvas class="motion-canvas alrosa-project__gif" data-motion-scene="neural-mesh"
+              aria-label="Interactive open source dependency and neural graph"></canvas>
+          </div>
+
+          <section class="alrosa-project__feature" aria-label="Open source tooling highlights">
+            <h2 class="alrosa-project__section-title">CLI Scaffolds &amp; Agent SDKs</h2>
+            <div class="case-gallery" data-project-gallery>
+              <div class="case-gallery__track" data-project-gallery-track>
+                <div class="case-gallery__slide" data-project-gallery-slide>
+                  <div class="case-gallery__media">
+                    <img data-lazy-media data-src="./assets/cases/opensource/cli-toolkit.svg"
+                      alt="Open Source CLI Toolkit" loading="lazy" decoding="async" />
+                  </div>
+                </div>
+                <div class="case-gallery__slide" data-project-gallery-slide>
+                  <div class="case-gallery__media">
+                    <img data-lazy-media data-src="./assets/cases/genai/eval-suite.svg" alt="LLM Evaluation Harness"
+                      loading="lazy" decoding="async" />
+                  </div>
+                </div>
+              </div>
+              <div class="case-gallery__controls">
+                <button class="case-gallery__nav" type="button" data-project-gallery-prev
+                  aria-label="Previous image"></button>
+                <div class="case-gallery__dots" data-project-gallery-dots></div>
+                <button class="case-gallery__nav is-next" type="button" data-project-gallery-next
+                  aria-label="Next image"></button>
+              </div>
+            </div>
+          </section>
+
+          <div class="alrosa-project__footer">
+            <button class="project-screen__back project-screen__back--inline" type="button" data-view-toggle="home"
+              aria-label="Back to home">
+              <svg class="project-screen__back-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20"
+                aria-hidden="true">
+                <path d="M11.875 4.375 6.25 10l5.625 5.625" stroke="currentColor" stroke-linecap="round"
+                  stroke-linejoin="round" stroke-width="1.5" />
+              </svg>
+              <span class="project-screen__back-label">Back</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- SYSTEM DESIGN CASE STUDY (ddb-project layout) -->
+        <article class="project-screen__panel ddb-project" data-project-panel="architecture"
+          aria-label="System Design case study" hidden>
+          <button class="project-screen__back project-screen__back--fixed" type="button" data-view-toggle="home"
+            aria-label="Back to home">
+            <svg class="project-screen__back-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20"
+              aria-hidden="true">
+              <path d="M11.875 4.375 6.25 10l5.625 5.625" stroke="currentColor" stroke-linecap="round"
+                stroke-linejoin="round" stroke-width="1.5" />
+            </svg>
+            <span class="project-screen__back-label">Back</span>
+          </button>
+
+          <header class="ddb-project__hero">
+            <p class="ddb-project__intro">
+              I design resilient event-driven architectures, low-latency retrieval pipelines, and fault-tolerant async
+              task orchestrators—built around idempotent state machines and hybrid vector-relational indexing.
+            </p>
+          </header>
+
+          <section class="bbdo-project__awards-marquee" aria-label="System design technologies">
+            <div class="bbdo-project__awards-marquee-viewport">
+              <div class="bbdo-project__awards-marquee-track">
+                <div class="bbdo-project__awards-marquee-group">
+                  <span class="bbdo-project__awards-item">Event-Driven Bus</span>
+                  <span class="bbdo-project__awards-item">Idempotent State</span>
+                  <span class="bbdo-project__awards-item">HNSW Vector Index</span>
+                  <span class="bbdo-project__awards-item">Read Replicas</span>
+                  <span class="bbdo-project__awards-item">BullMQ Queues</span>
+                  <span class="bbdo-project__awards-item">Rate Limiting</span>
+                  <span class="bbdo-project__awards-item">gRPC Mesh</span>
+                  <span class="bbdo-project__awards-item">Backpressure</span>
+                </div>
+                <div class="bbdo-project__awards-marquee-group" aria-hidden="true">
+                  <span class="bbdo-project__awards-item">Event-Driven Bus</span>
+                  <span class="bbdo-project__awards-item">Idempotent State</span>
+                  <span class="bbdo-project__awards-item">HNSW Vector Index</span>
+                  <span class="bbdo-project__awards-item">Read Replicas</span>
+                  <span class="bbdo-project__awards-item">BullMQ Queues</span>
+                  <span class="bbdo-project__awards-item">Rate Limiting</span>
+                  <span class="bbdo-project__awards-item">gRPC Mesh</span>
+                  <span class="bbdo-project__awards-item">Backpressure</span>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="ddb-project__media">
+            <canvas class="motion-canvas ddb-project__video" data-motion-scene="distributed-bus"
+              aria-label="Distributed event bus and service mesh animation"></canvas>
+          </section>
+
+          <div class="ddb-project__footer">
+            <button class="project-screen__back project-screen__back--inline" type="button" data-view-toggle="home"
+              aria-label="Back to home">
+              <svg class="project-screen__back-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20"
+                aria-hidden="true">
+                <path d="M11.875 4.375 6.25 10l5.625 5.625" stroke="currentColor" stroke-linecap="round"
+                  stroke-linejoin="round" stroke-width="1.5" />
+              </svg>
+              <span class="project-screen__back-label">Back</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- 3D & MOTION PLAYGROUND CASE STUDY (bbdo-project layout) -->
+        <article class="project-screen__panel bbdo-project" data-project-panel="playground"
+          aria-label="3D &amp; Motion Playground" hidden>
+          <button class="project-screen__back project-screen__back--fixed" type="button" data-view-toggle="home"
+            aria-label="Back to home">
+            <svg class="project-screen__back-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20"
+              aria-hidden="true">
+              <path d="M11.875 4.375 6.25 10l5.625 5.625" stroke="currentColor" stroke-linecap="round"
+                stroke-linejoin="round" stroke-width="1.5" />
+            </svg>
+            <span class="project-screen__back-label">Back</span>
+          </button>
+
+          <header class="bbdo-project__hero">
+            <p class="bbdo-project__intro">
+              I craft interactive 3D scenes, physics-driven UI choreography, SVG path morphing, and Web Audio synthesis
+              directly in the browser with GSAP, Three.js, and Canvas.
+            </p>
+          </header>
+
+          <section class="bbdo-project__awards-marquee" aria-label="Motion capabilities">
+            <div class="bbdo-project__awards-marquee-viewport">
+              <div class="bbdo-project__awards-marquee-track">
+                <div class="bbdo-project__awards-marquee-group">
+                  <span class="bbdo-project__awards-item">GSAP 3</span>
+                  <span class="bbdo-project__awards-item">MorphSVG</span>
+                  <span class="bbdo-project__awards-item">Three.js</span>
+                  <span class="bbdo-project__awards-item">GLSL Shaders</span>
+                  <span class="bbdo-project__awards-item">Web Audio API</span>
+                  <span class="bbdo-project__awards-item">Canvas 2D</span>
+                  <span class="bbdo-project__awards-item">Spring Physics</span>
+                  <span class="bbdo-project__awards-item">WebHaptics</span>
+                </div>
+                <div class="bbdo-project__awards-marquee-group" aria-hidden="true">
+                  <span class="bbdo-project__awards-item">GSAP 3</span>
+                  <span class="bbdo-project__awards-item">MorphSVG</span>
+                  <span class="bbdo-project__awards-item">Three.js</span>
+                  <span class="bbdo-project__awards-item">GLSL Shaders</span>
+                  <span class="bbdo-project__awards-item">Web Audio API</span>
+                  <span class="bbdo-project__awards-item">Canvas 2D</span>
+                  <span class="bbdo-project__awards-item">Spring Physics</span>
+                  <span class="bbdo-project__awards-item">WebHaptics</span>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="bbdo-project__selected" aria-label="Interactive experiments">
+            <h2 class="bbdo-project__section-title">Interactive experiments:</h2>
+            <div class="case-gallery" data-project-gallery>
+              <div class="case-gallery__track" data-project-gallery-track>
+                <div class="case-gallery__slide" data-project-gallery-slide>
+                  <div class="case-gallery__media">
+                    <canvas class="motion-canvas" data-motion-scene="cube-shader"
+                      aria-label="3D Wireframe Geometric Field"></canvas>
+                  </div>
+                </div>
+                <div class="case-gallery__slide" data-project-gallery-slide>
+                  <div class="case-gallery__media">
+                    <canvas class="motion-canvas" data-motion-scene="portfolio-morph"
+                      aria-label="Particle Flow Field"></canvas>
+                  </div>
+                </div>
+                <div class="case-gallery__slide" data-project-gallery-slide>
+                  <div class="case-gallery__media">
+                    <canvas class="motion-canvas" data-motion-scene="neural-mesh"
+                      aria-label="Dynamic Graph Topology"></canvas>
+                  </div>
+                </div>
+              </div>
+              <div class="case-gallery__controls">
+                <button class="case-gallery__nav" type="button" data-project-gallery-prev
+                  aria-label="Previous experiment"></button>
+                <div class="case-gallery__dots" data-project-gallery-dots></div>
+                <button class="case-gallery__nav is-next" type="button" data-project-gallery-next
+                  aria-label="Next experiment"></button>
+              </div>
+            </div>
+          </section>
+
+          <div class="bbdo-project__footer">
+            <button class="project-screen__back project-screen__back--inline" type="button" data-view-toggle="home"
+              aria-label="Back to home">
+              <svg class="project-screen__back-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20"
+                aria-hidden="true">
+                <path d="M11.875 4.375 6.25 10l5.625 5.625" stroke="currentColor" stroke-linecap="round"
+                  stroke-linejoin="round" stroke-width="1.5" />
+              </svg>
+              <span class="project-screen__back-label">Back</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- AI & ML SYSTEMS (personal-project card feed layout) -->
+        <article class="project-screen__panel personal-project" data-project-panel="aiml"
+          aria-label="AI and ML Engineering projects" hidden>
+          <button class="project-screen__back project-screen__back--fixed" type="button" data-view-toggle="home"
+            aria-label="Back to home">
+            <svg class="project-screen__back-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20"
+              aria-hidden="true">
+              <path d="M11.875 4.375 6.25 10l5.625 5.625" stroke="currentColor" stroke-linecap="round"
+                stroke-linejoin="round" stroke-width="1.5" />
+            </svg>
+            <span class="project-screen__back-label">Back</span>
+          </button>
+
+          <header class="personal-project__hero">
+            <p class="personal-project__intro">
+              I design machine learning systems, train deep neural architectures, and deploy high-throughput inference
+              pipelines that turn raw data into reliable real-world intelligence.
+            </p>
+          </header>
+
+          <section class="bbdo-project__awards-marquee" aria-label="AI and ML technologies">
+            <div class="bbdo-project__awards-marquee-viewport">
+              <div class="bbdo-project__awards-marquee-track">
+                <div class="bbdo-project__awards-marquee-group">
+                  <span class="bbdo-project__awards-item">PyTorch</span>
+                  <span class="bbdo-project__awards-item">YOLOv8</span>
+                  <span class="bbdo-project__awards-item">ONNX Runtime</span>
+                  <span class="bbdo-project__awards-item">TensorRT FP16</span>
+                  <span class="bbdo-project__awards-item">Temporal Fusion</span>
+                  <span class="bbdo-project__awards-item">BGE Embeddings</span>
+                  <span class="bbdo-project__awards-item">SPLADE</span>
+                  <span class="bbdo-project__awards-item">Cross-Encoder</span>
+                </div>
+                <div class="bbdo-project__awards-marquee-group" aria-hidden="true">
+                  <span class="bbdo-project__awards-item">PyTorch</span>
+                  <span class="bbdo-project__awards-item">YOLOv8</span>
+                  <span class="bbdo-project__awards-item">ONNX Runtime</span>
+                  <span class="bbdo-project__awards-item">TensorRT FP16</span>
+                  <span class="bbdo-project__awards-item">Temporal Fusion</span>
+                  <span class="bbdo-project__awards-item">BGE Embeddings</span>
+                  <span class="bbdo-project__awards-item">SPLADE</span>
+                  <span class="bbdo-project__awards-item">Cross-Encoder</span>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="personal-project__cards-section" aria-label="AI and ML case studies">
+            <ol class="personal-project__cards">
+              <li class="personal-project-card personal-project-card--glass personal-project-card--ride">
+                <article class="personal-project-card__content">
+                  <div class="personal-project-card__copy">
+                    <div class="personal-project-card__meta">
+                      <div class="personal-project-card__badge">Computer Vision · PyTorch</div>
+                      <div class="personal-project-card__badge">TensorRT FP16 · 118 FPS</div>
+                    </div>
+                    <h2 class="personal-project-card__title">Real-Time Vision &amp; Defect Inspection Engine</h2>
+                    <p class="personal-project-card__description">
+                      Built an end-to-end object detection and segmentation pipeline using YOLOv8 and ONNX/TensorRT
+                      optimization, cutting per-frame inference latency to 8.4 ms at 94.7% mAP for live industrial video
+                      streams.
+                    </p>
+                  </div>
+                  <div class="personal-project-card__media personal-project-card__media--image">
+                    <img class="personal-project-card__image" data-lazy-media
+                      data-src="./assets/cases/aiml/cv-defect.svg" alt="Real-time Computer Vision Defect Pipeline"
+                      loading="lazy" decoding="async" />
+                  </div>
+                  <div class="personal-project-card__media">
+                    <canvas class="motion-canvas personal-project-card__video" data-motion-scene="vision-stream"
+                      aria-label="Live object detection bounding box visualizer"></canvas>
+                  </div>
+                </article>
+              </li>
+
+              <li class="personal-project-card personal-project-card--glass personal-project-card--ride">
+                <article class="personal-project-card__content">
+                  <div class="personal-project-card__copy">
+                    <div class="personal-project-card__meta">
+                      <div class="personal-project-card__badge">Time-Series · Transformers</div>
+                      <div class="personal-project-card__badge">PyTorch Lightning</div>
+                    </div>
+                    <h2 class="personal-project-card__title">Multi-Horizon Quantile Demand Forecaster</h2>
+                    <p class="personal-project-card__description">
+                      Trained a Temporal Fusion Transformer producing calibrated P10/P50/P90 uncertainty intervals
+                      across multi-variate telemetry feeds, reducing forecast MAPE by 31% over gradient-boosted
+                      baselines.
+                    </p>
+                  </div>
+                  <div class="personal-project-card__media personal-project-card__media--image">
+                    <img class="personal-project-card__image" data-lazy-media
+                      data-src="./assets/cases/aiml/timeseries.svg" alt="Temporal Fusion Transformer Quantile Forecast"
+                      loading="lazy" decoding="async" />
+                  </div>
+                </article>
+              </li>
+
+              <li class="personal-project-card personal-project-card--glass personal-project-card--ride">
+                <article class="personal-project-card__content">
+                  <div class="personal-project-card__copy">
+                    <div class="personal-project-card__meta">
+                      <div class="personal-project-card__badge">Information Retrieval</div>
+                      <div class="personal-project-card__badge">Dense + Sparse Hybrid</div>
+                    </div>
+                    <h2 class="personal-project-card__title">Hybrid Semantic Search &amp; Reranking Pipeline</h2>
+                    <p class="personal-project-card__description">
+                      Combined dense BGE embeddings with sparse SPLADE lexical vectors, Reciprocal Rank Fusion, and
+                      cross-encoder reranking over HNSW vector indexes—lifting nDCG@10 by +24% at 46 ms p95 latency.
+                    </p>
+                  </div>
+                  <div class="personal-project-card__media personal-project-card__media--image">
+                    <img class="personal-project-card__image" data-lazy-media
+                      data-src="./assets/cases/aiml/reranker.svg" alt="Hybrid Semantic Search Pipeline" loading="lazy"
+                      decoding="async" />
+                  </div>
+                </article>
+              </li>
+            </ol>
+          </section>
+
+          <div class="personal-project__footer">
+            <button class="project-screen__back project-screen__back--inline" type="button" data-view-toggle="home"
+              aria-label="Back to home">
+              <svg class="project-screen__back-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20"
+                aria-hidden="true">
+                <path d="M11.875 4.375 6.25 10l5.625 5.625" stroke="currentColor" stroke-linecap="round"
+                  stroke-linejoin="round" stroke-width="1.5" />
+              </svg>
+              <span class="project-screen__back-label">Back</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- GEN AI & AGENTS (aidev-project card feed layout) -->
+        <article class="project-screen__panel aidev-project" data-project-panel="genai"
+          aria-label="Gen AI and Agentic Systems" hidden>
+          <button class="project-screen__back project-screen__back--fixed" type="button" data-view-toggle="home"
+            aria-label="Back to home">
+            <svg class="project-screen__back-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20"
+              aria-hidden="true">
+              <path d="M11.875 4.375 6.25 10l5.625 5.625" stroke="currentColor" stroke-linecap="round"
+                stroke-linejoin="round" stroke-width="1.5" />
+            </svg>
+            <span class="project-screen__back-label">Back</span>
+          </button>
+
+          <header class="aidev-project__hero">
+            <p class="aidev-project__intro">
+              I build production Gen AI applications and autonomous agent workflows turning frontier LLMs, tool-calling
+              runtimes, and multimodal models into fast, dependable web products .
+            </p>
+          </header>
+
+          <section class="bbdo-project__awards-marquee" aria-label="Gen AI technologies">
+            <div class="bbdo-project__awards-marquee-viewport">
+              <div class="bbdo-project__awards-marquee-track">
+                <div class="bbdo-project__awards-marquee-group">
+                  <span class="bbdo-project__awards-item">LangGraph</span>
+                  <span class="bbdo-project__awards-item">Tool Calling</span>
+                  <span class="bbdo-project__awards-item">Agentic RAG</span>
+                  <span class="bbdo-project__awards-item">pgvector HNSW</span>
+                  <span class="bbdo-project__awards-item">SSE Streaming</span>
+                  <span class="bbdo-project__awards-item">WebRTC Multimodal</span>
+                  <span class="bbdo-project__awards-item">QLoRA / DPO</span>
+                  <span class="bbdo-project__awards-item">Faithfulness Evals</span>
+                </div>
+                <div class="bbdo-project__awards-marquee-group" aria-hidden="true">
+                  <span class="bbdo-project__awards-item">LangGraph</span>
+                  <span class="bbdo-project__awards-item">Tool Calling</span>
+                  <span class="bbdo-project__awards-item">Agentic RAG</span>
+                  <span class="bbdo-project__awards-item">pgvector HNSW</span>
+                  <span class="bbdo-project__awards-item">SSE Streaming</span>
+                  <span class="bbdo-project__awards-item">WebRTC Multimodal</span>
+                  <span class="bbdo-project__awards-item">QLoRA / DPO</span>
+                  <span class="bbdo-project__awards-item">Faithfulness Evals</span>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="aidev-project__cards-section" aria-label="Gen AI case studies">
+            <ol class="aidev-project__cards">
+              <li class="aidev-project-card aidev-project-card--glass">
+                <article class="aidev-project-card__content">
+                  <div class="aidev-project-card__copy">
+                    <h2 class="aidev-project-card__title">Agentic RAG &amp; Codebase Intelligence Copilot</h2>
+                    <p class="aidev-project-card__description">
+                      A multi-step retrieval and synthesis workspace built with LangGraph, FastAPI, pgvector HNSW, and
+                      Next.js. Executes deterministic AST/SQL tool calls, cites grounded context spans inline, streams
+                      responses over SSE, and runs automated faithfulness guardrails.
+                    </p>
+                  </div>
+                  <div class="aidev-project-card__media aidev-project-card__media--image">
+                    <img class="aidev-project-card__image" data-lazy-media
+                      data-src="./assets/cases/genai/rag-copilot.svg" alt="Agentic RAG Workspace UI" loading="lazy"
+                      decoding="async" />
+                  </div>
+                </article>
+              </li>
+
+              <li class="aidev-project-card aidev-project-card--glass">
+                <article class="aidev-project-card__content">
+                  <div class="aidev-project-card__copy">
+                    <h2 class="aidev-project-card__title">Multi-Agent Workflow Orchestrator</h2>
+                    <p class="aidev-project-card__description">
+                      Event-driven planner-executor-verifier graph that delegates specialized sub-tasks, retries failed
+                      tool invocations with backoff, checkpoints state in PostgreSQL, and surfaces real-time execution
+                      traces in a React telemetry UI.
+                    </p>
+                  </div>
+                  <div class="aidev-project-card__media">
+                    <canvas class="motion-canvas aidev-project-card__video" data-motion-scene="multi-agent"
+                      aria-label="Multi-agent DAG execution visualizer"></canvas>
+                  </div>
+                </article>
+              </li>
+
+              <li class="aidev-project-card aidev-project-card--glass">
+                <article class="aidev-project-card__content">
+                  <div class="aidev-project-card__copy">
+                    <h2 class="aidev-project-card__title">Multimodal Voice &amp; Vision Studio</h2>
+                    <p class="aidev-project-card__description">
+                      Low-latency WebRTC + Gemini/OpenAI multimodal assistant capable of inspecting live UI frames,
+                      running structured JSON function calls, and delivering sub-350ms streaming voice and visual
+                      feedback.
+                    </p>
+                  </div>
+                  <div class="aidev-project-card__media aidev-project-card__media--image">
+                    <img class="aidev-project-card__image" data-lazy-media
+                      data-src="./assets/cases/genai/voice-vision.svg" alt="Multimodal Voice and Vision Studio"
+                      loading="lazy" decoding="async" />
+                  </div>
+                </article>
+              </li>
+
+              <li class="aidev-project-card aidev-project-card--glass">
+                <article class="aidev-project-card__content">
+                  <div class="aidev-project-card__copy">
+                    <h2 class="aidev-project-card__title">LLM Fine-Tuning &amp; Evaluation Harness</h2>
+                    <p class="aidev-project-card__description">
+                      Reproducible QLoRA/DPO fine-tuning pipeline paired with an automated LLM-as-a-Judge evaluation
+                      suite—boosting domain accuracy from 64.2% to 95.8% while slashing inference cost by 62%.
+                    </p>
+                  </div>
+                  <div class="aidev-project-card__media aidev-project-card__media--image">
+                    <img class="aidev-project-card__image" data-lazy-media
+                      data-src="./assets/cases/genai/eval-suite.svg" alt="LLM Fine-Tuning and Evaluation Harness"
+                      loading="lazy" decoding="async" />
+                  </div>
+                </article>
+              </li>
+
+              <li class="aidev-project-card aidev-project-card--glass">
+                <article class="aidev-project-card__content">
+                  <div class="aidev-project-card__copy">
+                    <h2 class="aidev-project-card__title">Interactive Motion Portfolio</h2>
+                    <p class="aidev-project-card__description">
+                      This portfolio itself: crafted with HTML5, modern CSS3, vanilla ES6 modules, GSAP MorphSVG
+                      transitions, Web Audio API sound synthesis, WebHaptics, and real-time Canvas 2D
+                      visualizations—delivering 60fps fluidity with zero framework overhead.
+                    </p>
+                  </div>
+                  <div class="aidev-project-card__media">
+                    <canvas class="motion-canvas aidev-project-card__video" data-motion-scene="portfolio-morph"
+                      aria-label="Interactive motion particle canvas"></canvas>
+                  </div>
+                </article>
+              </li>
+            </ol>
+          </section>
+
+          <div class="aidev-project__footer">
+            <button class="project-screen__back project-screen__back--inline" type="button" data-view-toggle="home"
+              aria-label="Back to home">
+              <svg class="project-screen__back-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20"
+                aria-hidden="true">
+                <path d="M11.875 4.375 6.25 10l5.625 5.625" stroke="currentColor" stroke-linecap="round"
+                  stroke-linejoin="round" stroke-width="1.5" />
+              </svg>
+              <span class="project-screen__back-label">Back</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- RESUME VIEW -->
+        <article class="project-screen__panel resume-project" data-project-panel="resume" aria-label="Resume" hidden>
+          <button class="project-screen__back project-screen__back--fixed" type="button" data-view-toggle="home"
+            aria-label="Back to home">
+            <svg class="project-screen__back-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20"
+              aria-hidden="true">
+              <path d="M11.875 4.375 6.25 10l5.625 5.625" stroke="currentColor" stroke-linecap="round"
+                stroke-linejoin="round" stroke-width="1.5" />
+            </svg>
+            <span class="project-screen__back-label">Back</span>
+          </button>
+
+          <header class="resume-project__hero">
+            <p class="resume-project__intro">
+              Resume / CV
+            </p>
+          </header>
+
+          <section class="bbdo-project__awards-marquee" aria-label="Resume technical skills">
+            <div class="bbdo-project__awards-marquee-viewport">
+              <div class="bbdo-project__awards-marquee-track">
+                <div class="bbdo-project__awards-marquee-group">
+                  <span class="bbdo-project__awards-item">Python</span>
+                  <span class="bbdo-project__awards-item">Java</span>
+                  <span class="bbdo-project__awards-item">JavaScript</span>
+                  <span class="bbdo-project__awards-item">SQL</span>
+                  <span class="bbdo-project__awards-item">React.js</span>
+                  <span class="bbdo-project__awards-item">Tailwind CSS</span>
+                  <span class="bbdo-project__awards-item">MongoDB</span>
+                  <span class="bbdo-project__awards-item">Express.js</span>
+                  <span class="bbdo-project__awards-item">Firebase</span>
+                  <span class="bbdo-project__awards-item">Docker</span>
+                  <span class="bbdo-project__awards-item">Linux</span>
+                  <span class="bbdo-project__awards-item">NumPy &amp; Pandas</span>
+                </div>
+                <div class="bbdo-project__awards-marquee-group" aria-hidden="true">
+                  <span class="bbdo-project__awards-item">Python</span>
+                  <span class="bbdo-project__awards-item">Java</span>
+                  <span class="bbdo-project__awards-item">JavaScript</span>
+                  <span class="bbdo-project__awards-item">SQL</span>
+                  <span class="bbdo-project__awards-item">React.js</span>
+                  <span class="bbdo-project__awards-item">Tailwind CSS</span>
+                  <span class="bbdo-project__awards-item">MongoDB</span>
+                  <span class="bbdo-project__awards-item">Express.js</span>
+                  <span class="bbdo-project__awards-item">Firebase</span>
+                  <span class="bbdo-project__awards-item">Docker</span>
+                  <span class="bbdo-project__awards-item">Linux</span>
+                  <span class="bbdo-project__awards-item">NumPy &amp; Pandas</span>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="resume-project__section" aria-label="Resume document">
+            <div class="resume-project__card">
+              <div class="resume-project__toolbar">
+                <span class="resume-project__meta">Ashrit Anshuman Pradhan — Curriculum Vitae</span>
+                <div class="resume-project__actions" data-resume-actions>
+                  <button class="resume-project__btn" type="button" data-resume-print>Save / Print PDF</button>
+                  <button class="resume-project__btn resume-project__btn--ghost" type="button" data-resume-tex-toggle
+                    aria-pressed="false">View LaTeX</button>
+                </div>
+              </div>
+              <div class="resume-project__stage" data-resume-stage>
+                <div class="resume-sheet" data-resume-sheet>
+                  <header class="resume-sheet__header">
+                    <h2 class="resume-sheet__name">Ashrit Anshuman Pradhan</h2>
+                    <p class="resume-sheet__location">Gwalior, Madhya Pradesh, India</p>
+                    <p class="resume-sheet__contacts">
+                      <span>+91 6370205656</span>
+                      <span aria-hidden="true">|</span>
+                      <a href="mailto:ashrit39@gmail.com">ashrit39@gmail.com</a>
+                      <span aria-hidden="true">|</span>
+                      <a href="https://linkedin.com/in/ashritanshuman/" target="_blank"
+                        rel="noreferrer">linkedin.com/in/ashritanshuman</a>
+                      <span aria-hidden="true">|</span>
+                      <a href="https://github.com/ashritanshuman" target="_blank"
+                        rel="noreferrer">github.com/ashritanshuman</a>
+                      <span aria-hidden="true">|</span>
+                      <a href="https://ashritai.vercel.app" target="_blank" rel="noreferrer">Portfolio</a>
+                    </p>
+                  </header>
+
+                  <div class="resume-sheet__block">
+                    <h3 class="resume-sheet__heading">Education</h3>
+                    <div class="resume-sheet__entry">
+                      <div class="resume-sheet__row">
+                        <strong>ITM University Gwalior</strong>
+                        <span>August 2025 – September 2029</span>
                       </div>
-                      <h2 class="personal-project-card__title">Type-Safe Edge &amp; Streaming Web Platform</h2>
-                      <p class="personal-project-card__description">
-                        Architected a full-stack web platform combining React Server Components, Edge Auth middleware, and FastAPI SSE streams backed by PostgreSQL, pgvector, and Redis rate-limiting at 99.98% SLA.
-                      </p>
-                    </div>
-                    <div class="personal-project-card__media">
-                      <canvas class="motion-canvas personal-project-card__video" data-motion-scene="fullstack-deploy" aria-label="Live edge deployment pipeline visualization"></canvas>
-                    </div>
-                    <div class="personal-project-card__media personal-project-card__media--image">
-                      <img class="personal-project-card__image" data-lazy-media data-src="./assets/cases/fullstack/design-system.svg" alt="Type-safe full-stack web architecture diagram" loading="lazy" decoding="async" />
-                    </div>
-                  </article>
-                </li>
-
-                <li class="personal-project-card personal-project-card--glass personal-project-card--ride">
-                  <article class="personal-project-card__content">
-                    <div class="personal-project-card__copy">
-                      <div class="personal-project-card__meta">
-                        <div class="personal-project-card__badge">Core Web Vitals · 100/100</div>
-                        <div class="personal-project-card__badge">GSAP 3 · Zero CLS</div>
-                      </div>
-                      <h2 class="personal-project-card__title">Edge Delivery &amp; Core Web Vitals Optimization</h2>
-                      <p class="personal-project-card__description">
-                        Engineered fluid GSAP/Canvas motion choreography, asset preloading, and streaming SSR payloads across edge regions—hitting 100/100 scores across Lighthouse Performance, Accessibility, Best Practices, and SEO.
-                      </p>
-                    </div>
-                    <div class="personal-project-card__media personal-project-card__media--image">
-                      <img class="personal-project-card__image" data-lazy-media data-src="./assets/cases/fullstack/edge-vitals.svg" alt="Core Web Vitals 100/100 lighthouse metrics" loading="lazy" decoding="async" />
-                    </div>
-                  </article>
-                </li>
-              </ol>
-            </section>
-
-            <div class="personal-project__footer">
-              <button class="project-screen__back project-screen__back--inline" type="button" data-view-toggle="home" aria-label="Back to home">
-                <svg class="project-screen__back-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20" aria-hidden="true">
-                  <path d="M11.875 4.375 6.25 10l5.625 5.625" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" />
-                </svg>
-                <span class="project-screen__back-label">Back</span>
-              </button>
-            </div>
-          </article>
-
-          <!-- CLOUD & SYSTEMS CASE STUDY (market-project layout) -->
-          <article class="project-screen__panel market-project" data-project-panel="cloud" aria-label="Cloud &amp; Realtime Systems case study" hidden>
-            <button class="project-screen__back project-screen__back--fixed" type="button" data-view-toggle="home" aria-label="Back to home">
-              <svg class="project-screen__back-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20" aria-hidden="true">
-                <path d="M11.875 4.375 6.25 10l5.625 5.625" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" />
-              </svg>
-              <span class="project-screen__back-label">Back</span>
-            </button>
-
-            <header class="market-project__hero">
-              <p class="market-project__intro">
-                I engineer high-throughput inference infrastructure and cloud-native microservices—built with Docker, Kubernetes, vLLM, semantic Redis caching, and OpenTelemetry for predictable sub-100ms tail latencies.
-              </p>
-            </header>
-
-            <section class="bbdo-project__awards-marquee" aria-label="Cloud and realtime technologies">
-              <div class="bbdo-project__awards-marquee-viewport">
-                <div class="bbdo-project__awards-marquee-track">
-                  <div class="bbdo-project__awards-marquee-group">
-                    <span class="bbdo-project__awards-item">Docker</span>
-                    <span class="bbdo-project__awards-item">Kubernetes</span>
-                    <span class="bbdo-project__awards-item">vLLM</span>
-                    <span class="bbdo-project__awards-item">Redis Cache</span>
-                    <span class="bbdo-project__awards-item">OpenTelemetry</span>
-                    <span class="bbdo-project__awards-item">GPU Autoscaling</span>
-                    <span class="bbdo-project__awards-item">Edge Routing</span>
-                    <span class="bbdo-project__awards-item">WebSockets</span>
-                  </div>
-                  <div class="bbdo-project__awards-marquee-group" aria-hidden="true">
-                    <span class="bbdo-project__awards-item">Docker</span>
-                    <span class="bbdo-project__awards-item">Kubernetes</span>
-                    <span class="bbdo-project__awards-item">vLLM</span>
-                    <span class="bbdo-project__awards-item">Redis Cache</span>
-                    <span class="bbdo-project__awards-item">OpenTelemetry</span>
-                    <span class="bbdo-project__awards-item">GPU Autoscaling</span>
-                    <span class="bbdo-project__awards-item">Edge Routing</span>
-                    <span class="bbdo-project__awards-item">WebSockets</span>
-                  </div>
-                </div>
-              </div>
-            </section>
-
-            <div class="market-project__media">
-              <canvas class="motion-canvas market-project__gif" data-motion-scene="cloud-telemetry" aria-label="Realtime cloud cluster telemetry stream"></canvas>
-            </div>
-
-            <section aria-label="Cloud architecture gallery">
-              <div class="case-gallery" data-project-gallery>
-                <div class="case-gallery__track" data-project-gallery-track>
-                  <div class="case-gallery__slide" data-project-gallery-slide>
-                    <div class="case-gallery__media">
-                      <img data-lazy-media data-src="./assets/cases/cloud/k8s-mesh.svg" alt="GPU Inference Autoscaler and Edge Mesh" loading="lazy" decoding="async" />
-                    </div>
-                  </div>
-                  <div class="case-gallery__slide" data-project-gallery-slide>
-                    <div class="case-gallery__media">
-                      <img data-lazy-media data-src="./assets/cases/aiml/reranker.svg" alt="Hybrid semantic retrieval and caching layer" loading="lazy" decoding="async" />
-                    </div>
-                  </div>
-                  <div class="case-gallery__slide" data-project-gallery-slide>
-                    <div class="case-gallery__media">
-                      <canvas class="motion-canvas" data-motion-scene="rag-pipeline" aria-label="Token streaming pipeline"></canvas>
-                    </div>
-                  </div>
-                </div>
-                <div class="case-gallery__controls">
-                  <button class="case-gallery__nav" type="button" data-project-gallery-prev aria-label="Previous slide"></button>
-                  <div class="case-gallery__dots" data-project-gallery-dots></div>
-                  <button class="case-gallery__nav is-next" type="button" data-project-gallery-next aria-label="Next slide"></button>
-                </div>
-              </div>
-            </section>
-
-            <div class="market-project__footer">
-              <button class="project-screen__back project-screen__back--inline" type="button" data-view-toggle="home" aria-label="Back to home">
-                <svg class="project-screen__back-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20" aria-hidden="true">
-                  <path d="M11.875 4.375 6.25 10l5.625 5.625" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" />
-                </svg>
-                <span class="project-screen__back-label">Back</span>
-              </button>
-            </div>
-          </article>
-
-          <!-- OPEN SOURCE CASE STUDY (alrosa-project layout) -->
-          <article class="project-screen__panel alrosa-project" data-project-panel="opensource" aria-label="Open Source &amp; Tooling case study" hidden>
-            <button class="project-screen__back project-screen__back--fixed" type="button" data-view-toggle="home" aria-label="Back to home">
-              <svg class="project-screen__back-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20" aria-hidden="true">
-                <path d="M11.875 4.375 6.25 10l5.625 5.625" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" />
-              </svg>
-              <span class="project-screen__back-label">Back</span>
-            </button>
-
-            <header class="alrosa-project__hero">
-              <p class="alrosa-project__intro">
-                I build modular developer tools, agent runtime kits, and open-source SDKs in TypeScript and Python that remove boilerplate from modern AI and web engineering.
-              </p>
-            </header>
-
-            <section class="alrosa-project__media-marquee" aria-label="Core technologies">
-              <div class="alrosa-project__media-marquee-viewport">
-                <div class="alrosa-project__media-marquee-track">
-                  <div class="alrosa-project__media-marquee-group">
-                    <span class="alrosa-project__media-item">CLI Scaffolds</span>
-                    <span class="alrosa-project__media-item">Agent SDKs</span>
-                    <span class="alrosa-project__media-item">TypeScript</span>
-                    <span class="alrosa-project__media-item">Python AST</span>
-                    <span class="alrosa-project__media-item">Typed Contracts</span>
-                    <span class="alrosa-project__media-item">MCP Tooling</span>
-                    <span class="alrosa-project__media-item">Eval Benchmarks</span>
-                    <span class="alrosa-project__media-item">npm &amp; PyPI</span>
-                  </div>
-                  <div class="alrosa-project__media-marquee-group" aria-hidden="true">
-                    <span class="alrosa-project__media-item">CLI Scaffolds</span>
-                    <span class="alrosa-project__media-item">Agent SDKs</span>
-                    <span class="alrosa-project__media-item">TypeScript</span>
-                    <span class="alrosa-project__media-item">Python AST</span>
-                    <span class="alrosa-project__media-item">Typed Contracts</span>
-                    <span class="alrosa-project__media-item">MCP Tooling</span>
-                    <span class="alrosa-project__media-item">Eval Benchmarks</span>
-                    <span class="alrosa-project__media-item">npm &amp; PyPI</span>
-                  </div>
-                </div>
-              </div>
-            </section>
-
-            <div class="alrosa-project__media">
-              <canvas class="motion-canvas alrosa-project__gif" data-motion-scene="neural-mesh" aria-label="Interactive open source dependency and neural graph"></canvas>
-            </div>
-
-            <section class="alrosa-project__feature" aria-label="Open source tooling highlights">
-              <h2 class="alrosa-project__section-title">CLI Scaffolds &amp; Agent SDKs</h2>
-              <div class="case-gallery" data-project-gallery>
-                <div class="case-gallery__track" data-project-gallery-track>
-                  <div class="case-gallery__slide" data-project-gallery-slide>
-                    <div class="case-gallery__media">
-                      <img data-lazy-media data-src="./assets/cases/opensource/cli-toolkit.svg" alt="Open Source CLI Toolkit" loading="lazy" decoding="async" />
-                    </div>
-                  </div>
-                  <div class="case-gallery__slide" data-project-gallery-slide>
-                    <div class="case-gallery__media">
-                      <img data-lazy-media data-src="./assets/cases/genai/eval-suite.svg" alt="LLM Evaluation Harness" loading="lazy" decoding="async" />
-                    </div>
-                  </div>
-                </div>
-                <div class="case-gallery__controls">
-                  <button class="case-gallery__nav" type="button" data-project-gallery-prev aria-label="Previous image"></button>
-                  <div class="case-gallery__dots" data-project-gallery-dots></div>
-                  <button class="case-gallery__nav is-next" type="button" data-project-gallery-next aria-label="Next image"></button>
-                </div>
-              </div>
-            </section>
-
-            <div class="alrosa-project__footer">
-              <button class="project-screen__back project-screen__back--inline" type="button" data-view-toggle="home" aria-label="Back to home">
-                <svg class="project-screen__back-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20" aria-hidden="true">
-                  <path d="M11.875 4.375 6.25 10l5.625 5.625" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" />
-                </svg>
-                <span class="project-screen__back-label">Back</span>
-              </button>
-            </div>
-          </article>
-
-          <!-- SYSTEM DESIGN CASE STUDY (ddb-project layout) -->
-          <article class="project-screen__panel ddb-project" data-project-panel="architecture" aria-label="System Design case study" hidden>
-            <button class="project-screen__back project-screen__back--fixed" type="button" data-view-toggle="home" aria-label="Back to home">
-              <svg class="project-screen__back-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20" aria-hidden="true">
-                <path d="M11.875 4.375 6.25 10l5.625 5.625" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" />
-              </svg>
-              <span class="project-screen__back-label">Back</span>
-            </button>
-
-            <header class="ddb-project__hero">
-              <p class="ddb-project__intro">
-                I design resilient event-driven architectures, low-latency retrieval pipelines, and fault-tolerant async task orchestrators—built around idempotent state machines and hybrid vector-relational indexing.
-              </p>
-            </header>
-
-            <section class="bbdo-project__awards-marquee" aria-label="System design technologies">
-              <div class="bbdo-project__awards-marquee-viewport">
-                <div class="bbdo-project__awards-marquee-track">
-                  <div class="bbdo-project__awards-marquee-group">
-                    <span class="bbdo-project__awards-item">Event-Driven Bus</span>
-                    <span class="bbdo-project__awards-item">Idempotent State</span>
-                    <span class="bbdo-project__awards-item">HNSW Vector Index</span>
-                    <span class="bbdo-project__awards-item">Read Replicas</span>
-                    <span class="bbdo-project__awards-item">BullMQ Queues</span>
-                    <span class="bbdo-project__awards-item">Rate Limiting</span>
-                    <span class="bbdo-project__awards-item">gRPC Mesh</span>
-                    <span class="bbdo-project__awards-item">Backpressure</span>
-                  </div>
-                  <div class="bbdo-project__awards-marquee-group" aria-hidden="true">
-                    <span class="bbdo-project__awards-item">Event-Driven Bus</span>
-                    <span class="bbdo-project__awards-item">Idempotent State</span>
-                    <span class="bbdo-project__awards-item">HNSW Vector Index</span>
-                    <span class="bbdo-project__awards-item">Read Replicas</span>
-                    <span class="bbdo-project__awards-item">BullMQ Queues</span>
-                    <span class="bbdo-project__awards-item">Rate Limiting</span>
-                    <span class="bbdo-project__awards-item">gRPC Mesh</span>
-                    <span class="bbdo-project__awards-item">Backpressure</span>
-                  </div>
-                </div>
-              </div>
-            </section>
-
-            <section class="ddb-project__media">
-              <canvas class="motion-canvas ddb-project__video" data-motion-scene="distributed-bus" aria-label="Distributed event bus and service mesh animation"></canvas>
-            </section>
-
-            <div class="ddb-project__footer">
-              <button class="project-screen__back project-screen__back--inline" type="button" data-view-toggle="home" aria-label="Back to home">
-                <svg class="project-screen__back-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20" aria-hidden="true">
-                  <path d="M11.875 4.375 6.25 10l5.625 5.625" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" />
-                </svg>
-                <span class="project-screen__back-label">Back</span>
-              </button>
-            </div>
-          </article>
-
-          <!-- 3D & MOTION PLAYGROUND CASE STUDY (bbdo-project layout) -->
-          <article class="project-screen__panel bbdo-project" data-project-panel="playground" aria-label="3D &amp; Motion Playground" hidden>
-            <button class="project-screen__back project-screen__back--fixed" type="button" data-view-toggle="home" aria-label="Back to home">
-              <svg class="project-screen__back-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20" aria-hidden="true">
-                <path d="M11.875 4.375 6.25 10l5.625 5.625" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" />
-              </svg>
-              <span class="project-screen__back-label">Back</span>
-            </button>
-
-            <header class="bbdo-project__hero">
-              <p class="bbdo-project__intro">
-                I craft interactive 3D scenes, physics-driven UI choreography, SVG path morphing, and Web Audio synthesis directly in the browser with GSAP, Three.js, and Canvas.
-              </p>
-            </header>
-
-            <section class="bbdo-project__awards-marquee" aria-label="Motion capabilities">
-              <div class="bbdo-project__awards-marquee-viewport">
-                <div class="bbdo-project__awards-marquee-track">
-                  <div class="bbdo-project__awards-marquee-group">
-                    <span class="bbdo-project__awards-item">GSAP 3</span>
-                    <span class="bbdo-project__awards-item">MorphSVG</span>
-                    <span class="bbdo-project__awards-item">Three.js</span>
-                    <span class="bbdo-project__awards-item">GLSL Shaders</span>
-                    <span class="bbdo-project__awards-item">Web Audio API</span>
-                    <span class="bbdo-project__awards-item">Canvas 2D</span>
-                    <span class="bbdo-project__awards-item">Spring Physics</span>
-                    <span class="bbdo-project__awards-item">WebHaptics</span>
-                  </div>
-                  <div class="bbdo-project__awards-marquee-group" aria-hidden="true">
-                    <span class="bbdo-project__awards-item">GSAP 3</span>
-                    <span class="bbdo-project__awards-item">MorphSVG</span>
-                    <span class="bbdo-project__awards-item">Three.js</span>
-                    <span class="bbdo-project__awards-item">GLSL Shaders</span>
-                    <span class="bbdo-project__awards-item">Web Audio API</span>
-                    <span class="bbdo-project__awards-item">Canvas 2D</span>
-                    <span class="bbdo-project__awards-item">Spring Physics</span>
-                    <span class="bbdo-project__awards-item">WebHaptics</span>
-                  </div>
-                </div>
-              </div>
-            </section>
-
-            <section class="bbdo-project__selected" aria-label="Interactive experiments">
-              <h2 class="bbdo-project__section-title">Interactive experiments:</h2>
-              <div class="case-gallery" data-project-gallery>
-                <div class="case-gallery__track" data-project-gallery-track>
-                  <div class="case-gallery__slide" data-project-gallery-slide>
-                    <div class="case-gallery__media">
-                      <canvas class="motion-canvas" data-motion-scene="cube-shader" aria-label="3D Wireframe Geometric Field"></canvas>
-                    </div>
-                  </div>
-                  <div class="case-gallery__slide" data-project-gallery-slide>
-                    <div class="case-gallery__media">
-                      <canvas class="motion-canvas" data-motion-scene="portfolio-morph" aria-label="Particle Flow Field"></canvas>
-                    </div>
-                  </div>
-                  <div class="case-gallery__slide" data-project-gallery-slide>
-                    <div class="case-gallery__media">
-                      <canvas class="motion-canvas" data-motion-scene="neural-mesh" aria-label="Dynamic Graph Topology"></canvas>
-                    </div>
-                  </div>
-                </div>
-                <div class="case-gallery__controls">
-                  <button class="case-gallery__nav" type="button" data-project-gallery-prev aria-label="Previous experiment"></button>
-                  <div class="case-gallery__dots" data-project-gallery-dots></div>
-                  <button class="case-gallery__nav is-next" type="button" data-project-gallery-next aria-label="Next experiment"></button>
-                </div>
-              </div>
-            </section>
-
-            <div class="bbdo-project__footer">
-              <button class="project-screen__back project-screen__back--inline" type="button" data-view-toggle="home" aria-label="Back to home">
-                <svg class="project-screen__back-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20" aria-hidden="true">
-                  <path d="M11.875 4.375 6.25 10l5.625 5.625" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" />
-                </svg>
-                <span class="project-screen__back-label">Back</span>
-              </button>
-            </div>
-          </article>
-
-          <!-- AI & ML SYSTEMS (personal-project card feed layout) -->
-          <article class="project-screen__panel personal-project" data-project-panel="aiml" aria-label="AI and ML Engineering projects" hidden>
-            <button class="project-screen__back project-screen__back--fixed" type="button" data-view-toggle="home" aria-label="Back to home">
-              <svg class="project-screen__back-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20" aria-hidden="true">
-                <path d="M11.875 4.375 6.25 10l5.625 5.625" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" />
-              </svg>
-              <span class="project-screen__back-label">Back</span>
-            </button>
-
-            <header class="personal-project__hero">
-              <p class="personal-project__intro">
-                I design machine learning systems, train deep neural architectures, and deploy high-throughput inference pipelines that turn raw data into reliable real-world intelligence.
-              </p>
-            </header>
-
-            <section class="bbdo-project__awards-marquee" aria-label="AI and ML technologies">
-              <div class="bbdo-project__awards-marquee-viewport">
-                <div class="bbdo-project__awards-marquee-track">
-                  <div class="bbdo-project__awards-marquee-group">
-                    <span class="bbdo-project__awards-item">PyTorch</span>
-                    <span class="bbdo-project__awards-item">YOLOv8</span>
-                    <span class="bbdo-project__awards-item">ONNX Runtime</span>
-                    <span class="bbdo-project__awards-item">TensorRT FP16</span>
-                    <span class="bbdo-project__awards-item">Temporal Fusion</span>
-                    <span class="bbdo-project__awards-item">BGE Embeddings</span>
-                    <span class="bbdo-project__awards-item">SPLADE</span>
-                    <span class="bbdo-project__awards-item">Cross-Encoder</span>
-                  </div>
-                  <div class="bbdo-project__awards-marquee-group" aria-hidden="true">
-                    <span class="bbdo-project__awards-item">PyTorch</span>
-                    <span class="bbdo-project__awards-item">YOLOv8</span>
-                    <span class="bbdo-project__awards-item">ONNX Runtime</span>
-                    <span class="bbdo-project__awards-item">TensorRT FP16</span>
-                    <span class="bbdo-project__awards-item">Temporal Fusion</span>
-                    <span class="bbdo-project__awards-item">BGE Embeddings</span>
-                    <span class="bbdo-project__awards-item">SPLADE</span>
-                    <span class="bbdo-project__awards-item">Cross-Encoder</span>
-                  </div>
-                </div>
-              </div>
-            </section>
-
-            <section class="personal-project__cards-section" aria-label="AI and ML case studies">
-              <ol class="personal-project__cards">
-                <li class="personal-project-card personal-project-card--glass personal-project-card--ride">
-                  <article class="personal-project-card__content">
-                    <div class="personal-project-card__copy">
-                      <div class="personal-project-card__meta">
-                        <div class="personal-project-card__badge">Computer Vision · PyTorch</div>
-                        <div class="personal-project-card__badge">TensorRT FP16 · 118 FPS</div>
-                      </div>
-                      <h2 class="personal-project-card__title">Real-Time Vision &amp; Defect Inspection Engine</h2>
-                      <p class="personal-project-card__description">
-                        Built an end-to-end object detection and segmentation pipeline using YOLOv8 and ONNX/TensorRT optimization, cutting per-frame inference latency to 8.4 ms at 94.7% mAP for live industrial video streams.
-                      </p>
-                    </div>
-                    <div class="personal-project-card__media personal-project-card__media--image">
-                      <img class="personal-project-card__image" data-lazy-media data-src="./assets/cases/aiml/cv-defect.svg" alt="Real-time Computer Vision Defect Pipeline" loading="lazy" decoding="async" />
-                    </div>
-                    <div class="personal-project-card__media">
-                      <canvas class="motion-canvas personal-project-card__video" data-motion-scene="vision-stream" aria-label="Live object detection bounding box visualizer"></canvas>
-                    </div>
-                  </article>
-                </li>
-
-                <li class="personal-project-card personal-project-card--glass personal-project-card--ride">
-                  <article class="personal-project-card__content">
-                    <div class="personal-project-card__copy">
-                      <div class="personal-project-card__meta">
-                        <div class="personal-project-card__badge">Time-Series · Transformers</div>
-                        <div class="personal-project-card__badge">PyTorch Lightning</div>
-                      </div>
-                      <h2 class="personal-project-card__title">Multi-Horizon Quantile Demand Forecaster</h2>
-                      <p class="personal-project-card__description">
-                        Trained a Temporal Fusion Transformer producing calibrated P10/P50/P90 uncertainty intervals across multi-variate telemetry feeds, reducing forecast MAPE by 31% over gradient-boosted baselines.
-                      </p>
-                    </div>
-                    <div class="personal-project-card__media personal-project-card__media--image">
-                      <img class="personal-project-card__image" data-lazy-media data-src="./assets/cases/aiml/timeseries.svg" alt="Temporal Fusion Transformer Quantile Forecast" loading="lazy" decoding="async" />
-                    </div>
-                  </article>
-                </li>
-
-                <li class="personal-project-card personal-project-card--glass personal-project-card--ride">
-                  <article class="personal-project-card__content">
-                    <div class="personal-project-card__copy">
-                      <div class="personal-project-card__meta">
-                        <div class="personal-project-card__badge">Information Retrieval</div>
-                        <div class="personal-project-card__badge">Dense + Sparse Hybrid</div>
-                      </div>
-                      <h2 class="personal-project-card__title">Hybrid Semantic Search &amp; Reranking Pipeline</h2>
-                      <p class="personal-project-card__description">
-                        Combined dense BGE embeddings with sparse SPLADE lexical vectors, Reciprocal Rank Fusion, and cross-encoder reranking over HNSW vector indexes—lifting nDCG@10 by +24% at 46 ms p95 latency.
-                      </p>
-                    </div>
-                    <div class="personal-project-card__media personal-project-card__media--image">
-                      <img class="personal-project-card__image" data-lazy-media data-src="./assets/cases/aiml/reranker.svg" alt="Hybrid Semantic Search Pipeline" loading="lazy" decoding="async" />
-                    </div>
-                  </article>
-                </li>
-              </ol>
-            </section>
-
-            <div class="personal-project__footer">
-              <button class="project-screen__back project-screen__back--inline" type="button" data-view-toggle="home" aria-label="Back to home">
-                <svg class="project-screen__back-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20" aria-hidden="true">
-                  <path d="M11.875 4.375 6.25 10l5.625 5.625" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" />
-                </svg>
-                <span class="project-screen__back-label">Back</span>
-              </button>
-            </div>
-          </article>
-
-          <!-- GEN AI & AGENTS (aidev-project card feed layout) -->
-          <article class="project-screen__panel aidev-project" data-project-panel="genai" aria-label="Gen AI and Agentic Systems" hidden>
-            <button class="project-screen__back project-screen__back--fixed" type="button" data-view-toggle="home" aria-label="Back to home">
-              <svg class="project-screen__back-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20" aria-hidden="true">
-                <path d="M11.875 4.375 6.25 10l5.625 5.625" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" />
-              </svg>
-              <span class="project-screen__back-label">Back</span>
-            </button>
-
-            <header class="aidev-project__hero">
-              <p class="aidev-project__intro">
-                I build production Gen AI applications and autonomous agent workflows turning frontier LLMs, tool-calling runtimes, and multimodal models into fast, dependable web products .
-              </p>
-            </header>
-
-            <section class="bbdo-project__awards-marquee" aria-label="Gen AI technologies">
-              <div class="bbdo-project__awards-marquee-viewport">
-                <div class="bbdo-project__awards-marquee-track">
-                  <div class="bbdo-project__awards-marquee-group">
-                    <span class="bbdo-project__awards-item">LangGraph</span>
-                    <span class="bbdo-project__awards-item">Tool Calling</span>
-                    <span class="bbdo-project__awards-item">Agentic RAG</span>
-                    <span class="bbdo-project__awards-item">pgvector HNSW</span>
-                    <span class="bbdo-project__awards-item">SSE Streaming</span>
-                    <span class="bbdo-project__awards-item">WebRTC Multimodal</span>
-                    <span class="bbdo-project__awards-item">QLoRA / DPO</span>
-                    <span class="bbdo-project__awards-item">Faithfulness Evals</span>
-                  </div>
-                  <div class="bbdo-project__awards-marquee-group" aria-hidden="true">
-                    <span class="bbdo-project__awards-item">LangGraph</span>
-                    <span class="bbdo-project__awards-item">Tool Calling</span>
-                    <span class="bbdo-project__awards-item">Agentic RAG</span>
-                    <span class="bbdo-project__awards-item">pgvector HNSW</span>
-                    <span class="bbdo-project__awards-item">SSE Streaming</span>
-                    <span class="bbdo-project__awards-item">WebRTC Multimodal</span>
-                    <span class="bbdo-project__awards-item">QLoRA / DPO</span>
-                    <span class="bbdo-project__awards-item">Faithfulness Evals</span>
-                  </div>
-                </div>
-              </div>
-            </section>
-
-            <section class="aidev-project__cards-section" aria-label="Gen AI case studies">
-              <ol class="aidev-project__cards">
-                <li class="aidev-project-card aidev-project-card--glass">
-                  <article class="aidev-project-card__content">
-                    <div class="aidev-project-card__copy">
-                      <h2 class="aidev-project-card__title">Agentic RAG &amp; Codebase Intelligence Copilot</h2>
-                      <p class="aidev-project-card__description">
-                        A multi-step retrieval and synthesis workspace built with LangGraph, FastAPI, pgvector HNSW, and Next.js. Executes deterministic AST/SQL tool calls, cites grounded context spans inline, streams responses over SSE, and runs automated faithfulness guardrails.
-                      </p>
-                    </div>
-                    <div class="aidev-project-card__media aidev-project-card__media--image">
-                      <img class="aidev-project-card__image" data-lazy-media data-src="./assets/cases/genai/rag-copilot.svg" alt="Agentic RAG Workspace UI" loading="lazy" decoding="async" />
-                    </div>
-                  </article>
-                </li>
-
-                <li class="aidev-project-card aidev-project-card--glass">
-                  <article class="aidev-project-card__content">
-                    <div class="aidev-project-card__copy">
-                      <h2 class="aidev-project-card__title">Multi-Agent Workflow Orchestrator</h2>
-                      <p class="aidev-project-card__description">
-                        Event-driven planner-executor-verifier graph that delegates specialized sub-tasks, retries failed tool invocations with backoff, checkpoints state in PostgreSQL, and surfaces real-time execution traces in a React telemetry UI.
-                      </p>
-                    </div>
-                    <div class="aidev-project-card__media">
-                      <canvas class="motion-canvas aidev-project-card__video" data-motion-scene="multi-agent" aria-label="Multi-agent DAG execution visualizer"></canvas>
-                    </div>
-                  </article>
-                </li>
-
-                <li class="aidev-project-card aidev-project-card--glass">
-                  <article class="aidev-project-card__content">
-                    <div class="aidev-project-card__copy">
-                      <h2 class="aidev-project-card__title">Multimodal Voice &amp; Vision Studio</h2>
-                      <p class="aidev-project-card__description">
-                        Low-latency WebRTC + Gemini/OpenAI multimodal assistant capable of inspecting live UI frames, running structured JSON function calls, and delivering sub-350ms streaming voice and visual feedback.
-                      </p>
-                    </div>
-                    <div class="aidev-project-card__media aidev-project-card__media--image">
-                      <img class="aidev-project-card__image" data-lazy-media data-src="./assets/cases/genai/voice-vision.svg" alt="Multimodal Voice and Vision Studio" loading="lazy" decoding="async" />
-                    </div>
-                  </article>
-                </li>
-
-                <li class="aidev-project-card aidev-project-card--glass">
-                  <article class="aidev-project-card__content">
-                    <div class="aidev-project-card__copy">
-                      <h2 class="aidev-project-card__title">LLM Fine-Tuning &amp; Evaluation Harness</h2>
-                      <p class="aidev-project-card__description">
-                        Reproducible QLoRA/DPO fine-tuning pipeline paired with an automated LLM-as-a-Judge evaluation suite—boosting domain accuracy from 64.2% to 95.8% while slashing inference cost by 62%.
-                      </p>
-                    </div>
-                    <div class="aidev-project-card__media aidev-project-card__media--image">
-                      <img class="aidev-project-card__image" data-lazy-media data-src="./assets/cases/genai/eval-suite.svg" alt="LLM Fine-Tuning and Evaluation Harness" loading="lazy" decoding="async" />
-                    </div>
-                  </article>
-                </li>
-
-                <li class="aidev-project-card aidev-project-card--glass">
-                  <article class="aidev-project-card__content">
-                    <div class="aidev-project-card__copy">
-                      <h2 class="aidev-project-card__title">Interactive Motion Portfolio</h2>
-                      <p class="aidev-project-card__description">
-                        This portfolio itself: crafted with HTML5, modern CSS3, vanilla ES6 modules, GSAP MorphSVG transitions, Web Audio API sound synthesis, WebHaptics, and real-time Canvas 2D visualizations—delivering 60fps fluidity with zero framework overhead.
-                      </p>
-                    </div>
-                    <div class="aidev-project-card__media">
-                      <canvas class="motion-canvas aidev-project-card__video" data-motion-scene="portfolio-morph" aria-label="Interactive motion particle canvas"></canvas>
-                    </div>
-                  </article>
-                </li>
-              </ol>
-            </section>
-
-            <div class="aidev-project__footer">
-              <button class="project-screen__back project-screen__back--inline" type="button" data-view-toggle="home" aria-label="Back to home">
-                <svg class="project-screen__back-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20" aria-hidden="true">
-                  <path d="M11.875 4.375 6.25 10l5.625 5.625" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" />
-                </svg>
-                <span class="project-screen__back-label">Back</span>
-              </button>
-            </div>
-          </article>
-
-          <!-- RESUME VIEW -->
-          <article class="project-screen__panel resume-project" data-project-panel="resume" aria-label="Resume" hidden>
-            <button class="project-screen__back project-screen__back--fixed" type="button" data-view-toggle="home" aria-label="Back to home">
-              <svg class="project-screen__back-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20" aria-hidden="true">
-                <path d="M11.875 4.375 6.25 10l5.625 5.625" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" />
-              </svg>
-              <span class="project-screen__back-label">Back</span>
-            </button>
-
-            <header class="resume-project__hero">
-              <p class="resume-project__intro">
-                Curriculum vitae — software engineering, full-stack web architecture, and applied AI, machine learning, and generative AI experience.
-              </p>
-            </header>
-
-            <section class="bbdo-project__awards-marquee" aria-label="Resume technical skills">
-              <div class="bbdo-project__awards-marquee-viewport">
-                <div class="bbdo-project__awards-marquee-track">
-                  <div class="bbdo-project__awards-marquee-group">
-                    <span class="bbdo-project__awards-item">Python</span>
-                    <span class="bbdo-project__awards-item">Java</span>
-                    <span class="bbdo-project__awards-item">JavaScript</span>
-                    <span class="bbdo-project__awards-item">SQL</span>
-                    <span class="bbdo-project__awards-item">React.js</span>
-                    <span class="bbdo-project__awards-item">Tailwind CSS</span>
-                    <span class="bbdo-project__awards-item">MongoDB</span>
-                    <span class="bbdo-project__awards-item">Express.js</span>
-                    <span class="bbdo-project__awards-item">Firebase</span>
-                    <span class="bbdo-project__awards-item">Docker</span>
-                    <span class="bbdo-project__awards-item">Linux</span>
-                    <span class="bbdo-project__awards-item">NumPy &amp; Pandas</span>
-                  </div>
-                  <div class="bbdo-project__awards-marquee-group" aria-hidden="true">
-                    <span class="bbdo-project__awards-item">Python</span>
-                    <span class="bbdo-project__awards-item">Java</span>
-                    <span class="bbdo-project__awards-item">JavaScript</span>
-                    <span class="bbdo-project__awards-item">SQL</span>
-                    <span class="bbdo-project__awards-item">React.js</span>
-                    <span class="bbdo-project__awards-item">Tailwind CSS</span>
-                    <span class="bbdo-project__awards-item">MongoDB</span>
-                    <span class="bbdo-project__awards-item">Express.js</span>
-                    <span class="bbdo-project__awards-item">Firebase</span>
-                    <span class="bbdo-project__awards-item">Docker</span>
-                    <span class="bbdo-project__awards-item">Linux</span>
-                    <span class="bbdo-project__awards-item">NumPy &amp; Pandas</span>
-                  </div>
-                </div>
-              </div>
-            </section>
-
-            <section class="resume-project__section" aria-label="Resume document">
-              <div class="resume-project__card">
-                <div class="resume-project__toolbar">
-                  <span class="resume-project__meta">Ashrit Anshuman Pradhan — Curriculum Vitae</span>
-                  <div class="resume-project__actions" data-resume-actions>
-                    <button class="resume-project__btn" type="button" data-resume-print>Save / Print PDF</button>
-                    <button class="resume-project__btn resume-project__btn--ghost" type="button" data-resume-tex-toggle aria-pressed="false">View LaTeX</button>
-                  </div>
-                </div>
-                <div class="resume-project__stage" data-resume-stage>
-                  <div class="resume-sheet" data-resume-sheet>
-                    <header class="resume-sheet__header">
-                      <h2 class="resume-sheet__name">Ashrit Anshuman Pradhan</h2>
-                      <p class="resume-sheet__location">Gwalior, Madhya Pradesh, India</p>
-                      <p class="resume-sheet__contacts">
-                        <span>+91 6370205656</span>
-                        <span aria-hidden="true">|</span>
-                        <a href="mailto:ashrit39@gmail.com">ashrit39@gmail.com</a>
-                        <span aria-hidden="true">|</span>
-                        <a href="https://linkedin.com/in/ashritanshuman/" target="_blank" rel="noreferrer">linkedin.com/in/ashritanshuman</a>
-                        <span aria-hidden="true">|</span>
-                        <a href="https://github.com/ashritanshuman" target="_blank" rel="noreferrer">github.com/ashritanshuman</a>
-                        <span aria-hidden="true">|</span>
-                        <a href="https://ashritai.vercel.app" target="_blank" rel="noreferrer">Portfolio</a>
-                      </p>
-                    </header>
-
-                    <div class="resume-sheet__block">
-                      <h3 class="resume-sheet__heading">Education</h3>
-                      <div class="resume-sheet__entry">
-                        <div class="resume-sheet__row">
-                          <strong>ITM University Gwalior</strong>
-                          <span>August 2025 – September 2029</span>
-                        </div>
-                        <div class="resume-sheet__subrow">
-                          <em>Bachelor of Technology in Computer Science</em>
-                          <span>Gwalior, MP</span>
-                        </div>
+                      <div class="resume-sheet__subrow">
+                        <em>Bachelor of Technology in Computer Science</em>
+                        <span>Gwalior, MP</span>
                       </div>
                     </div>
+                  </div>
 
-                    <div class="resume-sheet__block">
-                      <h3 class="resume-sheet__heading">Technical Skills</h3>
-                      <ul class="resume-sheet__skills">
-                        <li><strong>Languages:</strong> Python, Java, JavaScript, SQL</li>
-                        <li><strong>Developer Tools:</strong> Git, GitHub, VS Code, Docker, Linux</li>
-                        <li><strong>Technologies / Frameworks:</strong> React.js, Tailwind CSS, MongoDB, Express.js, Firebase, NumPy, Pandas, Matplotlib</li>
+                  <div class="resume-sheet__block">
+                    <h3 class="resume-sheet__heading">Technical Skills</h3>
+                    <ul class="resume-sheet__skills">
+                      <li><strong>Languages:</strong> Python, Java, JavaScript, SQL</li>
+                      <li><strong>Developer Tools:</strong> Git, GitHub, VS Code, Docker, Linux</li>
+                      <li><strong>Technologies / Frameworks:</strong> React.js, Tailwind CSS, MongoDB, Express.js,
+                        Firebase, NumPy, Pandas, Matplotlib</li>
+                    </ul>
+                  </div>
+
+                  <div class="resume-sheet__block">
+                    <h3 class="resume-sheet__heading">Experience</h3>
+                    <div class="resume-sheet__entry">
+                      <div class="resume-sheet__row">
+                        <strong>Freelancer</strong>
+                        <span>May 2025 – Present</span>
+                      </div>
+                      <div class="resume-sheet__subrow">
+                        <em>Web Developer and Graphic Designer</em>
+                        <span>Gwalior, Madhya Pradesh</span>
+                      </div>
+                      <ul class="resume-sheet__bullets">
+                        <li>Delivered responsive and customized websites for 10+ local business clients, translating
+                          business requirements into functional and user-friendly digital experiences.</li>
+                        <li>Partnered with 3 schools to design promotional campaigns and event creatives, supporting
+                          institutional events, student engagement, and outreach initiatives.</li>
+                      </ul>
+                    </div>
+                  </div>
+
+                  <div class="resume-sheet__block">
+                    <h3 class="resume-sheet__heading">Projects</h3>
+
+                    <div class="resume-sheet__entry">
+                      <div class="resume-sheet__row">
+                        <span><strong><a href="https://sgfphoneix.vercel.app/" target="_blank" rel="noreferrer">Study
+                              Group Finder</a></strong> <span class="resume-sheet__sep">|</span> <em>React.js, Tailwind
+                            CSS, Firebase</em></span>
+                        <span>September 2025</span>
+                      </div>
+                      <ul class="resume-sheet__bullets">
+                        <li>Developed a full-stack student collaboration platform that enables users to discover and
+                          connect with study groups based on shared academic interests and learning goals.</li>
+                        <li>Implemented secure user authentication, profile management, group discovery, and group
+                          creation workflows to streamline peer-to-peer academic collaboration.</li>
+                        <li>Designed a responsive and intuitive user interface with reusable components, ensuring a
+                          consistent experience across desktop and mobile devices.</li>
+                        <li>Integrated real-time cloud data management and authentication to support dynamic user
+                          profiles, group information, and scalable application workflows.</li>
                       </ul>
                     </div>
 
-                    <div class="resume-sheet__block">
-                      <h3 class="resume-sheet__heading">Experience</h3>
-                      <div class="resume-sheet__entry">
-                        <div class="resume-sheet__row">
-                          <strong>Freelancer</strong>
-                          <span>May 2025 – Present</span>
-                        </div>
-                        <div class="resume-sheet__subrow">
-                          <em>Web Developer and Graphic Designer</em>
-                          <span>Gwalior, Madhya Pradesh</span>
-                        </div>
-                        <ul class="resume-sheet__bullets">
-                          <li>Delivered responsive and customized websites for 10+ local business clients, translating business requirements into functional and user-friendly digital experiences.</li>
-                          <li>Partnered with 3 schools to design promotional campaigns and event creatives, supporting institutional events, student engagement, and outreach initiatives.</li>
-                        </ul>
+                    <div class="resume-sheet__entry">
+                      <div class="resume-sheet__row">
+                        <span><strong><a href="https://ashritanshuman.github.io/skill-roadmap-generator/"
+                              target="_blank" rel="noreferrer">PathGen – Skills Roadmap Generator</a></strong> <span
+                            class="resume-sheet__sep">|</span> <em>HTML, Tailwind CSS, JavaScript</em></span>
+                        <span>January 2026</span>
                       </div>
+                      <ul class="resume-sheet__bullets">
+                        <li>Developed an AI-powered learning roadmap platform that generates structured and personalized
+                          learning paths based on users’ target skills and career roles, organized into progressive
+                          stages with curated resources and estimated timelines.</li>
+                        <li>Designed skill-based and role-based roadmap discovery for technologies and career paths
+                          including Python, React, Docker, DevOps, AI/ML Engineering, and Data Science.</li>
+                        <li>Built a responsive, modern user interface with roadmap exploration, search functionality,
+                          dark/light theme support, and intuitive navigation across technical learning paths.</li>
+                      </ul>
                     </div>
 
-                    <div class="resume-sheet__block">
-                      <h3 class="resume-sheet__heading">Projects</h3>
-
-                      <div class="resume-sheet__entry">
-                        <div class="resume-sheet__row">
-                          <span><strong><a href="https://sgfphoneix.vercel.app/" target="_blank" rel="noreferrer">Study Group Finder</a></strong> <span class="resume-sheet__sep">|</span> <em>React.js, Tailwind CSS, Firebase</em></span>
-                          <span>September 2025</span>
-                        </div>
-                        <ul class="resume-sheet__bullets">
-                          <li>Developed a full-stack student collaboration platform that enables users to discover and connect with study groups based on shared academic interests and learning goals.</li>
-                          <li>Implemented secure user authentication, profile management, group discovery, and group creation workflows to streamline peer-to-peer academic collaboration.</li>
-                          <li>Designed a responsive and intuitive user interface with reusable components, ensuring a consistent experience across desktop and mobile devices.</li>
-                          <li>Integrated real-time cloud data management and authentication to support dynamic user profiles, group information, and scalable application workflows.</li>
-                        </ul>
+                    <div class="resume-sheet__entry">
+                      <div class="resume-sheet__row">
+                        <span><strong><a href="https://skilloraai.vercel.app/" target="_blank" rel="noreferrer">Skillora
+                              AI – AI-Powered Resume Builder</a></strong> <span class="resume-sheet__sep">|</span>
+                          <em>React.js, Tailwind CSS, OpenRouter AI API</em></span>
+                        <span>February 2026</span>
                       </div>
-
-                      <div class="resume-sheet__entry">
-                        <div class="resume-sheet__row">
-                          <span><strong><a href="https://ashritanshuman.github.io/skill-roadmap-generator/" target="_blank" rel="noreferrer">PathGen – Skills Roadmap Generator</a></strong> <span class="resume-sheet__sep">|</span> <em>HTML, Tailwind CSS, JavaScript</em></span>
-                          <span>January 2026</span>
-                        </div>
-                        <ul class="resume-sheet__bullets">
-                          <li>Developed an AI-powered learning roadmap platform that generates structured and personalized learning paths based on users’ target skills and career roles, organized into progressive stages with curated resources and estimated timelines.</li>
-                          <li>Designed skill-based and role-based roadmap discovery for technologies and career paths including Python, React, Docker, DevOps, AI/ML Engineering, and Data Science.</li>
-                          <li>Built a responsive, modern user interface with roadmap exploration, search functionality, dark/light theme support, and intuitive navigation across technical learning paths.</li>
-                        </ul>
-                      </div>
-
-                      <div class="resume-sheet__entry">
-                        <div class="resume-sheet__row">
-                          <span><strong><a href="https://skilloraai.vercel.app/" target="_blank" rel="noreferrer">Skillora AI – AI-Powered Resume Builder</a></strong> <span class="resume-sheet__sep">|</span> <em>React.js, Tailwind CSS, OpenRouter AI API</em></span>
-                          <span>February 2026</span>
-                        </div>
-                        <ul class="resume-sheet__bullets">
-                          <li>Developed an AI-powered resume-building platform that enables users to create structured and professional resumes through an intuitive, guided interface.</li>
-                          <li>Implemented dynamic resume customization and real-time preview functionality, allowing users to efficiently edit and visualize resume content.</li>
-                          <li>Integrated AI-assisted content generation to help users improve resume sections, refine descriptions, and create impactful, role-specific content.</li>
-                        </ul>
-                      </div>
-                    </div>
-
-                    <div class="resume-sheet__block">
-                      <h3 class="resume-sheet__heading">Positions of Responsibility</h3>
-
-                      <div class="resume-sheet__entry">
-                        <div class="resume-sheet__row">
-                          <strong>ITM Developer Club (IDC)</strong>
-                          <span>August 2026 – Present</span>
-                        </div>
-                        <div class="resume-sheet__subrow">
-                          <em>President</em>
-                          <span>ITM University Gwalior</span>
-                        </div>
-                      </div>
-
-                      <div class="resume-sheet__entry">
-                        <div class="resume-sheet__row">
-                          <strong>Smart India Hackathon</strong>
-                          <span>September 2025</span>
-                        </div>
-                        <div class="resume-sheet__subrow">
-                          <em>Team Lead</em>
-                          <span>ITM University Gwalior</span>
-                        </div>
-                        <ul class="resume-sheet__bullets">
-                          <li>Developed and deployed a digital Alumni Data Management and Engagement Platform, enabling centralized alumni records, networking, and institutional engagement.</li>
-                          <li>Led a 6-member development team, coordinating task allocation, technical implementation, and project delivery within hackathon timelines.</li>
-                        </ul>
-                      </div>
+                      <ul class="resume-sheet__bullets">
+                        <li>Developed an AI-powered resume-building platform that enables users to create structured and
+                          professional resumes through an intuitive, guided interface.</li>
+                        <li>Implemented dynamic resume customization and real-time preview functionality, allowing users
+                          to efficiently edit and visualize resume content.</li>
+                        <li>Integrated AI-assisted content generation to help users improve resume sections, refine
+                          descriptions, and create impactful, role-specific content.</li>
+                      </ul>
                     </div>
                   </div>
-                  <pre class="resume-project__tex" data-resume-tex hidden></pre>
+
+                  <div class="resume-sheet__block">
+                    <h3 class="resume-sheet__heading">Positions of Responsibility</h3>
+
+                    <div class="resume-sheet__entry">
+                      <div class="resume-sheet__row">
+                        <strong>ITM Developer Club (IDC)</strong>
+                        <span>August 2026 – Present</span>
+                      </div>
+                      <div class="resume-sheet__subrow">
+                        <em>President</em>
+                        <span>ITM University Gwalior</span>
+                      </div>
+                    </div>
+
+                    <div class="resume-sheet__entry">
+                      <div class="resume-sheet__row">
+                        <strong>Smart India Hackathon</strong>
+                        <span>September 2025</span>
+                      </div>
+                      <div class="resume-sheet__subrow">
+                        <em>Team Lead</em>
+                        <span>ITM University Gwalior</span>
+                      </div>
+                      <ul class="resume-sheet__bullets">
+                        <li>Developed and deployed a digital Alumni Data Management and Engagement Platform, enabling
+                          centralized alumni records, networking, and institutional engagement.</li>
+                        <li>Led a 6-member development team, coordinating task allocation, technical implementation, and
+                          project delivery within hackathon timelines.</li>
+                      </ul>
+                    </div>
+                  </div>
                 </div>
-              </div>
-            </section>
-
-            <div class="resume-project__footer">
-              <button class="project-screen__back project-screen__back--inline" type="button" data-view-toggle="home" aria-label="Back to home">
-                <svg class="project-screen__back-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20" aria-hidden="true">
-                  <path d="M11.875 4.375 6.25 10l5.625 5.625" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" />
-                </svg>
-                <span class="project-screen__back-label">Back</span>
-              </button>
-            </div>
-          </article>
-
-          <!-- ABOUT TYPING VIEW -->
-          <article class="project-screen__panel about-screen" data-project-panel="about" aria-label="About Ashrit Anshuman Pradhan" hidden>
-            <div class="about-screen__inner">
-              <div class="about-screen__copy" data-about-typing aria-live="off"></div>
-              <template id="about-typing-template">
-                <p class="about-screen__paragraph about-screen__paragraph--lead">Hi there 👋 ʕ•ᴥ•ʔ</p>
-
-                <p class="about-screen__paragraph">I’m Ashrit Anshuman Pradhan — a Software Engineer and Web Developer specializing in AI, Machine Learning, and Generative AI systems.</p>
-
-                <p class="about-screen__paragraph">I bridge full-stack engineering (<a href="#" data-view-toggle="fullstack">React / Next.js / TypeScript</a> &amp; <a href="#" data-view-toggle="cloud">Cloud APIs</a>) with applied intelligence (<a href="#" data-view-toggle="genai">Gen AI &amp; Agents</a> / <a href="#" data-view-toggle="aiml">PyTorch &amp; ML</a>).</p>
-
-                <p class="about-screen__paragraph">From agentic RAG pipelines, structured tool-calling workflows, and fine-tuned models to high-craft interactive interfaces and <a href="#" data-view-toggle="playground">3D / GSAP motion</a>, I ship end-to-end products that feel effortless.</p>
-
-                <p class="about-screen__paragraph">I care deeply about clean <a href="#" data-view-toggle="architecture">system architecture</a>, measurable model evaluations, <a href="#" data-view-toggle="opensource">open-source tooling</a>, and sub-100ms user experiences.</p>
-
-                <p class="about-screen__paragraph">Always excited to collaborate on ambitious AI products, web platforms, and engineering teams.</p>
-
-                <p class="about-screen__paragraph">Let's build something together</p>
-              </template>
-              <div class="about-screen__cta">
-                <div class="about-screen__cta-badges">
-                  <a class="about-screen__cta-badge" href="https://github.com/ashritanshuman" target="_blank" rel="noreferrer" aria-label="GitHub">
-                    <svg class="about-screen__cta-badge-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                      <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
-                    </svg>
-                    GitHub
-                  </a>
-                  <a class="about-screen__cta-badge" href="https://linkedin.com/in/ashritanshuman/" target="_blank" rel="noreferrer" aria-label="LinkedIn">
-                    <svg class="about-screen__cta-badge-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                      <path d="M20 3H4C3.73478 3 3.48043 3.10536 3.29289 3.29289C3.10536 3.48043 3 3.73478 3 4V20C3 20.2652 3.10536 20.5196 3.29289 20.7071C3.48043 20.8946 3.73478 21 4 21H20C20.2652 21 20.5196 20.8946 20.7071 20.7071C20.8946 20.5196 21 20.2652 21 20V4C21 3.73478 20.8946 3.48043 20.7071 3.29289C20.5196 3.10536 20.2652 3 20 3ZM8.339 18.337H5.667V9.747H8.339V18.337ZM7.003 8.574C6.59244 8.574 6.1987 8.41091 5.9084 8.1206C5.61809 7.8303 5.455 7.43655 5.455 7.026C5.455 6.61544 5.61809 6.22171 5.9084 5.9314C6.1987 5.64109 6.59244 5.478 7.003 5.478C7.41356 5.478 7.80729 5.64109 8.0976 5.9314C8.38791 6.22171 8.551 6.61544 8.551 7.026C8.551 7.43655 8.38791 7.8303 8.0976 8.1206C7.80729 8.41091 7.41356 8.574 7.003 8.574ZM18.338 18.337H15.668V14.16C15.668 13.164 15.649 11.883 14.281 11.883C12.893 11.883 12.681 12.967 12.681 14.088V18.337H10.013V9.747H12.575V10.92H12.611C12.968 10.244 13.84 9.531 15.141 9.531C17.847 9.531 18.338 11.312 18.338 13.628V18.337Z"/>
-                    </svg>
-                    LinkedIn
-                  </a>
-                  <a class="about-screen__cta-badge" href="mailto:ashrit39@gmail.com" aria-label="Email">
-                    <svg class="about-screen__cta-badge-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                      <path d="M20 4H6C4.897 4 4 4.897 4 6V11H6V8L12.4 12.8C12.5732 12.9297 12.7837 12.9998 13 12.9998C13.2163 12.9998 13.4268 12.9297 13.6 12.8L20 8V17H12V19H20C21.103 19 22 18.103 22 17V6C22 4.897 21.103 4 20 4ZM13 10.75L6.666 6H19.334L13 10.75Z"/>
-                      <path d="M2 12H9V14H2V12ZM4 15H10V17H4V15ZM7 18H11V20H7V18Z"/>
-                    </svg>
-                    Email
-                  </a>
-                </div>
+                <pre class="resume-project__tex" data-resume-tex hidden></pre>
               </div>
             </div>
-          </article>
-        </div>
-      </section>
+          </section>
 
-      <nav class="dock wrapper" aria-label="Primary links">
-        <div class="dock__glass">
-          <ul class="dock__track toolbar nav-list">
-            <li class="dock__item toolbarItem nav-item">
-              <a class="dock__link toolbarLink nav-item__link" href="#" aria-label="Gen AI" data-view-toggle="genai">
-                <span class="dock__tile">
-                  <img class="dock__image" src="./assets/icons/genai.svg" alt="" />
-                </span>
-                <span class="dock__label nav-item__tooltip">Gen AI</span>
-              </a>
-            </li>
-            <li class="dock__item toolbarItem nav-item">
-              <a class="dock__link toolbarLink nav-item__link" href="#" aria-label="AI &amp; ML" data-view-toggle="aiml">
-                <span class="dock__tile">
-                  <img class="dock__image" src="./assets/icons/aiml.svg" alt="" />
-                </span>
-                <span class="dock__label nav-item__tooltip">AI &amp; ML</span>
-              </a>
-            </li>
-            <li class="dock__item toolbarItem nav-item">
-              <a class="dock__link toolbarLink nav-item__link" href="#" aria-label="Full-Stack" data-transition-trigger="fullstack" data-view-toggle="fullstack">
-                <span class="dock__tile">
-                  <img class="dock__image" src="./assets/icons/fullstack.svg" alt="" />
-                </span>
-                <span class="dock__label nav-item__tooltip">Full-Stack</span>
-              </a>
-            </li>
-            <li class="dock__item toolbarItem nav-item">
-              <a class="dock__link toolbarLink nav-item__link" href="#" aria-label="Cloud" data-view-toggle="cloud">
-                <span class="dock__tile">
-                  <img class="dock__image" src="./assets/icons/cloud.svg" alt="" />
-                </span>
-                <span class="dock__label nav-item__tooltip">Cloud</span>
-              </a>
-            </li>
-            <li class="dock__item toolbarItem nav-item">
-              <a class="dock__link toolbarLink nav-item__link" href="#" aria-label="Open Source" data-view-toggle="opensource">
-                <span class="dock__tile">
-                  <img class="dock__image" src="./assets/icons/opensource.svg" alt="" />
-                </span>
-                <span class="dock__label nav-item__tooltip">Open Source</span>
-              </a>
-            </li>
-            <li class="dock__item toolbarItem nav-item">
-              <a class="dock__link toolbarLink nav-item__link" href="#" aria-label="Systems" data-view-toggle="architecture">
-                <span class="dock__tile">
-                  <img class="dock__image" src="./assets/icons/architecture.svg" alt="" />
-                </span>
-                <span class="dock__label nav-item__tooltip">Systems</span>
-              </a>
-            </li>
-            <li class="dock__item toolbarItem nav-item">
-              <a class="dock__link toolbarLink nav-item__link" href="#" aria-label="3D &amp; Motion" data-view-toggle="playground">
-                <span class="dock__tile">
-                  <img class="dock__image" src="./assets/icons/playground.svg" alt="" />
-                </span>
-                <span class="dock__label nav-item__tooltip">3D &amp; Motion</span>
-              </a>
-            </li>
-            <li class="dock__divider" aria-hidden="true">
-              <span class="dock__divider-line"></span>
-            </li>
-            <li class="dock__item toolbarItem nav-item">
-              <a class="dock__link toolbarLink nav-item__link" href="https://linkedin.com/in/ashritanshuman/" target="_blank" rel="noreferrer noopener" aria-label="LinkedIn">
-                <span class="dock__tile">
-                  <img class="dock__image" src="./assets/icons/linkedin.svg" alt="" />
-                </span>
-                <span class="dock__label nav-item__tooltip">LinkedIn</span>
-              </a>
-            </li>
-            <li class="dock__item toolbarItem nav-item">
-              <a class="dock__link toolbarLink nav-item__link" href="https://github.com/ashritanshuman" target="_blank" rel="noreferrer noopener" aria-label="GitHub">
-                <span class="dock__tile">
-                  <img class="dock__image" src="./assets/icons/github.svg" alt="" />
-                </span>
-                <span class="dock__label nav-item__tooltip">GitHub</span>
-              </a>
-            </li>
-            <li class="dock__item toolbarItem nav-item">
-              <a class="dock__link toolbarLink nav-item__link" href="mailto:ashrit39@gmail.com" target="_blank" rel="noreferrer noopener" aria-label="Email">
-                <span class="dock__tile">
-                  <img class="dock__image" src="./assets/icons/email.svg?v=2" alt="" />
-                </span>
-                <span class="dock__label nav-item__tooltip">Email</span>
-              </a>
-            </li>
-            <li class="dock__item toolbarItem nav-item">
-              <a class="dock__link toolbarLink nav-item__link" href="#" aria-label="Resume" data-view-toggle="resume">
-                <span class="dock__tile">
-                  <img class="dock__image" src="./assets/icons/resume.svg" alt="" />
-                </span>
-                <span class="dock__label nav-item__tooltip">Resume</span>
-              </a>
-            </li>
-          </ul>
-        </div>
-      </nav>
-    </div>
+          <div class="resume-project__footer">
+            <button class="project-screen__back project-screen__back--inline" type="button" data-view-toggle="home"
+              aria-label="Back to home">
+              <svg class="project-screen__back-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 20 20"
+                aria-hidden="true">
+                <path d="M11.875 4.375 6.25 10l5.625 5.625" stroke="currentColor" stroke-linecap="round"
+                  stroke-linejoin="round" stroke-width="1.5" />
+              </svg>
+              <span class="project-screen__back-label">Back</span>
+            </button>
+          </div>
+        </article>
 
-    <script type="module" src="./script.js?v=9"></script>
-  </body>
+        <!-- ABOUT TYPING VIEW -->
+        <article class="project-screen__panel about-screen" data-project-panel="about"
+          aria-label="About Ashrit Anshuman Pradhan" hidden>
+          <div class="about-screen__inner">
+            <div class="about-screen__copy" data-about-typing aria-live="off"></div>
+            <template id="about-typing-template">
+              <p class="about-screen__paragraph about-screen__paragraph--lead">Hi there 👋 ʕ•ᴥ•ʔ</p>
+
+              <p class="about-screen__paragraph">I’m Ashrit Anshuman Pradhan — a Software Engineer and Web Developer
+                specializing in AI, Machine Learning, and Generative AI systems.</p>
+
+              <p class="about-screen__paragraph">I bridge full-stack engineering (<a href="#"
+                  data-view-toggle="fullstack">React / Next.js / TypeScript</a> &amp; <a href="#"
+                  data-view-toggle="cloud">Cloud APIs</a>) with applied intelligence (<a href="#"
+                  data-view-toggle="genai">Gen AI &amp; Agents</a> / <a href="#" data-view-toggle="aiml">PyTorch &amp;
+                  ML</a>).</p>
+
+              <p class="about-screen__paragraph">From agentic RAG pipelines, structured tool-calling workflows, and
+                fine-tuned models to high-craft interactive interfaces and <a href="#" data-view-toggle="playground">3D
+                  / GSAP motion</a>, I ship end-to-end products that feel effortless.</p>
+
+              <p class="about-screen__paragraph">I care deeply about clean <a href="#"
+                  data-view-toggle="architecture">system architecture</a>, measurable model evaluations, <a href="#"
+                  data-view-toggle="opensource">open-source tooling</a>, and sub-100ms user experiences.</p>
+
+              <p class="about-screen__paragraph">Always excited to collaborate on ambitious AI products, web platforms,
+                and engineering teams.</p>
+
+              <p class="about-screen__paragraph">Let's build something together</p>
+            </template>
+            <div class="about-screen__cta">
+              <div class="about-screen__cta-badges">
+                <a class="about-screen__cta-badge" href="https://github.com/ashritanshuman" target="_blank"
+                  rel="noreferrer" aria-label="GitHub">
+                  <svg class="about-screen__cta-badge-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path fill-rule="evenodd" clip-rule="evenodd"
+                      d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+                  </svg>
+                  GitHub
+                </a>
+                <a class="about-screen__cta-badge" href="https://linkedin.com/in/ashritanshuman/" target="_blank"
+                  rel="noreferrer" aria-label="LinkedIn">
+                  <svg class="about-screen__cta-badge-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path
+                      d="M20 3H4C3.73478 3 3.48043 3.10536 3.29289 3.29289C3.10536 3.48043 3 3.73478 3 4V20C3 20.2652 3.10536 20.5196 3.29289 20.7071C3.48043 20.8946 3.73478 21 4 21H20C20.2652 21 20.5196 20.8946 20.7071 20.7071C20.8946 20.5196 21 20.2652 21 20V4C21 3.73478 20.8946 3.48043 20.7071 3.29289C20.5196 3.10536 20.2652 3 20 3ZM8.339 18.337H5.667V9.747H8.339V18.337ZM7.003 8.574C6.59244 8.574 6.1987 8.41091 5.9084 8.1206C5.61809 7.8303 5.455 7.43655 5.455 7.026C5.455 6.61544 5.61809 6.22171 5.9084 5.9314C6.1987 5.64109 6.59244 5.478 7.003 5.478C7.41356 5.478 7.80729 5.64109 8.0976 5.9314C8.38791 6.22171 8.551 6.61544 8.551 7.026C8.551 7.43655 8.38791 7.8303 8.0976 8.1206C7.80729 8.41091 7.41356 8.574 7.003 8.574ZM18.338 18.337H15.668V14.16C15.668 13.164 15.649 11.883 14.281 11.883C12.893 11.883 12.681 12.967 12.681 14.088V18.337H10.013V9.747H12.575V10.92H12.611C12.968 10.244 13.84 9.531 15.141 9.531C17.847 9.531 18.338 11.312 18.338 13.628V18.337Z" />
+                  </svg>
+                  LinkedIn
+                </a>
+                <a class="about-screen__cta-badge" href="mailto:ashrit39@gmail.com" aria-label="Email">
+                  <svg class="about-screen__cta-badge-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path
+                      d="M20 4H6C4.897 4 4 4.897 4 6V11H6V8L12.4 12.8C12.5732 12.9297 12.7837 12.9998 13 12.9998C13.2163 12.9998 13.4268 12.9297 13.6 12.8L20 8V17H12V19H20C21.103 19 22 18.103 22 17V6C22 4.897 21.103 4 20 4ZM13 10.75L6.666 6H19.334L13 10.75Z" />
+                    <path d="M2 12H9V14H2V12ZM4 15H10V17H4V15ZM7 18H11V20H7V18Z" />
+                  </svg>
+                  Email
+                </a>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <nav class="dock wrapper" aria-label="Primary links">
+      <div class="dock__glass">
+        <ul class="dock__track toolbar nav-list">
+          <li class="dock__item toolbarItem nav-item">
+            <a class="dock__link toolbarLink nav-item__link" href="#" aria-label="Gen AI" data-view-toggle="genai">
+              <span class="dock__tile">
+                <img class="dock__image" src="./assets/icons/genai.svg" alt="" />
+              </span>
+              <span class="dock__label nav-item__tooltip">Gen AI</span>
+            </a>
+          </li>
+          <li class="dock__item toolbarItem nav-item">
+            <a class="dock__link toolbarLink nav-item__link" href="#" aria-label="AI &amp; ML" data-view-toggle="aiml">
+              <span class="dock__tile">
+                <img class="dock__image" src="./assets/icons/aiml.svg" alt="" />
+              </span>
+              <span class="dock__label nav-item__tooltip">AI &amp; ML</span>
+            </a>
+          </li>
+          <li class="dock__item toolbarItem nav-item">
+            <a class="dock__link toolbarLink nav-item__link" href="#" aria-label="Full-Stack"
+              data-transition-trigger="fullstack" data-view-toggle="fullstack">
+              <span class="dock__tile">
+                <img class="dock__image" src="./assets/icons/fullstack.svg" alt="" />
+              </span>
+              <span class="dock__label nav-item__tooltip">Full-Stack</span>
+            </a>
+          </li>
+          <li class="dock__item toolbarItem nav-item">
+            <a class="dock__link toolbarLink nav-item__link" href="#" aria-label="Cloud" data-view-toggle="cloud">
+              <span class="dock__tile">
+                <img class="dock__image" src="./assets/icons/cloud.svg" alt="" />
+              </span>
+              <span class="dock__label nav-item__tooltip">Cloud</span>
+            </a>
+          </li>
+          <li class="dock__item toolbarItem nav-item">
+            <a class="dock__link toolbarLink nav-item__link" href="#" aria-label="Open Source"
+              data-view-toggle="opensource">
+              <span class="dock__tile">
+                <img class="dock__image" src="./assets/icons/opensource.svg" alt="" />
+              </span>
+              <span class="dock__label nav-item__tooltip">Open Source</span>
+            </a>
+          </li>
+          <li class="dock__item toolbarItem nav-item">
+            <a class="dock__link toolbarLink nav-item__link" href="#" aria-label="Systems"
+              data-view-toggle="architecture">
+              <span class="dock__tile">
+                <img class="dock__image" src="./assets/icons/architecture.svg" alt="" />
+              </span>
+              <span class="dock__label nav-item__tooltip">Systems</span>
+            </a>
+          </li>
+          <li class="dock__item toolbarItem nav-item">
+            <a class="dock__link toolbarLink nav-item__link" href="#" aria-label="3D &amp; Motion"
+              data-view-toggle="playground">
+              <span class="dock__tile">
+                <img class="dock__image" src="./assets/icons/playground.svg" alt="" />
+              </span>
+              <span class="dock__label nav-item__tooltip">3D &amp; Motion</span>
+            </a>
+          </li>
+          <li class="dock__divider" aria-hidden="true">
+            <span class="dock__divider-line"></span>
+          </li>
+          <li class="dock__item toolbarItem nav-item">
+            <a class="dock__link toolbarLink nav-item__link" href="https://linkedin.com/in/ashritanshuman/"
+              target="_blank" rel="noreferrer noopener" aria-label="LinkedIn">
+              <span class="dock__tile">
+                <img class="dock__image" src="./assets/icons/linkedin.svg" alt="" />
+              </span>
+              <span class="dock__label nav-item__tooltip">LinkedIn</span>
+            </a>
+          </li>
+          <li class="dock__item toolbarItem nav-item">
+            <a class="dock__link toolbarLink nav-item__link" href="https://github.com/ashritanshuman" target="_blank"
+              rel="noreferrer noopener" aria-label="GitHub">
+              <span class="dock__tile">
+                <img class="dock__image" src="./assets/icons/github.svg" alt="" />
+              </span>
+              <span class="dock__label nav-item__tooltip">GitHub</span>
+            </a>
+          </li>
+          <li class="dock__item toolbarItem nav-item">
+            <a class="dock__link toolbarLink nav-item__link" href="mailto:ashrit39@gmail.com" target="_blank"
+              rel="noreferrer noopener" aria-label="Email">
+              <span class="dock__tile">
+                <img class="dock__image" src="./assets/icons/email.svg?v=2" alt="" />
+              </span>
+              <span class="dock__label nav-item__tooltip">Email</span>
+            </a>
+          </li>
+          <li class="dock__item toolbarItem nav-item">
+            <a class="dock__link toolbarLink nav-item__link" href="#" aria-label="Resume" data-view-toggle="resume">
+              <span class="dock__tile">
+                <img class="dock__image" src="./assets/icons/resume.svg" alt="" />
+              </span>
+              <span class="dock__label nav-item__tooltip">Resume</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+  </div>
+
+  <script type="module" src="./script.js?v=9"></script>
+</body>
+
 </html>
