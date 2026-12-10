@@ -397,6 +397,8 @@ body[data-theme="dark"] .hero__stack-icon {
   height: 100%;
   padding: 0;
   outline: none;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
 }
 
 .dock__link[aria-current="page"] .dock__tile {

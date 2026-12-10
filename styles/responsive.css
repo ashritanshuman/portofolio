@@ -1,3 +1,23 @@
+@media (max-width: 1024px), (hover: none), (pointer: coarse) {
+  /* Lighter backdrop blur and instant view swap avoid mobile/tablet tile-GPU frame drops */
+  .page-transition.is-active {
+    backdrop-filter: blur(8px) saturate(1.25);
+    -webkit-backdrop-filter: blur(8px) saturate(1.25);
+  }
+
+  body[data-view]:not([data-view="home"]):not([data-view="about"]) {
+    transition: none;
+  }
+
+  .hero__mobile-app,
+  .dock__link,
+  .project-screen__back,
+  .site-switcher__button {
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .bbdo-project__awards-marquee-track,
   .alrosa-project__media-marquee-track {
@@ -344,6 +364,12 @@
     justify-items: center;
     gap: 6px;
     outline: none;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .hero__mobile-app:active .hero__mobile-app-icon {
+    transform: scale(0.94);
   }
 
   .hero__mobile-app-icon {

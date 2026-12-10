@@ -288,6 +288,7 @@
 .bbdo-project__awards-marquee-track {
   display: flex;
   width: max-content;
+  will-change: transform;
   animation: bbdo-awards-marquee 26s linear infinite;
 }
 
@@ -358,6 +359,7 @@
 .alrosa-project__media-marquee-track {
   display: flex;
   width: max-content;
+  will-change: transform;
   animation: bbdo-awards-marquee 26s linear infinite;
 }
 
