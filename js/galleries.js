@@ -24,8 +24,10 @@ export const initGalleries = ({ projectPanelsByView, updateActiveMotionCanvases,
   };
 
   const hydrateDeferredMedia = (element) => {
-    if (element instanceof HTMLImageElement) {
-      assignDeferredSource(element);
+    if (element instanceof HTMLImageElement && assignDeferredSource(element)) {
+      if (typeof element.decode === "function" && element.getAttribute("loading") !== "lazy") {
+        element.decode().catch(() => {});
+      }
     }
   };
 
@@ -84,6 +86,26 @@ export const initGalleries = ({ projectPanelsByView, updateActiveMotionCanvases,
     });
 
     syncPanelGalleryMedia(panel);
+  };
+
+  const warmPanelMedia = (panel) => {
+    if (!(panel instanceof HTMLElement) || panel.dataset.mediaWarmed === "true") {
+      return;
+    }
+
+    panel.dataset.mediaWarmed = "true";
+
+    panel.querySelectorAll('[data-gallery-slide="0"]').forEach((firstSlide) => {
+      hydrateGallerySlideMedia(firstSlide);
+    });
+
+    panel.querySelectorAll("img[data-lazy-media]").forEach((element) => {
+      if (element.closest("[data-project-gallery-slide], .case-gallery__slide")) {
+        return;
+      }
+
+      hydrateDeferredMedia(element);
+    });
   };
 
   const registerGalleryResize = (callback) => {
@@ -374,5 +396,5 @@ export const initGalleries = ({ projectPanelsByView, updateActiveMotionCanvases,
     });
   };
 
-  return { hydratePanelMedia, syncPanelGalleryMedia, handleGalleryResize };
+  return { hydratePanelMedia, warmPanelMedia, syncPanelGalleryMedia, handleGalleryResize };
 };

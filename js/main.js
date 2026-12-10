@@ -81,7 +81,7 @@ onReady(() => {
 
   const syncResumeView = createResumeSync(projectPanelsByView.get("resume"));
   const { updateActiveMotionCanvases } = initMotionCanvases({ prefersReducedMotion });
-  const { hydratePanelMedia, handleGalleryResize } = initGalleries({
+  const { hydratePanelMedia, warmPanelMedia, handleGalleryResize } = initGalleries({
     projectPanelsByView,
     updateActiveMotionCanvases,
     prefersReducedMotion,
@@ -107,6 +107,7 @@ onReady(() => {
     syncResumeView,
     updateActiveMotionCanvases,
     hydratePanelMedia,
+    warmPanelMedia,
     syncAboutTyping,
     stopSiteAudio,
   });

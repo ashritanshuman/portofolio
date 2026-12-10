@@ -12,6 +12,7 @@ export const createProjectTransition = ({
   syncResumeView,
   updateActiveMotionCanvases,
   hydratePanelMedia,
+  warmPanelMedia,
   syncAboutTyping,
   stopSiteAudio,
 }) => {
@@ -51,14 +52,26 @@ export const createProjectTransition = ({
     const getGlassFill = () =>
       document.body.dataset.theme === "dark" ? FILLS.glassDark : FILLS.glass;
 
-    const TRANSITION = Object.freeze({
-      openExpand: 0.44,
-      openCover: 0.46,
-      coveredHold: 0.16,
-      fadeOut: 0.96,
-      closeCollapse: 0.44,
-      closeReset: 0.46,
-    });
+    const isCompactViewport = window.matchMedia("(max-width: 1024px), (hover: none), (pointer: coarse)").matches;
+    const TRANSITION = Object.freeze(
+      isCompactViewport
+        ? {
+            openExpand: 0.32,
+            openCover: 0.34,
+            coveredHold: 0.08,
+            fadeOut: 0.56,
+            closeCollapse: 0.32,
+            closeReset: 0.34,
+          }
+        : {
+            openExpand: 0.44,
+            openCover: 0.46,
+            coveredHold: 0.16,
+            fadeOut: 0.96,
+            closeCollapse: 0.44,
+            closeReset: 0.46,
+          }
+    );
 
     const validViews = new Set(["home", "about", ...PROJECT_VIEWS]);
     let currentView = validViews.has(document.body.dataset.view) ? document.body.dataset.view : "home";
@@ -144,7 +157,7 @@ export const createProjectTransition = ({
       }
     };
 
-    const applyView = (view) => {
+    const applyView = (view, { deferCanvas = false } = {}) => {
       if (!validViews.has(view)) {
         return;
       }
@@ -169,7 +182,12 @@ export const createProjectTransition = ({
 
       syncProjectPanels(view);
       hydratePanelMedia(projectPanelsByView.get(view));
-      syncProjectMedia(view);
+      if (deferCanvas && PROJECT_VIEWS.has(view)) {
+        // Spread panel reveal layout and Canvas 2D initial setup across separate frames under the solid wave cover
+        window.requestAnimationFrame(() => syncProjectMedia(view));
+      } else {
+        syncProjectMedia(view);
+      }
       syncAboutTyping(view);
       if (view === "resume") {
         void syncResumeView();
@@ -231,6 +249,7 @@ export const createProjectTransition = ({
       }
 
       const transitionFill = getProjectTransitionFill(targetView);
+      warmPanelMedia?.(projectPanelsByView.get(targetView));
 
       isAnimating = true;
       window.gsap.killTweensOf(pageTransition);
@@ -263,10 +282,11 @@ export const createProjectTransition = ({
           ease: "sine.out",
         })
         .add(() => {
-          applyView(targetView);
+          applyView(targetView, { deferCanvas: true });
         })
         .to(pageTransition, {
           autoAlpha: 0,
+          force3D: true,
           delay: TRANSITION.coveredHold,
           duration: TRANSITION.fadeOut,
           ease: "power2.out",
